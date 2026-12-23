@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hang-thang",
+  "name": "Văn khấn mùng 1 và ngày Rằm",
+  "short": "Mùng 1 & Rằm",
+  "icon": "moon"
+ },
+ {
+  "id": "le-tet",
+  "name": "Văn khấn lễ Tết trong năm",
+  "short": "Lễ Tết",
+  "icon": "lantern"
+ },
+ {
+  "id": "than-tai",
+  "name": "Văn khấn Thần Tài, khai trương",
+  "short": "Thần Tài",
+  "icon": "coin"
+ },
+ {
+  "id": "ram-thang-7",
+  "name": "Văn khấn Rằm tháng Bảy",
+  "short": "Rằm tháng Bảy",
+  "icon": "lotus"
+ },
+ {
+  "id": "gia-tien",
+  "name": "Văn khấn gia tiên, ngày giỗ, tảo mộ",
+  "short": "Gia tiên & Giỗ",
+  "icon": "incense"
+ },
+ {
+  "id": "nha-cua",
+  "name": "Văn khấn nhà cửa, xây dựng",
+  "short": "Nhà cửa",
+  "icon": "house"
+ },
+ {
+  "id": "con-cai",
+  "name": "Văn khấn đầy tháng, thôi nôi cho bé",
+  "short": "Đầy tháng, thôi nôi",
+  "icon": "baby"
+ },
+ {
+  "id": "chua",
+  "name": "Văn khấn đi lễ chùa",
+  "short": "Lễ chùa",
+  "icon": "temple"
+ }
+]

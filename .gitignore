@@ -1,0 +1,12 @@
+dist/
+node_modules/
+
+# Ảnh chụp góp ý / tham khảo, không đưa lên repo
+/sai*.jpg
+/www.xemlicham.com_.png
+/vankhan org
+
+# Cấu hình cá nhân của Claude Code
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

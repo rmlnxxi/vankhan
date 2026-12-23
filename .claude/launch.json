@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "vankhan-dev",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["src/build/serve.js"],
+      "port": 8080,
+      "url": "http://localhost:8080/__preview/"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "vankhan.org",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Website văn khấn truyền thống Việt Nam – HTML tĩnh tối ưu SEO",
+  "scripts": {
+    "build": "node src/build/build.js",
+    "dev": "node src/build/serve.js"
+  },
+  "engines": { "node": ">=18" }
+}
