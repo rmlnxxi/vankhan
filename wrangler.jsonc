@@ -1,0 +1,19 @@
+// Cloudflare Workers – phục vụ website tĩnh từ dist/ (build bằng: npm run build)
+// Deploy: npm run deploy
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vankhan",
+  "account_id": "9097cc1e60cce3626c52a70a2ddf89ce",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    { "pattern": "vankhan.org", "custom_domain": true },
+    { "pattern": "www.vankhan.org", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}

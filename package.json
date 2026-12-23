@@ -5,7 +5,10 @@
   "description": "Website văn khấn truyền thống Việt Nam – HTML tĩnh tối ưu SEO",
   "scripts": {
     "build": "node src/build/build.js",
-    "dev": "node src/build/serve.js"
+    "dev": "node src/build/serve.js",
+    "deploy": "npm run build && npx wrangler@4 deploy"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
