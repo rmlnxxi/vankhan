@@ -190,6 +190,8 @@ svg{flex:none}
 
 /* Calendar app (lịch âm / giờ hoàng đạo) */
 .cal-app{min-height:420px}
+#cal-app{min-height:1230px}
+@media (min-width:768px){#cal-app{min-height:750px}}
 .day-head{display:flex;align-items:center;gap:8px}
 .day-head h2{flex:1;text-align:center}
 .icon-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;width:44px;height:40px;display:inline-flex;align-items:center;justify-content:center}
@@ -220,7 +222,7 @@ svg{flex:none}
 .cal-cell .l.first{color:var(--red);font-weight:700}
 .cal-cell.sun .s{color:var(--red)}
 .cal-cell.out{background:#FCFAF6}
-.cal-cell.out .s,.cal-cell.out .l{opacity:.45}
+.cal-cell.out .s,.cal-cell.out .l,.cal-cell.out.sun .s{color:#6E645D;font-weight:400}
 .cal-cell.good{background:#EAF3E2}
 .cal-cell.good::after{content:"";position:absolute;bottom:6px;left:6px;width:7px;height:7px;border-radius:50%;background:#3E7A2A}
 .cal-cell.event .s{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}

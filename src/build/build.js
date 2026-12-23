@@ -306,7 +306,7 @@ PRAYERS.forEach((p) => {
   const facts = [['Thời điểm', p.occasion], ['Giờ cúng', p.time]].concat(p.offerings ? [['Lễ vật', p.offerings]] : []).concat(nd && nd.rows[0] ? [['Lần tới', nd.rows[0].label + ': ' + LC.WEEKDAYS[LC.weekday(nd.rows[0].jd)] + ', ' + vnDate(nd.rows[0].s)]] : []);
   const variants = p.variants.map((v, i) =>
     '<section class="variant" id="' + v.id + '" aria-labelledby="' + v.id + '-h">' +
-    '<div class="v-head"><h2 id="' + v.id + '-h">' + esc(multi ? v.title : 'Nội dung bài văn khấn') + '</h2><div class="fs"><button type="button" data-act="fs" data-d="-1" aria-label="Giảm cỡ chữ">A−</button><button type="button" data-act="fs" data-d="1" aria-label="Tăng cỡ chữ">A+</button></div></div>' +
+    '<div class="v-head"><h2 id="' + v.id + '-h">' + esc(multi ? v.title : 'Nội dung bài văn khấn') + '</h2><div class="fs"><button type="button" data-act="fs" data-d="-1" aria-label="A− giảm cỡ chữ">A−</button><button type="button" data-act="fs" data-d="1" aria-label="A+ tăng cỡ chữ">A+</button></div></div>' +
     (v.note ? '<p class="v-note">' + esc(v.note) + '</p>' : '') +
     '<div class="prayer-text">' + v.text.map((t) => '<p' + (/^Nam mô/.test(t) ? ' class="c"' : '') + '>' + esc(t).replace(/\n/g, '<br>') + '</p>').join('') + '</div></section>').join('');
   const arts = relatedArticles([p.slug].concat(p.related || []), [], 6);
@@ -317,7 +317,7 @@ PRAYERS.forEach((p) => {
 ${p.meaning ? '<section class="meaning" aria-labelledby="mean-h">' + figureHtml(p) + '<h2 id="mean-h">' + esc(p.meaningTitle) + '</h2>' + p.meaning.map((t) => '<p>' + esc(t) + '</p>').join('') + '</section>' : figureHtml(p)}
 <dl class="card facts">${facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('')}</dl>
 ${p.regional ? '<p class="region">' + ic('map') + '<span><b>Phong tục mỗi nơi một khác.</b> ' + esc(p.regional) + ' Dưới đây là bài khấn phổ biến, đầy đủ và được nhiều người sử dụng nhất; bạn có thể điều chỉnh lời khấn cho hợp với phong tục gia đình, địa phương mình.</span></p>' : ''}
-${multi ? '<nav class="seg" aria-label="Chọn bài khấn">' + p.variants.map((v, i) => '<a href="#' + v.id + '" aria-selected="' + (i === 0) + '">' + esc(v.label) + '</a>').join('') + '</nav>' : ''}
+${multi ? '<nav class="seg" role="tablist" aria-label="Chọn bài khấn">' + p.variants.map((v, i) => '<a role="tab" href="#' + v.id + '" aria-controls="' + v.id + '" aria-selected="' + (i === 0) + '">' + esc(v.label) + '</a>').join('') + '</nav>' : ''}
 ${variants}
 ${sources ? '<aside class="sources" aria-label="Nguồn tham khảo"><b>Nguồn tham khảo:</b> <ul>' + sources + '</ul></aside>' : ''}
 ${arts.length ? '<section class="section no-print" aria-labelledby="art-h"><h2 id="art-h">Bài viết liên quan</h2>' + articleList(arts) + '</section>' : ''}
