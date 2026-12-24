@@ -18,6 +18,8 @@ export const C = {
   goodBg: '#E9F1E1',
   buy: '#D9622B',
   buyBg: '#FFF8F2',
+  tabOn: '#F2C66D', // vàng ngọn lửa logo, trên nền nâu
+  tabOff: '#E3CDB8',
 };
 
 export const F = {
