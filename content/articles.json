@@ -227,7 +227,7 @@
     "teaser": "Cúng hằng ngày thế nào, mâm cúng vía Thần Tài mùng 10 gồm gì.",
     "blocks": [
       {
-        "p": "Ban Thần Tài – Thổ Địa cần được chăm sóc đều đặn. Lễ cúng hằng ngày đơn giản, còn mùng 1, ngày Rằm và ngày vía Thần Tài thì sắm lễ đầy đủ hơn."
+        "p": "Ban Thần Tài – Thổ Địa cần được chăm sóc đều đặn. Lễ cúng hằng ngày đơn giản, còn mùng 1, ngày Rằm và ngày vía Thần Tài thì sắm lễ đầy đủ hơn. {mua:ban-tho-than-tai}"
       },
       {
         "h2": "Cúng hằng ngày"
@@ -348,8 +348,8 @@
       },
       {
         "ul": [
-          "Bộ mũ áo ông Công ông Táo: hai mũ ông, một mũ bà, kèm áo và hia bằng giấy.",
-          "Cá chép: miền Bắc thường dùng cá chép sống thả trong chậu nước, miền Trung và miền Nam dùng cá chép giấy.",
+          "Bộ mũ áo ông Công ông Táo: hai mũ ông, một mũ bà, kèm áo và hia bằng giấy. {mua:mu-ao-ong-tao}",
+          "Cá chép: miền Bắc thường dùng cá chép sống thả trong chậu nước, miền Trung và miền Nam dùng cá chép giấy. {mua:ca-chep-giay}",
           "Hương, hoa, đèn nến, trầu cau, rượu, nước, hoa quả."
         ]
       },
@@ -466,7 +466,7 @@
         "ul": [
           "Gà trống luộc (thường ngậm bông hoa hồng), xôi gấc, bánh chưng hoặc bánh tét.",
           "Mâm ngũ quả, hoa tươi, trầu cau, rượu, nước.",
-          "Muối, gạo, hương, nến, vàng mã, mũ áo quan Hành khiển.",
+          "Muối, gạo, hương, nến, vàng mã, mũ áo quan Hành khiển. {mua:huong-sach}",
           "Bày trên một chiếc bàn nhỏ ở sân hoặc trước cửa nhà."
         ]
       },
@@ -475,7 +475,7 @@
       },
       {
         "ul": [
-          "Mâm ngũ quả, bánh chưng, mứt Tết, hoa tươi.",
+          "Mâm ngũ quả, bánh chưng, mứt Tết, hoa tươi. {mua:mam-bong}",
           "Mâm cỗ mặn hoặc chay theo phong tục từng vùng.",
           "Rượu, trà, hương, nến."
         ]
@@ -819,7 +819,7 @@
       {
         "ul": [
           "Hương, hoa tươi, đèn nến, trầu cau, rượu, trà, nước.",
-          "Mâm ngũ quả bày trên bàn thờ từ lúc này đến hết Tết.",
+          "Mâm ngũ quả bày trên bàn thờ từ lúc này đến hết Tết. {mua:mam-bong}",
           "Tiền vàng: chỉ hóa sau khi hương đã cháy hết. Đồ nào đốt ngay, đồ nào để đến lễ hóa vàng, xem [hướng dẫn đồ đốt từ ngày 23 đến hóa vàng](/hoi-dap/hoa-vang-ong-tao/)."
         ]
       },
@@ -893,7 +893,7 @@
         "ul": [
           "Thắp hương, đọc [văn khấn hóa vàng](/van-khan/hoa-vang/) xin phép tiễn Tổ tiên.",
           "Đợi hương cháy gần hết (khoảng một tuần hương) mới hạ tiền vàng xuống để hóa.",
-          "Hóa ở sân, ban công thoáng, trong thùng hoặc lò đốt chuyên dụng; dùng que dài khều cho vàng cháy hết, không để giấy bay.",
+          "Hóa ở sân, ban công thoáng, trong thùng hoặc lò đốt chuyên dụng; dùng que dài khều cho vàng cháy hết, không để giấy bay. {mua:thung-dot-vang-ma}",
           "Khi vàng đã cháy, nhiều nhà hơ đôi mía qua lửa rồi chặt làm đôi đặt lên đống tro; một số nơi vẩy một chút rượu lên tro như lời tiễn biệt.",
           "Hóa vàng xong mới hạ lễ, dọn mâm cỗ để cả nhà cùng dùng."
         ]

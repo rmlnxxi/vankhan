@@ -95,7 +95,11 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:L%C6%B0_h%C6%B0%C6%A1ng_th%E1%BA%AFp_nhang_th%E1%BB%9D_trong_t%C6%B0_gia.jpg",
       "ratio": 0.75
-    }
+    },
+    "buy": [
+      "huong-sach",
+      "huong-dien"
+    ]
   },
   {
     "slug": "ram",
@@ -188,7 +192,11 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "page": "https://commons.wikimedia.org/wiki/File:B%C3%A0n_th%E1%BB%9D_gia_%C4%91%C3%ACnh_truy%E1%BB%81n_th%E1%BB%91ng.jpg",
       "ratio": 0.75
-    }
+    },
+    "buy": [
+      "huong-sach",
+      "huong-dien"
+    ]
   },
   {
     "slug": "tet-duong-lich",
@@ -290,9 +298,12 @@
     },
     "prep": [
       "Lau ban thờ, thay chén nước sạch, cắm bông hoa tươi.",
-      "Hương; nếu muốn thêm một đĩa quả, chén trà hoặc rượu.",
+      "Hương; nếu muốn thêm một đĩa quả, chén trà hoặc rượu. {mua:huong-sach}",
       "Không cần mâm cỗ, không cần vàng mã.",
       "Thắp nén hương, [khấn ngắn](/van-khan/tet-duong-lich/#khan-ngan) báo năm mới với Gia tiên."
+    ],
+    "buy": [
+      "huong-sach"
     ]
   },
   {
@@ -367,10 +378,15 @@
     "regional": "Miền Bắc thường thả cá chép sống, miền Trung và miền Nam nhiều nơi dùng cá chép giấy; có nhà cúng ở bếp, có nhà cúng ở ban thờ Gia tiên.",
     "prep": [
       "Lau dọn, [bao sái bàn thờ](/hoi-dap/bao-sai-ban-tho/) trước ngày cúng.",
-      "Bộ mũ áo ông Công ông Táo: hai mũ ông, một mũ bà.",
-      "Cá chép sống (miền Bắc) hoặc cá chép giấy.",
+      "Bộ mũ áo ông Công ông Táo: hai mũ ông, một mũ bà. {mua:mu-ao-ong-tao}",
+      "Cá chép sống (miền Bắc) hoặc cá chép giấy. {mua:ca-chep-giay}",
       "Mâm cỗ mặn hoặc chay; hương, hoa, quả, trầu cau, rượu.",
-      "Ở chung cư: hỏi trước điểm đốt vàng mã chung ([xem cách làm](/hoi-dap/cung-ong-tao-chung-cu/))."
+      "Ở chung cư: hỏi trước điểm đốt vàng mã chung ([xem cách làm](/hoi-dap/cung-ong-tao-chung-cu/)). {mua:thung-dot-vang-ma}"
+    ],
+    "buy": [
+      "mu-ao-ong-tao",
+      "ca-chep-giay",
+      "thung-dot-vang-ma"
     ]
   },
   {
@@ -454,7 +470,11 @@
       "page": "https://commons.wikimedia.org/wiki/File:M%C3%A2m_c%C3%BAng_Giao_th%E1%BB%ABa_(1).jpg",
       "ratio": 0.75
     },
-    "regional": "Có nơi cúng Tất niên từ 27, 28 Tết, có nơi đợi đến chiều 30 (hoặc 29); mâm cỗ mỗi miền một khác."
+    "regional": "Có nơi cúng Tất niên từ 27, 28 Tết, có nơi đợi đến chiều 30 (hoặc 29); mâm cỗ mỗi miền một khác.",
+    "buy": [
+      "mam-bong",
+      "huong-sach"
+    ]
   },
   {
     "slug": "giao-thua",
@@ -531,8 +551,12 @@
       "Cúng [Tất niên](/van-khan/tat-nien/mam-cung/) trước đó, chiều 29 hoặc 30 Tết.",
       "Hai mâm: ngoài trời (tiễn, đón quan Hành khiển) và trong nhà (Gia tiên).",
       "Gà trống luộc, xôi, bánh chưng hoặc bánh tét, mâm ngũ quả, hoa tươi.",
-      "Mũ áo quan Hành khiển, vàng mã, muối, gạo, hương, nến.",
+      "Mũ áo quan Hành khiển, vàng mã, muối, gạo, hương, nến. {mua:huong-sach}",
       "Bày lễ từ khoảng 23 giờ, khấn đúng 0 giờ."
+    ],
+    "buy": [
+      "mam-bong",
+      "huong-sach"
     ]
   },
   {
@@ -597,10 +621,14 @@
       "ratio": 0.75
     },
     "prep": [
-      "Mâm ngũ quả, bánh chưng hoặc bánh tét, mứt Tết, hoa tươi trên ban thờ.",
+      "Mâm ngũ quả, bánh chưng hoặc bánh tét, mứt Tết, hoa tươi trên ban thờ. {mua:mam-bong}",
       "Mâm cỗ sáng mùng 1, mặn hoặc chay tùy gia đình.",
-      "Rượu, trà, hương, nến; nhiều nhà giữ hương khói suốt ba ngày Tết.",
+      "Rượu, trà, hương, nến; nhiều nhà giữ hương khói suốt ba ngày Tết. {mua:huong-sach}",
       "Cúng sáng sớm mùng 1, trước khi đi chúc Tết."
+    ],
+    "buy": [
+      "mam-bong",
+      "huong-sach"
     ]
   },
   {
@@ -694,8 +722,11 @@
     "prep": [
       "Mâm cỗ (gà luộc, bánh chưng hoặc bánh tét, giò chả, xôi), mâm ngũ quả.",
       "Vàng mã để hóa; nhiều nơi thêm đôi mía.",
-      "Thùng sắt hóa vàng, chỗ thoáng, xa đồ dễ cháy; chung cư dùng điểm đốt chung.",
+      "Thùng sắt hóa vàng, chỗ thoáng, xa đồ dễ cháy; chung cư dùng điểm đốt chung. {mua:thung-dot-vang-ma}",
       "Chỉ hóa vàng khi hương đã cháy hết ([xem các bước](/van-khan/hoa-vang/mam-cung/))."
+    ],
+    "buy": [
+      "thung-dot-vang-ma"
     ]
   },
   {
@@ -780,7 +811,7 @@
       "ratio": 0.75
     },
     "prep": [
-      "Hương, hoa tươi, đèn nến, mâm ngũ quả, trầu cau.",
+      "Hương, hoa tươi, đèn nến, mâm ngũ quả, trầu cau. {mua:huong-sach}",
       "Xôi, chè hoặc chè trôi nước.",
       "Mâm cỗ chay hoặc mặn tùy gia đình.",
       "Nhiều người đi lễ chùa đầu năm vào dịp này."
@@ -1036,11 +1067,15 @@
       "ratio": 0.75
     },
     "prep": [
-      "Lau dọn ban Thần Tài – Thổ Địa, thay nước, cắm hoa tươi.",
+      "Lau dọn ban Thần Tài – Thổ Địa, thay nước, cắm hoa tươi. {mua:ban-tho-than-tai}",
       "Heo quay hoặc thịt ba chỉ luộc, tôm, trứng luộc, xôi.",
       "Hoa quả, rượu, trà, hương, nến; vàng mã Thần Tài nếu có thói quen.",
       "Cúng buổi sáng, trước khi mở cửa hàng.",
       "Mua vàng ngày vía là tục mới có, không bắt buộc."
+    ],
+    "buy": [
+      "ban-tho-than-tai",
+      "huong-sach"
     ]
   },
   {
@@ -1197,7 +1232,11 @@
       "Ba lễ theo thứ tự: lễ Phật (nếu có ban thờ Phật), Gia tiên, rồi cúng chúng sinh.",
       "Mâm Gia tiên mặn hoặc chay; hương, hoa, quả, rượu, trà.",
       "Mâm chúng sinh ngoài trời: cháo trắng loãng, gạo, muối, bỏng ngô, bánh đa, khoai, mía; không cúng đồ mặn.",
-      "Ở chung cư: đốt vàng mã ở điểm đốt chung ([xem lưu ý](/hoi-dap/dot-vang-ma-chung-cu/))."
+      "Ở chung cư: đốt vàng mã ở điểm đốt chung ([xem lưu ý](/hoi-dap/dot-vang-ma-chung-cu/)). {mua:thung-dot-vang-ma}"
+    ],
+    "buy": [
+      "thung-dot-vang-ma",
+      "huong-sach"
     ]
   },
   {
@@ -1637,7 +1676,12 @@
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
       "page": "https://commons.wikimedia.org/wiki/File:Ph%C3%B2ng_th%E1%BB%9D_c%C3%BAng.jpg",
       "ratio": 0.75
-    }
+    },
+    "buy": [
+      "ban-tho-treo-tuong",
+      "bat-huong",
+      "tu-tho"
+    ]
   },
   {
     "slug": "dong-tho",

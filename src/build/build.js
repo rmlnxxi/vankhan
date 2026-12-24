@@ -17,6 +17,7 @@ const CATS = read('categories.json');
 const PRAYERS = read('prayers.json');
 const ARTICLES = read('articles.json');
 const EVENTS = read('events.json');
+const SHOP = read('shop.json').items;
 const GUIDES = read('guides.json').map((g) => Object.assign({ kind: 'guide' }, g));
 
 const SITE = { url: (process.env.SITE_URL || 'https://vankhan.org').replace(/\/$/, ''), name: 'Văn Khấn' };
@@ -41,7 +42,17 @@ const articlesFor = (slug) => ARTICLES.filter((a) => a.parent === slug || (a.als
 const mainPrayer = (a) => prayer(a.kind === 'guide' ? a.for[0] : a.parent);
 // Văn bản có liên kết nội bộ dạng [chữ](/duong-dan/)
 const LINKS = [];
-function md(t, from) { return esc(t).replace(/\[([^\]]+)\]\((\/[a-z0-9\-\/#]*)\)/g, (m, txt, href) => { LINKS.push({ from, href }); return '<a href="' + href + '">' + txt + '</a>'; }); }
+function md(t, from) { return buyTokens(esc(t), from).replace(/\[([^\]]+)\]\((\/[a-z0-9\-\/#]*)\)/g, (m, txt, href) => { LINKS.push({ from, href }); return '<a href="' + href + '">' + txt + '</a>'; }); }
+// {mua:id} trong nội dung → link mua tham khảo (affiliate) ngay dưới dòng đó; món chưa có url thì bỏ qua
+const BUY_USED = new Set();
+function buyLink(id, from) {
+  const x = SHOP.find((y) => y.id === id);
+  if (!x) { warnings.push((from || '') + ': {mua:' + id + '} không có trong shop.json'); return ''; }
+  if (!x.url) return '';
+  BUY_USED.add(id);
+  return '<a class="buy" href="' + esc(x.url) + '" rel="sponsored nofollow noopener" target="_blank">' + ic('bag') + '<span>Tham khảo ' + esc(x.name.charAt(0).toLowerCase() + x.name.slice(1)) + ' trên Shopee</span></a>';
+}
+const buyTokens = (h, from) => h.replace(/\s*\{mua:([a-z0-9-]+)\}/g, (m, id) => buyLink(id, from));
 const blocksHtml = (blocks, from) => blocks.map((b) => b.h2 ? '<h2>' + esc(b.h2) + '</h2>' : b.p ? '<p>' + md(b.p, from) + '</p>' : b.ul ? '<ul>' + b.ul.map((li) => '<li>' + md(li, from) + '</li>').join('') + '</ul>' : b.tip ? '<p class="tip"><strong>Lưu ý:</strong> ' + md(b.tip, from) + '</p>' : '').join('\n');
 const ldJson = (o) => '<script type="application/ld+json">' + JSON.stringify(o).replace(/</g, '\\u003c') + '</script>';
 
@@ -57,6 +68,7 @@ const ICONS = {
   clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   star: '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/>',
   right: '<path d="M9 6l6 6-6 6"/>',
+  bag: '<path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
   baby: '<circle cx="12" cy="8" r="4.5"/><path d="M10.3 8.2h.01M13.7 8.2h.01M10.8 10.2c.7.5 1.7.5 2.4 0"/><path d="M5 21c.6-3.9 3.4-6.5 7-6.5s6.4 2.6 7 6.5"/>',
   temple: '<path d="M2.5 9.5L12 4l9.5 5.5"/><path d="M5 9v1.5h14V9"/><path d="M6.5 10.5V19M17.5 10.5V19M10 19v-5h4v5"/><path d="M3.5 19.5h17"/>',
   tray: '<path d="M3 16h18M5 16a7 7 0 0114 0"/><path d="M12 6.5v2.5M4 19h16"/>',
@@ -293,6 +305,7 @@ const SPOT_JS = "(function(){var t=new Date();t.setHours(0,0,0,0);var D=function
 const eventsInline = () => 'window.VK_EVENTS=' + JSON.stringify(EVENTS) + ';';
 
 /* ---------------- Components ---------------- */
+
 function prayerRow(p, withArticles) {
   const arts = withArticles ? articlesFor(p.slug).filter((a) => a.parent === p.slug) : [];
   return '<li><a class="row" href="' + prayerUrl(p) + '"><span class="pi">' + ic(byCat(p.category).icon) + '</span><span class="pt"><b>' + esc(p.title) + '</b><small>' + esc(p.occasion) + '</small></span><span class="chev">' + ic('right') + '</span></a>' +
@@ -329,7 +342,9 @@ function articleLd(o) {
 
 /* ---------------- Pages ---------------- */
 const pages = []; // {path, html, lastmod, noindex}
-function add(path_, html, lastmod, noindex) { pages.push({ path: path_, html, lastmod: lastmod || TODAY_ISO, noindex }); }
+const BUY_NOTE = '<p class="buy-note">Các link “Tham khảo… trên Shopee” là link liên kết: Văn Khấn có thể nhận một khoản hoa hồng nhỏ khi bạn mua, giá của bạn không thay đổi.</p>';
+function add(path_, html, lastmod, noindex) {
+  if (html.includes('class="buy"')) html = html.includes('</article>') ? html.replace('</article>', BUY_NOTE + '</article>') : html.replace('</main>', '<div class="wrap">' + BUY_NOTE + '</div></main>'); pages.push({ path: path_, html, lastmod: lastmod || TODAY_ISO, noindex }); }
 const C_HOME = { name: 'Trang chủ', path: '/' }, C_VK = { name: 'Văn khấn', path: '/van-khan/' };
 
 // Bài văn khấn
@@ -349,6 +364,7 @@ PRAYERS.forEach((p) => {
 <header class="page-head"><a class="chip" href="/van-khan/#${cat.id}">${esc(cat.short)}</a><h1>${esc(p.title)}</h1><p class="lead">${esc(p.intro)}</p><p class="updated">Cập nhật: <time datetime="${p.updated}">${vnIso(p.updated)}</time></p></header>
 ${p.meaning ? '<section class="meaning" aria-labelledby="mean-h">' + figureHtml(p) + '<h2 id="mean-h">' + esc(p.meaningTitle) + '</h2>' + p.meaning.map((t) => '<p>' + esc(t) + '</p>').join('') + '</section>' : figureHtml(p)}
 <dl class="card facts">${facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('')}</dl>
+${p.buy ? (() => { const l = p.buy.map((id) => buyLink(id, prayerUrl(p))).join(''); return l ? '<div class="buy-row no-print"><b>Đồ lễ, đồ thờ tham khảo</b>' + l + '</div>' : ''; })() : ''}
 ${p.regional ? '<p class="region">' + ic('map') + '<span><b>Phong tục mỗi nơi một khác.</b> ' + esc(p.regional) + ' Dưới đây là bài khấn phổ biến, đầy đủ và được nhiều người sử dụng nhất; bạn có thể điều chỉnh lời khấn cho hợp với phong tục gia đình, địa phương mình.</span></p>' : ''}
 ${multi ? '<nav class="seg" role="tablist" aria-label="Chọn bài khấn">' + p.variants.map((v, i) => '<a role="tab" href="#' + v.id + '" aria-controls="' + v.id + '" aria-selected="' + (i === 0) + '">' + esc(v.label) + '</a>').join('') + '</nav>' : ''}
 ${variants}
@@ -487,6 +503,7 @@ add('/gioi-thieu/', layout({ path: '/gioi-thieu/', title: 'Giới thiệu Văn K
   body: `<article class="article-body"><header class="page-head"><h1>Giới thiệu Văn Khấn</h1></header>
 <p>Văn Khấn (vankhan.org) là trang tổng hợp các bài văn khấn truyền thống của người Việt: văn khấn mùng 1, ngày Rằm, lễ Tết, Thần Tài, Rằm tháng Bảy, ngày giỗ, nhập trạch… kèm lịch âm, ngày giờ hoàng đạo.</p>
 <h2>Mục đích</h2><p>Giúp mọi gia đình dễ dàng tìm đúng bài khấn cho từng dịp, hiểu ý nghĩa của lễ cúng, đọc rõ ràng trên điện thoại và chuẩn bị lễ vật chu đáo.</p>
+<h2>Link mua tham khảo</h2><p>Ở một số món đồ lễ, đồ thờ, chúng tôi đặt link “Tham khảo… trên Shopee” để bạn tiện xem mẫu và giá. Đây là link liên kết (affiliate): nếu bạn mua qua link, Văn Khấn có thể nhận một khoản hoa hồng nhỏ từ Shopee, giá bạn trả không thay đổi. Khoản này giúp duy trì trang miễn phí. Nội dung bài khấn và lời khuyên không phụ thuộc vào việc bạn có mua hay không; những món không bắt buộc, chúng tôi vẫn ghi rõ là không bắt buộc.</p>
 <h2>Cách biên soạn nội dung</h2><ul><li>Bài khấn được tổng hợp, đối chiếu từ sách <em>Văn khấn cổ truyền Việt Nam</em> (NXB Văn hóa Thông tin) và các bài viết phổ biến trên báo chí (Znews, VTC News, Báo Hà Tĩnh, Báo Quốc tế…). Nguồn tham khảo được ghi cuối mỗi bài khấn.</li><li>Mỗi bài chia rõ đối tượng khấn (Thần linh, Thổ địa, Gia tiên) và thời điểm cúng.</li><li>Lịch âm tính theo múi giờ Việt Nam (GMT+7).</li><li>Ảnh minh họa lấy từ Wikimedia Commons theo giấy phép tự do (CC0, CC BY, CC BY-SA); tác giả và giấy phép ghi ngay dưới từng ảnh. Ảnh đã được cắt khung, thu nhỏ để trang tải nhanh.</li>${PRAYERS.concat(ARTICLES, GUIDES).some((x) => x.image && x.image.ai) ? '<li>Một số ảnh minh họa được tạo bằng AI theo phong cách mộc mạc, gần với đời sống thường ngày; những ảnh này được ghi rõ “Ảnh minh họa tạo bằng AI” ngay dưới ảnh.</li>' : ''}</ul>
 <h2>Lưu ý</h2><p>Phong tục thờ cúng có khác biệt giữa các vùng miền và từng gia đình. Nội dung trên Văn Khấn mang tính tham khảo; điều quan trọng nhất vẫn là lòng thành kính.</p></article>` }));
 
@@ -511,4 +528,7 @@ fs.writeFileSync(path.join(DIST, 'assets', 'search.json'), SEARCH_JSON);
 fs.writeFileSync(path.join(DIST, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + SITE.url + '/sitemap.xml\n');
 
 console.log('✔ Đã build ' + pages.length + ' trang → dist/ (ngày build ' + vnDate(TODAY) + ')');
+// Gợi ý mua: trang trong 'on' phải tồn tại, url phải là https
+SHOP.forEach((x) => { check(!x.url || /^https:\/\//.test(x.url), 'shop.json ' + x.id + ': url phải bắt đầu bằng https://'); });
+console.log('ℹ Link mua tham khảo: ' + BUY_USED.size + '/' + SHOP.length + ' món đang được dùng' + (SHOP.length - BUY_USED.size ? ' (chưa dùng: ' + SHOP.filter((x) => !BUY_USED.has(x.id)).map((x) => x.id).join(', ') + ')' : ''));
 if (warnings.length) { console.log('⚠ Cảnh báo nội dung:'); warnings.forEach((w) => console.log('  - ' + w)); }

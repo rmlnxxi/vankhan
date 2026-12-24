@@ -352,7 +352,7 @@ svg{flex:none}
   .menu-nav{grid-template-columns:repeat(5,minmax(0,1fr))}
 }
 /* Khối "Sắp đến" (trang chủ) */
-.spot{display:grid;margin:8px 0 24px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid #EAD6AE;box-shadow:0 6px 18px rgba(122,59,30,.14)}
+.spot{display:grid;grid-template-columns:minmax(0,1fr);margin:8px 0 24px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid #EAD6AE;box-shadow:0 6px 18px rgba(122,59,30,.14)}
 .spot[hidden]{display:none}
 .spot-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--gold-soft)}
 .spot-b{padding:14px 16px 16px;background:linear-gradient(180deg,var(--gold-tint),#fff 70%)}
@@ -378,3 +378,12 @@ svg{flex:none}
 .spot-prep a{color:var(--brand);font-weight:600}
 .spot-t{font-size:.9rem;color:var(--text);background:#fff;border-left:3px solid var(--gold);padding:6px 10px;margin-bottom:12px}
 @media (min-width:768px){.spot-img{max-height:none}.spot{align-items:stretch}}
+/* Link mua tham khảo (affiliate), nằm ngay dưới món đồ */
+.buy{display:flex;align-items:center;gap:6px;width:fit-content;max-width:100%;margin-top:6px;min-height:36px;padding:4px 12px 4px 10px;border-radius:18px;background:#FFF4EC;border:1px solid #F3C9AE;color:#B4441C;font-size:.84rem;font-weight:600;line-height:1.3;text-decoration:none}
+.buy:hover{background:#FFE8D9;color:#8F3415}
+.buy svg{flex:none;width:16px;height:16px}
+.buy-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:-4px 0 18px}
+.buy-row b{width:100%;font-size:.9rem;color:var(--brand-dark)}
+.buy-row .buy{margin-top:0}
+.buy-note{font-size:.78rem;color:var(--muted);margin:20px 0 4px}
+.spot-prep .buy{margin-top:4px}

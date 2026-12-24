@@ -1,0 +1,77 @@
+{
+ "note": "Link mua tham khảo (Shopee Affiliate). Trong nội dung dùng {mua:id} ở cuối dòng để hiện link ngay dưới dòng đó; bài khấn dùng trường \"buy\". \"search\" là link gốc đã chuyển thành \"url\".",
+ "items": [
+  {
+   "id": "mu-ao-ong-tao",
+   "name": "Mũ áo ông Công ông Táo",
+   "search": "https://shopee.vn/search?keyword=m%C5%A9%20%C3%A1o%20%C3%B4ng%20c%C3%B4ng%20%C3%B4ng%20t%C3%A1o",
+   "url": "https://s.shopee.vn/1BOvY8moGk"
+  },
+  {
+   "id": "ca-chep-giay",
+   "name": "Cá chép giấy cúng ông Táo",
+   "search": "https://shopee.vn/search?keyword=c%C3%A1%20ch%C3%A9p%20gi%E1%BA%A5y%20c%C3%BAng%20%C3%B4ng%20t%C3%A1o",
+   "url": "https://s.shopee.vn/115VLpnRbj"
+  },
+  {
+   "id": "thung-dot-vang-ma",
+   "name": "Thùng đốt vàng mã có nắp",
+   "search": "https://shopee.vn/search?keyword=th%C3%B9ng%20%C4%91%E1%BB%91t%20v%C3%A0ng%20m%C3%A3%20inox%20c%C3%B3%20n%E1%BA%AFp",
+   "url": "https://s.shopee.vn/1W1lwklXaq"
+  },
+  {
+   "id": "huong-sach",
+   "name": "Hương (nhang) sạch",
+   "search": "https://shopee.vn/search?keyword=nhang%20s%E1%BA%A1ch%20tr%E1%BA%A7m%20h%C6%B0%C6%A1ng",
+   "url": "https://s.shopee.vn/1LiLkRmAvp"
+  },
+  {
+   "id": "ban-tho-treo-tuong",
+   "name": "Bàn thờ treo tường",
+   "search": "https://shopee.vn/search?keyword=b%C3%A0n%20th%E1%BB%9D%20treo%20t%C6%B0%E1%BB%9Dng",
+   "url": "https://s.shopee.vn/1qecLMkGuw"
+  },
+  {
+   "id": "tu-tho",
+   "name": "Tủ thờ",
+   "search": "https://shopee.vn/search?keyword=t%E1%BB%A7%20th%E1%BB%9D%20chung%20c%C6%B0",
+   "url": "https://s.shopee.vn/2LaswKXfYB"
+  },
+  {
+   "id": "ban-tho-than-tai",
+   "name": "Bàn thờ Thần Tài – Thổ Địa",
+   "search": "https://shopee.vn/search?keyword=b%C3%A0n%20th%E1%BB%9D%20th%E1%BA%A7n%20t%C3%A0i",
+   "url": "https://s.shopee.vn/1W1lwnaqF2"
+  },
+  {
+   "id": "huong-dien",
+   "name": "Hương điện, đèn thờ điện",
+   "search": "https://shopee.vn/search?keyword=nhang%20%C4%91i%E1%BB%87n%20th%E1%BB%9D",
+   "url": "https://s.shopee.vn/1LiLkUbTa1"
+  },
+  {
+   "id": "bat-huong",
+   "name": "Bát hương sứ",
+   "search": "https://shopee.vn/search?keyword=b%C3%A1t%20h%C6%B0%C6%A1ng%20s%E1%BB%A9%20b%C3%A1t%20tr%C3%A0ng",
+   "url": "https://s.shopee.vn/1qecLPZZZ8"
+  },
+  {
+   "id": "nuoc-lau-do-dong",
+   "name": "Nước lau đồ đồng",
+   "search": "https://shopee.vn/search?keyword=n%C6%B0%E1%BB%9Bc%20lau%20%C4%91%E1%BB%93%20%C4%91%E1%BB%93ng",
+   "url": "https://s.shopee.vn/1gLC96aCu7"
+  },
+  {
+   "id": "bo-do-dong",
+   "name": "Bộ tam sự bằng đồng",
+   "search": "https://shopee.vn/search?keyword=b%E1%BB%99%20tam%20s%E1%BB%B1%20%C4%91%E1%BB%93ng",
+   "url": "https://s.shopee.vn/qm59bKYpV"
+  },
+  {
+   "id": "mam-bong",
+   "name": "Mâm bồng, đĩa thờ",
+   "search": "https://shopee.vn/search?keyword=m%C3%A2m%20b%E1%BB%93ng%20th%E1%BB%9D",
+   "url": "https://s.shopee.vn/115VLuJvUY"
+  }
+ ]
+}

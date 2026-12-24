@@ -21,8 +21,8 @@
       },
       {
         "ul": [
-          "Bộ mũ áo ông Công ông Táo: hai mũ ông (có cánh chuồn), một mũ bà, kèm áo và hia giấy. Nhiều nơi chọn màu mũ áo theo hành của năm, nhưng đây không phải điều bắt buộc.",
-          "Cá chép: miền Bắc thường dùng 1 hoặc 3 con cá chép sống thả trong chậu nước; miền Trung, miền Nam phần nhiều dùng cá chép giấy. Một số nơi dùng ngựa giấy làm phương tiện.",
+          "Bộ mũ áo ông Công ông Táo: hai mũ ông (có cánh chuồn), một mũ bà, kèm áo và hia giấy. Nhiều nơi chọn màu mũ áo theo hành của năm, nhưng đây không phải điều bắt buộc. {mua:mu-ao-ong-tao}",
+          "Cá chép: miền Bắc thường dùng 1 hoặc 3 con cá chép sống thả trong chậu nước; miền Trung, miền Nam phần nhiều dùng cá chép giấy. Một số nơi dùng ngựa giấy làm phương tiện. {mua:ca-chep-giay}",
           "Vàng mã (tiền vàng, thoi vàng) với lượng vừa phải.",
           "Hương, hoa, quả, trầu cau, rượu, nước và mâm cỗ tùy điều kiện (xem [mâm cúng ông Công ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/))."
         ]
@@ -1241,7 +1241,7 @@
       },
       {
         "ul": [
-          "Dùng cá chép giấy, đi kèm bộ mũ áo, hóa cùng vàng mã. Cách này gọn, được nhiều gia đình miền Trung và miền Nam dùng từ lâu.",
+          "Dùng cá chép giấy, đi kèm bộ mũ áo, hóa cùng vàng mã. Cách này gọn, được nhiều gia đình miền Trung và miền Nam dùng từ lâu. {mua:ca-chep-giay}",
           "Nếu dùng cá sống: thả cá vào chậu hoặc xô nước đặt cạnh mâm lễ, cúng xong mang ra hồ, sông có nước sạch gần nhất. Một số khu đô thị có hồ nội khu và có điểm thả cá riêng; hỏi ban quản lý trước.",
           "Thả nhẹ nhàng sát mặt nước, không ném cá từ trên cầu, bờ kè cao. Mang xô về, không thả cả túi nilon xuống hồ.",
           "Không thả cá vào bể bơi, đài phun nước, bể cảnh quan của tòa nhà, hay đổ xuống bồn cầu, cống rãnh.",
@@ -1264,7 +1264,7 @@
       },
       {
         "ul": [
-          "Nhà đất có sân: hóa vàng trong thùng sắt ngoài sân, tránh xa đồ dễ cháy, dập tro khi đã tàn.",
+          "Nhà đất có sân: hóa vàng trong thùng sắt ngoài sân, tránh xa đồ dễ cháy, dập tro khi đã tàn. {mua:thung-dot-vang-ma}",
           "Nhà gần ao hồ: thả cá ngay sau khi hóa vàng, càng sớm cá càng khỏe.",
           "Nhà phố không có sân: giống chung cư, hóa ở nơi thoáng, an toàn hoặc điểm hóa vàng chung của tổ dân phố."
         ]
@@ -1327,7 +1327,7 @@
       {
         "ul": [
           "Đợi hương cháy hết mới hạ vàng mã mang đi hóa.",
-          "Đốt từng ít một trong thùng, dùng que dài khều cho cháy hết, không để giấy bay.",
+          "Đốt từng ít một trong thùng, dùng que dài khều cho cháy hết, không để giấy bay. {mua:thung-dot-vang-ma}",
           "Đứng trông đến khi tàn hẳn, dập tro bằng nước.",
           "Không mang vàng mã đang cháy dở lên thang máy, không vứt tro vào thùng rác của tòa nhà khi còn nóng."
         ]
@@ -1404,7 +1404,7 @@
         "ul": [
           "Chỉ có ban thờ Gia tiên: phổ biến nhất. Khi khấn mùng 1, ngày Rằm vẫn kính mời Thần linh, Thổ địa trước rồi đến Tổ tiên, như [bài khấn mùng 1](/van-khan/mung-1/#gia-tien).",
           "Ban thờ Gia tiên có thêm một bát hương Thổ Công riêng, cho gia đình muốn thờ riêng; vị trí đặt bát hương theo nếp từng nhà, từng vùng.",
-          "Thêm ban Thần Tài – Thổ Địa: chủ yếu ở nhà có kinh doanh, buôn bán, kể cả bán hàng online. Xem [Thần Tài và Thổ Địa khác nhau thế nào](/hoi-dap/than-tai-tho-dia/)."
+          "Thêm ban Thần Tài – Thổ Địa: chủ yếu ở nhà có kinh doanh, buôn bán, kể cả bán hàng online. Xem [Thần Tài và Thổ Địa khác nhau thế nào](/hoi-dap/than-tai-tho-dia/). {mua:ban-tho-than-tai}"
         ]
       },
       {
@@ -1695,7 +1695,7 @@
           "Bát hương Gia tiên, ảnh thờ, bài vị: mang theo, vì thờ Tổ tiên đi theo gia đình.",
           "Bát hương Thần Tài – Thổ Địa: nhiều nhà mang theo, nhiều nhà lập mới ở nơi mới; cả hai cách đều phổ biến.",
           "Bát hương Thổ Công (Táo quân) riêng: thường không mang theo, nhà mới sẽ lập lại.",
-          "Bàn thờ, đồ thờ (lọ hoa, đèn, mâm bồng): mang theo được; nếu đồ đã cũ hỏng, có thể thay mới."
+          "Bàn thờ, đồ thờ (lọ hoa, đèn, mâm bồng): mang theo được; nếu đồ đã cũ hỏng, có thể thay mới. {mua:bo-do-dong}"
         ]
       },
       {
@@ -1733,7 +1733,7 @@
         "h2": "Nếu không mang bát hương theo"
       },
       {
-        "p": "Có gia đình muốn lập bát hương mới ở nhà mới. Khi đó, bát hương cũ không vứt bỏ tùy tiện: nhiều nơi gửi lên chùa, đền, hoặc hóa (đốt) bát hương cũ, lấy tro chôn ở gốc cây, nơi sạch sẽ. Lập bát hương mới nên nhờ người có kinh nghiệm hoặc nhà chùa giúp."
+        "p": "Có gia đình muốn lập bát hương mới ở nhà mới. Khi đó, bát hương cũ không vứt bỏ tùy tiện: nhiều nơi gửi lên chùa, đền, hoặc hóa (đốt) bát hương cũ, lấy tro chôn ở gốc cây, nơi sạch sẽ. Lập bát hương mới nên nhờ người có kinh nghiệm hoặc nhà chùa giúp. {mua:bat-huong}"
       },
       {
         "tip": "Nếu bát hương bị nghiêng, đổ trong lúc chuyển, đừng quá lo: dọn sạch, đặt lại, thắp hương xin lỗi. Xem thêm [lỡ có sơ suất khi cúng](/hoi-dap/su-co-khi-cung/)."
@@ -1807,7 +1807,7 @@
       },
       {
         "ul": [
-          "Có thể dùng tủ thờ hoặc bàn thờ treo tường gọn, đặt ở tầng tiện nhất cho gia đình.",
+          "Có thể dùng tủ thờ hoặc bàn thờ treo tường gọn, đặt ở tầng tiện nhất cho gia đình. {mua:tu-tho}",
           "Đảm bảo phía trước ban thờ có khoảng trống để đứng khấn, phía trên không có vật nặng.",
           "Nếu phải chọn giữa “đúng sách” và “tiện thắp hương”, nhiều người khuyên chọn chỗ mà gia đình chăm hương khói được thường xuyên."
         ]
@@ -1856,7 +1856,7 @@
         "h2": "Bàn thờ treo tường có được không?"
       },
       {
-        "p": "Được, và rất phổ biến ở căn hộ, nhà phố nhỏ. Bàn thờ treo tường gọn, đặt cao nên trang nghiêm, lại không chiếm diện tích sàn. Lưu ý:"
+        "p": "Được, và rất phổ biến ở căn hộ, nhà phố nhỏ. Bàn thờ treo tường gọn, đặt cao nên trang nghiêm, lại không chiếm diện tích sàn. Lưu ý: {mua:ban-tho-treo-tuong}"
       },
       {
         "ul": [
@@ -1873,7 +1873,7 @@
           "Phòng khách: vị trí phổ biến nhất, chọn bức tường kín, không đối diện cửa chính, cửa nhà vệ sinh.",
           "Căn studio: chọn góc xa giường và bếp, có thể dùng kệ, vách gỗ, rèm để tách riêng góc thờ.",
           "Không đặt dưới dầm, dưới điều hòa, cạnh tivi loa lớn.",
-          "Dùng tủ thờ (vừa là ban thờ vừa có ngăn đựng đồ lễ) nếu không muốn khoan tường."
+          "Dùng tủ thờ (vừa là ban thờ vừa có ngăn đựng đồ lễ) nếu không muốn khoan tường. {mua:tu-tho}"
         ]
       },
       {
@@ -1882,7 +1882,7 @@
       {
         "ul": [
           "Một bát hương Gia tiên, một lọ hoa, đĩa quả, chén nước là đủ.",
-          "Bàn thờ Thần Tài nếu có kinh doanh; nếu không, có thể chưa cần.",
+          "Bàn thờ Thần Tài nếu có kinh doanh; nếu không, có thể chưa cần. {mua:ban-tho-than-tai}",
           "Không cần nhiều tượng, đồ thờ cầu kỳ; giữ sạch sẽ là quan trọng nhất."
         ]
       },
@@ -1985,7 +1985,7 @@
         "ul": [
           "Thuê cả nhà, cả căn hộ ở lâu dài (gia đình): nhiều gia đình lập ban thờ Gia tiên như nhà mình, kèm lễ nhập trạch đơn giản.",
           "Ở trọ tập thể, thuê phòng ngắn hạn: không cần lập bàn thờ; vẫn có thể thắp hương ở nhà bố mẹ, ở quê, hoặc lên chùa vào ngày rằm, mùng 1.",
-          "Kinh doanh trên nhà thuê: nhiều người lập ban Thần Tài – Thổ Địa ở cửa hàng."
+          "Kinh doanh trên nhà thuê: nhiều người lập ban Thần Tài – Thổ Địa ở cửa hàng. {mua:ban-tho-than-tai}"
         ]
       },
       {
@@ -2003,7 +2003,7 @@
       },
       {
         "ul": [
-          "Dùng hương điện, đèn thờ điện: vẫn giữ được ý nghĩa hương khói, không khói, không lửa.",
+          "Dùng hương điện, đèn thờ điện: vẫn giữ được ý nghĩa hương khói, không khói, không lửa. {mua:huong-dien}",
           "Chỉ dâng hoa tươi, quả, chén nước sạch, và khấn thầm ngày rằm, mùng 1.",
           "Thờ vọng: không lập bàn thờ, ngày giỗ, lễ Tết về quê hoặc nhà người thân thắp hương.",
           "Lên chùa, đền gần nhà thắp hương vào các ngày lễ."
@@ -2073,7 +2073,7 @@
         "ul": [
           "Thắp hương, khấn xin phép Thần linh, Gia tiên cho được lau dọn ban thờ (khấn ngắn, nêu tên tín chủ, địa chỉ).",
           "Đợi hương cháy hết mới bắt đầu.",
-          "Lau đồ thờ (đèn, lọ hoa, mâm bồng, chén nước) bằng khăn sạch, nước ấm; nhiều nơi dùng nước ngũ vị hương hoặc rượu gừng pha loãng.",
+          "Lau đồ thờ (đèn, lọ hoa, mâm bồng, chén nước) bằng khăn sạch, nước ấm; nhiều nơi dùng nước ngũ vị hương hoặc rượu gừng pha loãng. {mua:nuoc-lau-do-dong}",
           "Lau bát hương bên ngoài nhẹ nhàng, giữ nguyên vị trí; không nhấc lên, không xoay.",
           "Rút bớt chân hương: chỉ giữ lại số lẻ (3, 5 hoặc 7 chân), không rút hết.",
           "Đặt lại đồ thờ đúng chỗ cũ, thay nước, cắm hoa, bày quả rồi thắp hương."
