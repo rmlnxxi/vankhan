@@ -10,9 +10,10 @@
     "backgroundColor": "#FAF6EF",
     "ios": {
       "bundleIdentifier": "org.vankhan.app",
-      "supportsTablet": true,
+      "supportsTablet": false,
       "infoPlist": {
-        "ITSAppUsesNonExemptEncryption": false
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleDevelopmentRegion": "vi"
       }
     },
     "android": {
@@ -22,7 +23,12 @@
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
-      }
+      },
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -42,9 +48,11 @@
       [
         "expo-notifications",
         {
-          "color": "#7A3B1E"
+          "color": "#7A3B1E",
+          "icon": "./assets/notification-icon.png"
         }
       ]
-    ]
+    ],
+    "description": "Văn khấn cổ truyền Việt Nam, lịch âm, giờ hoàng đạo và nhắc lịch cúng, ngày giỗ."
   }
 }

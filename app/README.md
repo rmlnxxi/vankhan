@@ -8,9 +8,11 @@ App **không có nội dung riêng**. Mọi bài khấn, bài phụ, hỏi đáp
 
 Script `scripts/sync-content.js` chép những thứ đó vào `src/data/` và `assets/content-images/`. Hai thư mục này không đưa lên git. Script tự chạy khi `npm install` hoặc `npm start`.
 
-Sửa bài trên web (content/*.json) thì app cũng có bài mới. Muốn người dùng app nhận được bài mới thì phải ra bản app mới (hoặc cập nhật qua mạng, làm sau).
+**Cập nhật bài qua mạng:** mỗi lần web build (hằng đêm hoặc khi push), web xuất `https://vankhan.org/app/version.json` và `content.json` (code chung ở `src/build/app-data.js`). App kiểm tra tối đa 6 tiếng một lần; có bản mới thì tải về, dùng từ lần mở app sau. Sửa bài không cần ra bản app mới. Bài mới có ảnh chưa đóng gói trong app thì app lấy ảnh từ web.
 
-## Chạy thử trên điện thoại (không cần Mac, không cần tài khoản)
+Đổi cấu trúc dữ liệu kiểu app cũ không đọc được (đổi tên trường, đổi kiểu): tăng `FORMAT` trong `src/build/app-data.js` **và** `app/src/lib/content.js`, rồi ra bản app mới. App cũ sẽ bỏ qua dữ liệu format mới và giữ bản đang có.
+
+## Chạy thử trên điện thoại (không cần Mac)
 
 1. Cài app **Expo Go** trên điện thoại (App Store / Google Play).
 2. Trên máy tính, trong thư mục `app/`:
@@ -18,7 +20,7 @@ Sửa bài trên web (content/*.json) thì app cũng có bài mới. Muốn ngư
    npm install
    npm start
    ```
-3. Màn hình hiện mã QR. Android: mở Expo Go, quét mã. iPhone: mở Camera, quét mã.
+3. Màn hình hiện mã QR. Android: mở Expo Go, quét mã. iPhone: mở Camera, quét mã (iPhone cần đăng nhập cùng một tài khoản Expo miễn phí ở cả Expo Go và máy tính: `npx expo login`).
    Điện thoại và máy tính phải chung một mạng Wi-Fi.
 
 Chỉ xem trên trình duyệt: `npm run web`. Riêng nhắc lịch không chạy trên trình duyệt.
@@ -36,7 +38,9 @@ Chỉ xem trên trình duyệt: `npm run web`. Riêng nhắc lịch không chạ
 
 App không có tài khoản và không có máy chủ. Mọi thứ lưu ngay trên điện thoại.
 
-## Đưa lên App Store / Google Play (làm sau)
+## Đưa lên App Store / Google Play
+
+Hồ sơ store (tên, mô tả, từ khóa, khai báo quyền riêng tư, các bước build) ở `docs/app-store.md`, ảnh ở `docs/store/`.
 
 Dùng Expo Build (EAS) để đóng gói trên máy chủ của Expo, không cần máy Mac:
 `npx eas-cli@latest build`, sau đó `npx eas-cli@latest submit`. Trước bước này cần:

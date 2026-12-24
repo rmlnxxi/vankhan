@@ -2,8 +2,17 @@ import { Linking } from 'react-native';
 import { Stack } from 'expo-router';
 import Constants from 'expo-constants';
 import { H1, H2, List, Muted, P, Row, Screen } from '../components/UI';
+import { CONTENT_INFO } from '../lib/content';
 
 const EMAIL = 'lienhe@vankhan.org';
+
+// Ngày của bộ nội dung đang dùng (đóng gói sẵn hoặc tải qua mạng), theo giờ Việt Nam
+function contentDate() {
+  const t = new Date(new Date(CONTENT_INFO.builtAt).getTime() + 7 * 3600 * 1000);
+  if (isNaN(t)) return '';
+  const p = (n) => String(n).padStart(2, '0');
+  return p(t.getUTCDate()) + '/' + p(t.getUTCMonth() + 1) + '/' + t.getUTCFullYear();
+}
 
 export default function About() {
   return (
@@ -25,9 +34,11 @@ export default function About() {
         <List>
           <Row icon="info" title={'Góp ý, báo lỗi: ' + EMAIL} onPress={() => Linking.openURL('mailto:' + EMAIL)} />
           <Row icon="book" title="Website vankhan.org" onPress={() => Linking.openURL('https://vankhan.org/')} />
-          <Row icon="info" title="Chính sách bảo mật" onPress={() => Linking.openURL('https://vankhan.org/chinh-sach-bao-mat/')} last />
+          <Row icon="info" title="Chính sách bảo mật" onPress={() => Linking.openURL('https://vankhan.org/chinh-sach-bao-mat/#app')} last />
         </List>
-        <Muted>Ảnh trong app lấy từ Wikimedia Commons, ghi rõ tác giả và giấy phép dưới mỗi ảnh. Phiên bản {Constants.expoConfig ? Constants.expoConfig.version : ''}</Muted>
+        <Muted>Ảnh trong app lấy từ Wikimedia Commons, ghi rõ tác giả và giấy phép dưới mỗi ảnh.{'\n'}
+          Phiên bản {Constants.expoConfig ? Constants.expoConfig.version : ''} · Nội dung cập nhật {contentDate()}
+        </Muted>
       </Screen>
     </>
   );

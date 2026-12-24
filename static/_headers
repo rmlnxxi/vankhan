@@ -7,3 +7,7 @@
 
 /images/*
   Cache-Control: public, max-age=2592000
+
+/app/*
+  Cache-Control: public, max-age=600
+  Access-Control-Allow-Origin: *

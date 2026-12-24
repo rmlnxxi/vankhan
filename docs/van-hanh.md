@@ -77,3 +77,10 @@ npm run deploy     # build và đưa lên Cloudflare
 - Xem tab **Actions** trên GitHub: lần chạy gần nhất có ❌ thì bấm vào để xem bước nào lỗi.
 - Quay về bản cũ nhanh: Cloudflare → Workers & Pages → `vankhan` → **Deployments** → chọn bản trước → **Rollback**.
 - Lỗi build do nội dung: sửa lại file `.json` vừa đổi (xem mục 3).
+
+## App điện thoại
+
+- App tự lấy bài mới từ https://vankhan.org/app/ sau mỗi lần web build, nên sửa `content/*.json` như bình thường là đủ, không cần làm gì thêm cho app.
+- Kiểm tra: mở https://vankhan.org/app/version.json, ngày `builtAt` phải là lần build gần nhất.
+- Ra bản app mới (đổi giao diện, tính năng): xem `app/README.md` và `docs/app-store.md`.
+

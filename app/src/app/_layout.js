@@ -1,12 +1,17 @@
-import { useEffect, useRef } from 'react';
-import { Platform } from 'react-native';
+import { useEffect, useRef, useState } from 'react';
+import { AppState, Platform } from 'react-native';
 import { Stack, useRouter } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
 import { useFonts, NotoSerif_400Regular, NotoSerif_700Bold } from '@expo-google-fonts/noto-serif';
 import * as Notifications from 'expo-notifications';
+import * as SplashScreen from 'expo-splash-screen';
 import { StoreProvider, useStore } from '../lib/store';
 import { reschedule } from '../lib/reminders';
+import { checkForContentUpdate, loadCachedContent } from '../lib/update';
 import { C, F } from '../theme';
+
+// Giữ màn hình chờ (logo) đến khi nạp xong font và nội dung
+SplashScreen.preventAutoHideAsync().catch(() => {});
 
 // Bấm vào thông báo nhắc lịch → mở đúng bài khấn
 function useNotificationRoute() {
@@ -41,9 +46,19 @@ function useReminderSync() {
   }, [ready, state.remind, state.gio]); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
+// Kiểm tra bài mới khi mở app và mỗi lần quay lại app (giới hạn 6 tiếng/lần trong update.js)
+function useContentUpdate() {
+  useEffect(() => {
+    checkForContentUpdate();
+    const sub = AppState.addEventListener('change', (s) => s === 'active' && checkForContentUpdate());
+    return () => sub.remove();
+  }, []);
+}
+
 function Nav() {
   useNotificationRoute();
   useReminderSync();
+  useContentUpdate();
   return (
     <Stack
       screenOptions={{
@@ -61,7 +76,16 @@ function Nav() {
 
 export default function RootLayout() {
   const [loaded] = useFonts({ NotoSerif_400Regular, NotoSerif_700Bold });
-  if (!loaded) return null;
+  // Nạp bài đã tải về (nếu mới hơn bản đóng gói) trước khi vẽ màn hình nào
+  const [contentReady, setContentReady] = useState(false);
+  useEffect(() => {
+    loadCachedContent().finally(() => setContentReady(true));
+  }, []);
+  const ready = loaded && contentReady;
+  useEffect(() => {
+    if (ready) SplashScreen.hideAsync().catch(() => {});
+  }, [ready]);
+  if (!ready) return null;
   return (
     <StoreProvider>
       <StatusBar style="light" />

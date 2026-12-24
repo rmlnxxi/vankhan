@@ -1,21 +1,47 @@
-// Truy cập nội dung (đồng bộ từ content/*.json của web, xem scripts/sync-content.js)
-import data from '../data/content.json';
+// Truy cập nội dung. Bản gốc đóng gói sẵn trong app (scripts/sync-content.js); bản mới hơn tải từ
+// vankhan.org/app/content.json (xem lib/update.js) được nạp đè lúc mở app bằng applyContent().
+// Các mảng/đối tượng dưới đây được thay nội dung tại chỗ (không gán lại) để mọi nơi import vẫn dùng được.
+import bundled from '../data/content.json';
 import { fold } from './text';
 
-export const PRAYERS = data.prayers;
-export const ARTICLES = data.articles.map((a) => ({ ...a, kind: 'article' }));
-export const GUIDES = data.guides.map((g) => ({ ...g, kind: 'guide' }));
-export const CATEGORIES = data.categories;
-export const EVENTS = data.events;
-export const SHOP = data.shop.items;
+export const FORMAT = 1;
+export const PRAYERS = [];
+export const ARTICLES = [];
+export const GUIDES = [];
+export const CATEGORIES = [];
+export const EVENTS = {};
+export const SHOP = [];
+export const CONTENT_INFO = { version: '', builtAt: '', source: 'bundled' };
 export const SHOP_NOTE =
   'Các link “Tham khảo… trên Shopee” là link liên kết: Văn Khấn có thể nhận một khoản hoa hồng nhỏ khi bạn mua, giá của bạn không thay đổi.';
 
 const bySlug = (list) => Object.fromEntries(list.map((x) => [x.slug, x]));
-const P = bySlug(PRAYERS);
+let P = {};
 // Bài phụ trùng slug giữa các bài khấn (mam-cung, kieng-ky) → khóa theo bài cha
-const A = Object.fromEntries(ARTICLES.map((a) => [a.parent + '/' + a.slug, a]));
-const G = bySlug(GUIDES);
+let A = {};
+let G = {};
+let INDEX = [];
+
+const fill = (arr, items) => arr.splice(0, arr.length, ...items);
+
+export const isValidContent = (d) =>
+  !!d && d.format === FORMAT && Array.isArray(d.prayers) && d.prayers.length > 0 && Array.isArray(d.categories) &&
+  !!d.events && Array.isArray(d.events.lunar) && !!d.shop && Array.isArray(d.shop.items);
+
+export function applyContent(d, source = 'bundled') {
+  fill(PRAYERS, d.prayers);
+  fill(ARTICLES, d.articles.map((a) => ({ ...a, kind: 'article' })));
+  fill(GUIDES, d.guides.map((g) => ({ ...g, kind: 'guide' })));
+  fill(CATEGORIES, d.categories);
+  Object.keys(EVENTS).forEach((k) => delete EVENTS[k]);
+  Object.assign(EVENTS, d.events);
+  fill(SHOP, d.shop.items);
+  P = bySlug(PRAYERS);
+  A = Object.fromEntries(ARTICLES.map((a) => [a.parent + '/' + a.slug, a]));
+  G = bySlug(GUIDES);
+  INDEX = buildIndex();
+  Object.assign(CONTENT_INFO, { version: d.version, builtAt: d.builtAt, source });
+}
 
 export const prayer = (slug) => P[slug];
 export const article = (parent, slug) => A[parent + '/' + slug];
@@ -69,11 +95,13 @@ export function webPathToRoute(path) {
 }
 
 // Ô tìm kiếm: gõ có dấu hay không dấu đều ra (giống web)
-const INDEX = [
-  ...PRAYERS.map((p) => ({ item: p, type: 'Văn khấn', hay: fold([p.title, p.occasion, p.description].join(' ')) })),
-  ...ARTICLES.map((a) => ({ item: a, type: 'Bài viết', hay: fold([a.title, a.description].join(' ')) })),
-  ...GUIDES.map((g) => ({ item: g, type: 'Hỏi đáp', hay: fold([g.title, g.description].join(' ')) })),
-];
+function buildIndex() {
+  return [
+    ...PRAYERS.map((p) => ({ item: p, type: 'Văn khấn', hay: fold([p.title, p.occasion, p.description].join(' ')) })),
+    ...ARTICLES.map((a) => ({ item: a, type: 'Bài viết', hay: fold([a.title, a.description].join(' ')) })),
+    ...GUIDES.map((g) => ({ item: g, type: 'Hỏi đáp', hay: fold([g.title, g.description].join(' ')) })),
+  ];
+}
 
 export function search(q) {
   const words = fold(q).split(/\s+/).filter(Boolean);
@@ -88,3 +116,5 @@ export function search(q) {
     .sort((a, b) => b.score - a.score)
     .slice(0, 30);
 }
+
+applyContent(bundled);

@@ -163,10 +163,18 @@ export function Blocks({ blocks }) {
   );
 }
 
+// Ảnh đóng gói sẵn; bài mới tải qua mạng chưa có ảnh trong app thì lấy ảnh trên web
+function imageSource(item) {
+  const im = item && item.image;
+  if (!im) return null;
+  const base = im.base || item.slug;
+  return IMAGES[base] || { uri: 'https://vankhan.org/images/' + base + '-800.webp' };
+}
+
 // Ảnh thật từ Wikimedia Commons, luôn ghi nguồn dưới ảnh
 export function Figure({ item }) {
   const im = item && item.image;
-  const src = im && IMAGES[im.base || item.slug];
+  const src = imageSource(item);
   if (!src) return null;
   return (
     <View style={s.fig}>
@@ -182,8 +190,7 @@ export function Figure({ item }) {
 }
 
 export function Thumb({ item, size = 56 }) {
-  const im = item && item.image;
-  const src = im && IMAGES[im.base || item.slug];
+  const src = imageSource(item);
   if (!src) return null;
   return <Image source={src} style={{ width: size, height: size, borderRadius: 8 }} />;
 }

@@ -584,7 +584,7 @@ add('/lien-he/', layout({ path: '/lien-he/', title: 'Liên hệ: góp ý, báo l
 // Chính sách bảo mật
 add('/chinh-sach-bao-mat/', layout({ path: '/chinh-sach-bao-mat/', title: 'Chính sách bảo mật', description: 'Văn Khấn thu thập những dữ liệu gì khi bạn truy cập, dùng Google Analytics, cookie, link liên kết Shopee ra sao và quyền của bạn đối với dữ liệu cá nhân.', section: '', crumbs: [C_HOME, { name: 'Chính sách bảo mật', path: '/chinh-sach-bao-mat/' }], narrow: true,
   body: `<article class="article-body"><header class="page-head"><h1>Chính sách bảo mật</h1><p class="updated">Có hiệu lực từ: <time datetime="2026-12-24">24/12/2026</time></p></header>
-<p>Trang này giải thích Văn Khấn (vankhan.org, sau đây gọi là “chúng tôi”) thu thập và sử dụng dữ liệu như thế nào khi bạn truy cập website. Chúng tôi chỉ thu thập ở mức cần thiết để vận hành và cải thiện trang.</p>
+<p>Trang này giải thích Văn Khấn (vankhan.org và app Văn Khấn trên điện thoại, sau đây gọi là “chúng tôi”) thu thập và sử dụng dữ liệu như thế nào. Chúng tôi chỉ thu thập ở mức cần thiết để vận hành và cải thiện dịch vụ. Phần riêng cho app điện thoại ở <a href="#app">mục 10</a>.</p>
 <h2>1. Chúng tôi không yêu cầu thông tin cá nhân</h2>
 <p>Bạn đọc toàn bộ nội dung mà không cần đăng ký, đăng nhập hay điền biểu mẫu. Chúng tôi không thu thập họ tên, số điện thoại, địa chỉ của bạn, trừ khi bạn tự gửi email cho chúng tôi.</p>
 <h2>2. Dữ liệu thống kê truy cập (Google Analytics)</h2>
@@ -605,7 +605,14 @@ add('/chinh-sach-bao-mat/', layout({ path: '/chinh-sach-bao-mat/', title: 'Chín
 <p>Theo quy định của pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền được biết, yêu cầu xem, chỉnh sửa hoặc xóa dữ liệu liên quan đến mình. Vì chúng tôi không lưu thông tin nhận diện cá nhân ngoài email bạn tự gửi, bạn có thể yêu cầu xóa thư đó bất cứ lúc nào qua <a href="/lien-he/">trang Liên hệ</a>.</p>
 <h2>9. Trẻ em</h2>
 <p>Nội dung dành cho người đọc nói chung; chúng tôi không chủ đích thu thập dữ liệu của trẻ em.</p>
-<h2>10. Thay đổi chính sách</h2>
+<h2 id="app">10. App Văn Khấn trên điện thoại (iOS, Android)</h2>
+<p>App không có tài khoản, không dùng Google Analytics hay bất kỳ công cụ theo dõi, quảng cáo nào, và không thu thập dữ liệu cá nhân của bạn.</p>
+<ul><li><b>Dữ liệu chỉ lưu trên điện thoại của bạn:</b> bài đã lưu, cỡ chữ, cài đặt nhắc lịch, tên và ngày giỗ bạn tự nhập. Những dữ liệu này không được gửi về máy chủ của chúng tôi hay bên nào khác. Gỡ app là xóa toàn bộ.</li>
+<li><b>Thông báo nhắc lịch:</b> được hẹn giờ ngay trên điện thoại (thông báo cục bộ), không dùng máy chủ gửi thông báo. Bạn có thể tắt trong app hoặc trong Cài đặt của máy bất cứ lúc nào.</li>
+<li><b>Kết nối mạng:</b> app chỉ tải nội dung bài mới và ảnh minh họa từ vankhan.org (qua Cloudflare, xem mục 4), không gửi kèm thông tin nào về bạn. Không có mạng app vẫn dùng được.</li>
+<li><b>Link mở bằng ứng dụng khác:</b> link “Tham khảo… trên Shopee” (mục 5), email liên hệ, nguồn ảnh Wikimedia Commons mở bằng app Shopee, trình duyệt hoặc ứng dụng email trên máy bạn; khi đó chính sách của bên đó được áp dụng.</li>
+<li><b>Quyền truy cập:</b> app chỉ xin quyền gửi thông báo (không bắt buộc). App không truy cập danh bạ, vị trí, ảnh, micro hay camera.</li></ul>
+<h2>11. Thay đổi chính sách</h2>
 <p>Khi có thay đổi (ví dụ thêm dịch vụ mới), chúng tôi cập nhật trang này và ngày hiệu lực ở đầu trang.</p>
 <p>Câu hỏi về chính sách này: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.</p></article>` }));
 
@@ -627,7 +634,15 @@ const sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://w
   pages.filter((p) => !p.noindex).map((p) => '  <url><loc>' + SITE.url + p.path + '</loc><lastmod>' + p.lastmod + '</lastmod></url>').join('\n') + '\n</urlset>\n';
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), sitemap);
 fs.writeFileSync(path.join(DIST, 'assets', 'search.json'), SEARCH_JSON);
-fs.writeFileSync(path.join(DIST, 'robots.txt'), 'User-agent: *\nAllow: /\n\nSitemap: ' + SITE.url + '/sitemap.xml\n');
+fs.writeFileSync(path.join(DIST, 'robots.txt'), 'User-agent: *\nAllow: /\nDisallow: /app/\n\nSitemap: ' + SITE.url + '/sitemap.xml\n');
+// Nội dung cho app điện thoại: app tải version.json (rất nhẹ), khác phiên bản mới tải content.json
+{
+  const { appData } = require('./app-data.js');
+  const d = appData(ROOT);
+  fs.mkdirSync(path.join(DIST, 'app'), { recursive: true });
+  fs.writeFileSync(path.join(DIST, 'app', 'content.json'), JSON.stringify(d));
+  fs.writeFileSync(path.join(DIST, 'app', 'version.json'), JSON.stringify({ format: d.format, version: d.version, builtAt: d.builtAt }));
+}
 
 console.log('✔ Đã build ' + pages.length + ' trang → dist/ (ngày build ' + vnDate(TODAY) + ')');
 // Gợi ý mua: trang trong 'on' phải tồn tại, url phải là https

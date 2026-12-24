@@ -8,26 +8,14 @@ const ROOT = path.join(__dirname, '..', '..');
 const APP = path.join(__dirname, '..');
 const OUT = path.join(APP, 'src', 'data');
 const IMG_OUT = path.join(APP, 'assets', 'content-images');
-const read = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', f), 'utf8'));
+const { appData, imageBase } = require(path.join(ROOT, 'src', 'build', 'app-data.js'));
 
 fs.mkdirSync(OUT, { recursive: true });
 fs.mkdirSync(IMG_OUT, { recursive: true });
 
-const prayers = read('prayers.json').map((p) => {
-  const { seoTitle, seasonTitle, published, ...rest } = p; // bỏ trường chỉ dùng cho SEO web
-  return rest;
-});
-const articles = read('articles.json').map(({ seoTitle, published, ...a }) => a);
-const guides = read('guides.json').map(({ seoTitle, published, ...g }) => g);
-const data = {
-  generated: new Date().toISOString(),
-  prayers,
-  articles,
-  guides,
-  categories: read('categories.json'),
-  events: read('events.json'),
-  shop: read('shop.json'),
-};
+// Cùng định dạng với file web xuất ra ở https://vankhan.org/app/content.json (app dùng để cập nhật bài qua mạng)
+const data = appData(ROOT);
+const { prayers, articles, guides } = data;
 fs.writeFileSync(path.join(OUT, 'content.json'), JSON.stringify(data));
 
 // Lịch âm: dùng chung đúng file của web
@@ -40,8 +28,7 @@ if (!m) throw new Error('Không tìm thấy ICONS trong build.js');
 fs.writeFileSync(path.join(OUT, 'web-icons.json'), JSON.stringify(new Function('return ' + m[1])()));
 
 // Ảnh: bản 800px (đủ nét cho màn hình điện thoại, ~4,6MB cho cả bộ). Metro cần require() tĩnh nên sinh bảng images.js.
-const base = (x) => (x.image && (x.image.base || x.slug)) || null;
-const bases = [...new Set([...prayers, ...articles, ...guides].map(base).filter(Boolean))];
+const bases = [...new Set([...prayers, ...articles, ...guides].map(imageBase).filter(Boolean))];
 const src = path.join(ROOT, 'static', 'images');
 const lines = [];
 const missing = [];
