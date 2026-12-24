@@ -366,6 +366,7 @@
       }
     ],
     "related": [
+      "tao-mo-cuoi-nam",
       "giao-thua",
       "mung-1-tet",
       "mung-1"
@@ -457,9 +458,9 @@
       }
     ],
     "related": [
+      "ruoc-ong-ba",
       "giao-thua",
       "mung-1-tet",
-      "ong-cong-ong-tao",
       "hoa-vang"
     ],
     "sources": [
@@ -488,6 +489,103 @@
       "huong-sach"
     ],
     "seasonTitle": "Văn khấn Tất niên Tết {canchi}"
+  },
+  {
+    "slug": "ruoc-ong-ba",
+    "category": "le-tet",
+    "title": "Văn khấn rước ông bà chiều 30 Tết",
+    "seoTitle": "Văn khấn rước ông bà, mời Gia tiên về ăn Tết chiều 30",
+    "description": "Văn khấn rước ông bà, mời Gia tiên về ăn Tết chiều 30 (hoặc 29 nếu tháng Chạp thiếu): lời khấn tại ban thờ, giờ cúng, lễ vật, khi nào gộp với lễ Tất niên.",
+    "intro": "Chiều ngày cuối năm, gia đình thắp hương trên ban thờ Gia tiên, kính mời ông bà, tổ tiên về nhà đón Tết cùng con cháu. Miền Bắc nhiều nơi gọi là lễ đón (rước) ông vải; đến ngày hóa vàng thì làm lễ tiễn ông bà.",
+    "meaningTitle": "Ý nghĩa lễ rước ông bà ngày cuối năm",
+    "meaning": [
+      "Người Việt tin rằng ông bà, tổ tiên dù đã khuất vẫn về sum họp với con cháu trong những ngày Tết. Chiều cuối năm, khi nhà cửa đã dọn dẹp, ban thờ đã bày mâm ngũ quả, con cháu thắp hương rước ông bà về; từ đó hương khói trên ban thờ được giữ suốt mấy ngày Tết, đến lễ hóa vàng mới tiễn ông bà đi.",
+      "Nhiều gia đình làm lễ rước ông bà cùng lúc với lễ Tất niên: một mâm cơm cuối năm vừa tạ ơn năm cũ, vừa mời Tổ tiên về ăn Tết, khi đó chỉ cần khấn một bài. Bài dưới đây dùng khi nhà làm lễ rước riêng, hoặc muốn khấn rõ lời mời ông bà về đón Tết."
+    ],
+    "occasion": "Chiều 30 tháng Chạp (hoặc 29 nếu tháng Chạp thiếu)",
+    "time": "Buổi trưa hoặc chiều ngày cuối năm, trước lễ Giao thừa. Giờ cúng không cố định, nhiều nhà cúng trong khoảng 11–15 giờ.",
+    "offerings": "Mâm cơm cuối năm (gà luộc, xôi, bánh chưng hoặc bánh tét, giò, canh…), mâm ngũ quả, hoa tươi, hương, đèn nến, trầu cau, rượu, trà, nước; vàng mã tùy gia đình.",
+    "dateRule": {
+      "type": "new-year-eve",
+      "label": "Ngày rước ông bà",
+      "row": "Rước ông bà"
+    },
+    "variants": [
+      {
+        "id": "bai-khan",
+        "title": "Văn khấn rước ông bà tại ban thờ Gia tiên",
+        "note": "Khấn tại ban thờ Gia tiên. Con cháu ở xa chưa về quê tạ mộ được có thể thêm một câu trình bày lý do trước lời mời ông bà.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, ngài Bản gia Táo quân cùng chư vị Tôn thần.",
+          "Con kính lạy các cụ Cao Tằng Tổ khảo, Cao Tằng Tổ tỷ, Bá thúc Đệ huynh, Cô di Tỷ muội và tiên linh nội ngoại họ …",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày … tháng Chạp năm …, là ngày cuối năm. Năm cũ sắp qua, năm mới sắp đến, chúng con cùng toàn gia thành tâm sửa biện hương hoa, lễ vật, mâm cơm, dâng lên trước án.",
+          "Chúng con kính cáo chư vị Tôn thần, xin cho phép các cụ Tổ tiên, hương linh nội ngoại được về nhà, ngự trên ban thờ, cùng con cháu đón Tết, vui xuân.",
+          "Cúi xin Tổ tiên chứng giám lòng thành, thụ hưởng lễ vật, phù hộ độ trì cho toàn gia lớn bé năm mới bình an, mạnh khỏe, làm ăn thuận lợi, vạn sự như ý.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Năm không có ngày 30 Tết thì rước ông bà ngày nào?",
+        "a": "Làm vào ngày cuối cùng của tháng Chạp, tức chiều 29 Tết. Bảng bên dưới ghi sẵn ngày cuối năm của các năm tới theo dương lịch."
+      },
+      {
+        "q": "Rước ông bà và cúng Tất niên có phải là một không?",
+        "a": "Không hẳn. Tất niên là bữa cơm tạ ơn năm cũ, có nhà làm từ 27, 28 Tết; rước ông bà là lời mời Tổ tiên về ăn Tết, làm vào chiều ngày cuối năm. Nếu nhà cúng Tất niên đúng chiều 30 (hoặc 29) thì thường gộp làm một, khấn một bài."
+      },
+      {
+        "q": "Rước ông bà rồi thì khi nào tiễn?",
+        "a": "Ông bà ở lại cùng con cháu suốt mấy ngày Tết. Thường đến mùng 3 (có nơi mùng 4, mùng 7 hoặc chọn ngày tốt) gia đình làm lễ hóa vàng để tiễn ông bà."
+      },
+      {
+        "q": "Có cần ra mộ để rước ông bà không?",
+        "a": "Có nơi chiều cuối năm ra mộ thắp hương mời ông bà về, nhiều nơi chỉ làm tại ban thờ trong nhà. Nếu trước đó đã đi tạ mộ và có lời mời ông bà về ăn Tết thì chiều cuối năm chỉ cần thắp hương khấn tại nhà."
+      }
+    ],
+    "related": [
+      "tat-nien",
+      "tao-mo-cuoi-nam",
+      "giao-thua",
+      "hoa-vang"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Thế giới & Việt Nam – Văn khấn rước ông bà gia tiên ngày 30 Tết",
+        "url": "https://baoquocte.vn/van-khan-ruoc-ong-ba-gia-tien-ngay-30-tet-2023-213434.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Bàn thờ tổ tiên và bàn lễ bày trong nhà ngày cuối năm",
+      "caption": "Bàn thờ tổ tiên bày lễ đêm cuối năm, Tết 2024.",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:T%E1%BA%BFt_2024_nh%C3%A0_m%C3%ACnh_(c%C3%BAng_Giao_th%E1%BB%ABa,_c%C3%BAng_b%C3%A0n_th%E1%BB%9D_t%E1%BB%95_ti%C3%AAn)_(4).jpg",
+      "ratio": 0.75
+    },
+    "regional": "Miền Bắc nhiều nơi gọi là đón (rước) ông vải và thường gộp với lễ Tất niên; miền Nam quen gọi là rước ông bà, có nơi ra mộ thắp hương mời ông bà về trước khi cúng ở nhà.",
+    "prep": [
+      "Dọn dẹp nhà cửa, [bao sái bàn thờ](/hoi-dap/bao-sai-ban-tho/) xong trước ngày cuối năm.",
+      "Mâm ngũ quả, hoa tươi, bánh chưng hoặc bánh tét trên ban thờ. {mua:mam-bong}",
+      "Mâm cơm cuối năm; nhiều nhà gộp luôn với [lễ Tất niên](/van-khan/tat-nien/).",
+      "Hương, nến; giữ hương khói trên ban thờ suốt mấy ngày Tết. {mua:huong-sach}"
+    ],
+    "buy": [
+      "mam-bong",
+      "huong-sach"
+    ],
+    "seasonTitle": "Văn khấn rước ông bà Tết {canchi}"
   },
   {
     "slug": "giao-thua",
@@ -539,8 +637,8 @@
     ],
     "related": [
       "mung-1-tet",
-      "ong-cong-ong-tao",
-      "than-tai",
+      "ruoc-ong-ba",
+      "xuat-hanh",
       "tat-nien"
     ],
     "published": "2026-12-19",
@@ -613,9 +711,9 @@
     ],
     "faq": [],
     "related": [
+      "xuat-hanh",
       "giao-thua",
       "ong-cong-ong-tao",
-      "than-tai",
       "hoa-vang"
     ],
     "published": "2026-12-19",
@@ -645,6 +743,102 @@
       "huong-sach"
     ],
     "seasonTitle": "Văn khấn mùng 1 Tết {canchi} {y}"
+  },
+  {
+    "slug": "xuat-hanh",
+    "category": "le-tet",
+    "title": "Văn khấn xuất hành đầu năm",
+    "seoTitle": "Văn khấn xuất hành đầu năm, giờ và hướng xuất hành Tết",
+    "description": "Bài văn khấn xuất hành đầu năm, kèm giờ hoàng đạo và hướng Hỷ thần, Tài thần các ngày mùng 1, 2, 3 Tết, cách chọn nơi đi và những điều nên tránh.",
+    "intro": "Xuất hành là lần đầu tiên ra khỏi nhà trong năm mới. Theo tục xưa, gia chủ chọn ngày, giờ hoàng đạo, đi về hướng tốt và thắp hương khấn trước khi đi, mong cả năm đi đâu cũng gặp may, làm gì cũng thuận.",
+    "meaningTitle": "Ý nghĩa tục xuất hành đầu năm",
+    "meaning": [
+      "Người xưa coi việc đầu tiên của năm mới là điềm cho cả năm, nên lần ra khỏi nhà đầu tiên được chọn ngày, giờ cẩn thận. Hướng đi thường là hướng Hỷ thần (cầu may mắn, việc vui) hoặc Tài thần (cầu tài lộc, buôn bán); nơi đến thường là đình, chùa, đền gần nhà theo hướng đó, hoặc nhà người thân để chúc Tết.",
+      "Ngày nay xuất hành chủ yếu mang ý nghĩa tinh thần: bắt đầu năm mới vui vẻ, cẩn trọng. Giờ và hướng dưới đây tính theo lịch âm truyền thống, chỉ để tham khảo; không chọn được giờ đẹp cũng không sao, quan trọng là đi đứng an toàn, giữ hòa khí."
+    ],
+    "occasion": "Mùng 1 Tết, hoặc mùng 2, mùng 3 nếu mùng 1 chưa đi",
+    "time": "Chọn một giờ hoàng đạo trong ngày (xem bảng giờ và hướng xuất hành). Thắp hương khấn tại nhà trước khi ra đi.",
+    "offerings": "Hương, hoa, quả, trầu cau, rượu, nước trên ban thờ; ban thờ đã bày lễ Tết thì không cần sắm lễ riêng. Đến đình, chùa thì mang lễ chay: hương, hoa, quả.",
+    "dateRule": {
+      "type": "yearly",
+      "day": 1,
+      "month": 1,
+      "label": "Mùng 1 Tết"
+    },
+    "xuatHanh": true,
+    "variants": [
+      {
+        "id": "bai-khan",
+        "title": "Văn khấn xin xuất hành đầu năm (khấn tại nhà)",
+        "note": "Khấn tại ban thờ Gia tiên (và ban thờ Thần linh nếu có) trước khi ra khỏi nhà. Đến đình, chùa thì khấn theo bài của nơi đó.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy ngài Đương niên Hành khiển, ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, ngài Bản gia Táo quân cùng chư vị Tôn thần.",
+          "Con kính lạy các cụ Tổ tiên nội ngoại họ …",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày mùng … tháng Giêng năm …, nhân dịp đầu xuân năm mới, tín chủ con chọn được giờ …, xin xuất hành theo hướng … để đi lễ, chúc Tết (hoặc: mở đầu công việc), thành tâm dâng nén tâm hương kính cáo.",
+          "Cúi xin chư vị Tôn thần, các cụ Tổ tiên chứng giám, phù hộ cho tín chủ con và cả gia đình ra đi gặp điều lành, đi đến nơi về đến chốn, năm mới bình an, mạnh khỏe, công việc hanh thông, tài lộc dồi dào.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Xuất hành đầu năm nên đi hướng nào?",
+        "a": "Thường chọn hướng Hỷ thần (cầu may mắn, việc vui) hoặc Tài thần (cầu tài lộc, buôn bán). Mỗi ngày một hướng khác nhau, xem bảng giờ và hướng xuất hành mùng 1, 2, 3 Tết trên trang này."
+      },
+      {
+        "q": "Lỡ ra khỏi nhà trước giờ đã chọn thì có sao không?",
+        "a": "Không sao. Chọn giờ, chọn hướng xuất hành là tục dân gian để mong may mắn, không phải điều bắt buộc. Nếu muốn, có thể thắp hương khấn và đi lại vào giờ tốt khác trong ngày."
+      },
+      {
+        "q": "Xuất hành có cần đi xa không?",
+        "a": "Không cần. Chỉ cần đi về hướng đã chọn một quãng, ghé đình, chùa gần nhà hoặc nhà người thân. Nhiều người đi lễ chùa ngay sau Giao thừa hoặc sáng mùng 1 và coi đó là xuất hành."
+      },
+      {
+        "q": "Có cần xem tuổi khi xuất hành không?",
+        "a": "Có người xem thêm ngày đó có xung với tuổi mình không (cột tuổi xung trong bảng). Nếu ngày xung với tuổi gia chủ, có thể chọn một ngày khác trong ba ngày Tết để xuất hành."
+      }
+    ],
+    "related": [
+      "mung-1-tet",
+      "le-chua",
+      "den-phu",
+      "giao-thua"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Pháp luật Việt Nam – Chọn ngày tốt và hướng xuất hành đầu năm",
+        "url": "https://baophapluat.vn/chon-ngay-tot-va-huong-xuat-hanh-dau-nam-post159288.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Chùa Trấn Quốc bên hồ Tây về đêm",
+      "caption": "Chùa Trấn Quốc (Hà Nội), một trong những nơi nhiều người đến lễ đầu năm.",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Tr%E1%BA%A5n_Qu%E1%BB%91c_(H%C3%A0_N%E1%BB%99i).jpg",
+      "ratio": 0.75
+    },
+    "prep": [
+      "Xem giờ hoàng đạo và hướng Hỷ thần, Tài thần của ngày định đi (bảng trên trang bài khấn).",
+      "Thắp hương ban thờ Gia tiên, khấn xin xuất hành trước khi ra khỏi nhà. {mua:huong-sach}",
+      "Chọn nơi đến theo hướng tốt: đình, chùa gần nhà, hoặc nhà người thân.",
+      "Đến chùa mang lễ chay: hương, hoa, quả; không mang đồ mặn."
+    ],
+    "buy": [
+      "huong-sach"
+    ],
+    "seasonTitle": "Văn khấn, hướng xuất hành Tết {canchi}"
   },
   {
     "slug": "hoa-vang",
@@ -704,10 +898,10 @@
       }
     ],
     "related": [
+      "ruoc-ong-ba",
       "mung-1-tet",
       "giao-thua",
-      "tat-nien",
-      "ram-thang-gieng"
+      "tat-nien"
     ],
     "sources": [
       {
@@ -1454,10 +1648,10 @@
       }
     ],
     "related": [
+      "tao-mo-cuoi-nam",
       "ngay-gio",
       "cung-100-ngay",
-      "ram-thang-7",
-      "mung-1"
+      "ram-thang-7"
     ],
     "sources": [
       {
@@ -1480,6 +1674,115 @@
       "ratio": 0.75
     },
     "regional": "Miền Bắc thường tảo mộ quanh tiết Thanh minh tháng Ba; miền Nam nhiều nơi tảo mộ vào tháng Chạp trước Tết."
+  },
+  {
+    "slug": "tao-mo-cuoi-nam",
+    "category": "gia-tien",
+    "title": "Văn khấn tạ mộ cuối năm",
+    "seoTitle": "Văn khấn tạ mộ cuối năm, mời ông bà về ăn Tết",
+    "description": "Văn khấn tạ mộ cuối năm (tảo mộ, chạp mả): bài khấn Thổ thần nơi nghĩa trang và bài khấn Gia tiên tại mộ mời ông bà về ăn Tết, kèm ngày đi và lễ vật.",
+    "intro": "Cuối năm, sau lễ ông Công ông Táo, con cháu ra thăm, dọn dẹp mộ phần ông bà, cha mẹ và thắp hương mời người đã khuất về nhà ăn Tết. Lễ này thường khấn hai bài: khấn Thổ thần nơi nghĩa trang trước, rồi khấn Gia tiên tại mộ.",
+    "meaningTitle": "Ý nghĩa lễ tạ mộ cuối năm",
+    "meaning": [
+      "Tạ mộ cuối năm (còn gọi là tảo mộ cuối năm, chạp mả, chạp mộ, có nơi gọi là giẫy mả) là tục con cháu ra nghĩa trang cắt cỏ, đắp đất, lau bia, sửa sang mộ phần trước Tết. Cũng như dọn dẹp nhà cửa đón năm mới, ngôi mộ sạch sẽ, khang trang là cách con cháu tỏ lòng biết ơn ông bà, cha mẹ.",
+      "Thắp hương tại mộ, con cháu cảm tạ Thổ thần đã trông coi phần mộ suốt một năm, rồi kính mời hương linh người đã khuất về nhà cùng con cháu đón Tết. Vì vậy lễ này thường làm trong những ngày cuối tháng Chạp, trước lễ Tất niên."
+    ],
+    "occasion": "Cuối tháng Chạp, thường từ sau 23 tháng Chạp đến trước chiều 30 (hoặc 29) Tết",
+    "time": "Ban ngày, tốt nhất buổi sáng, chọn hôm khô ráo; không cần xem giờ. Nên làm xong trước bữa cơm Tất niên.",
+    "offerings": "Hương, hoa tươi, nến, trầu cau, rượu, trà, nước, đĩa quả; có thể thêm xôi, gà luộc hoặc lễ chay, vàng mã tùy gia đình. Sắm thêm một lễ nhỏ dâng Thổ thần nơi nghĩa trang.",
+    "dateRule": null,
+    "variants": [
+      {
+        "id": "tho-than",
+        "label": "Thổ thần nghĩa trang",
+        "title": "Văn khấn Thổ thần nơi nghĩa trang khi tạ mộ",
+        "note": "Khấn trước, tại miếu Thổ thần (hoặc miếu Địa Tạng) của nghĩa trang; nếu không có miếu thì đặt lễ cạnh mộ, hướng ra khu nghĩa trang.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, chư vị Tôn thần cai quản khu nghĩa trang này.",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày … tháng Chạp năm …, năm cũ sắp qua, năm mới sắp đến, tín chủ con cùng con cháu đến phần mộ của … để tạ mộ cuối năm, thành tâm sắm lễ, hương hoa trà quả, dâng lên trước án.",
+          "Chúng con xin kính tạ chư vị Tôn thần đã che chở, trông nom phần mộ suốt một năm qua. Nay chúng con xin phép được dọn dẹp, sửa sang mộ phần và kính mời hương linh … về nhà cùng con cháu đón Tết.",
+          "Cúi xin chư vị Tôn thần chứng giám lòng thành, thụ hưởng lễ vật, độ cho hương linh được yên ổn, phù hộ cho gia đình chúng con năm mới bình an.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      },
+      {
+        "id": "gia-tien",
+        "label": "Gia tiên tại mộ",
+        "title": "Văn khấn Gia tiên tại mộ, mời ông bà về ăn Tết",
+        "note": "Khấn sau khi đã khấn Thổ thần và dọn dẹp xong phần mộ. Khi hương cháy khoảng hai phần ba thì vái tạ, hóa vàng (nếu có).",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy hương linh … (họ tên, quan hệ: ông, bà, cha, mẹ…), mộ phần tại …",
+          "Chúng con là: … (họ tên, quan hệ với người đã khuất)\nNgụ tại: …",
+          "Hôm nay là ngày … tháng Chạp năm …, năm cũ sắp qua, năm mới sắp đến, chúng con cùng con cháu ra thăm, sửa sang phần mộ, thành tâm sắm lễ, hương hoa trà quả, dâng lên trước mộ.",
+          "Kính mời hương linh … về chứng giám lòng thành, thụ hưởng lễ vật. Đến ngày cuối năm, chúng con kính mời hương linh về nhà, ngự trên ban thờ Gia tiên, cùng con cháu đón Tết, vui xuân.",
+          "Cúi xin hương linh phù hộ độ trì cho con cháu mạnh khỏe, bình an, năm mới làm ăn thuận lợi, gia đạo hưng thịnh.",
+          "Âm dương cách trở, chúng con lễ bạc tâm thành, trước mộ kính lễ, cúi xin chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tạ mộ cuối năm nên đi ngày nào?",
+        "a": "Phần lớn gia đình đi trong khoảng từ sau 23 tháng Chạp (đã tiễn ông Táo) đến trước chiều 30 Tết, hoặc 29 nếu tháng Chạp thiếu; có nơi đi sớm từ giữa tháng Chạp. Không cần xem giờ, nên chọn hôm khô ráo và làm xong trước bữa cơm Tất niên."
+      },
+      {
+        "q": "Tạ mộ cuối năm và tảo mộ Thanh minh khác nhau thế nào?",
+        "a": "Cả hai đều là dịp thăm, sửa sang mộ phần. Tảo mộ Thanh minh làm vào tiết Thanh minh tháng Ba âm lịch (khoảng đầu tháng 4 dương lịch); tạ mộ cuối năm làm vào tháng Chạp và có thêm lời mời ông bà về ăn Tết."
+      },
+      {
+        "q": "Ở xa, không về quê tạ mộ được thì làm thế nào?",
+        "a": "Có thể thắp hương tại ban thờ Gia tiên ở nhà vào ngày cuối năm, dùng bài văn khấn rước ông bà, thêm lời trình bày vì ở xa chưa về tạ mộ được và kính mời ông bà về đón Tết cùng con cháu."
+      },
+      {
+        "q": "Đi tạ mộ cần tránh những gì?",
+        "a": "Không đùa nghịch, nói to, chửi tục trong nghĩa trang; không giẫm, ngồi lên mộ; không ăn đồ lễ tại chỗ. Theo quan niệm dân gian, người đang ốm yếu, phụ nữ mang thai nên hạn chế đi. Đốt vàng mã đúng chỗ, dập lửa kỹ trước khi về."
+      }
+    ],
+    "related": [
+      "thanh-minh",
+      "ruoc-ong-ba",
+      "ong-cong-ong-tao",
+      "tat-nien"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Hà Tĩnh – Văn khấn lễ tạ mộ cuối năm (lễ Chạp)",
+        "url": "https://baohatinh.vn/tv/van-khan-le-ta-mo-cuoi-nam-le-chap-2026-bai-cung-thinh-moi-ong-ba-ve-don-tet-binh-ngo-30231.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Nậm rượu và chén rượu cúng đặt trên mộ",
+      "caption": "Nậm rượu, chén rượu cúng đặt trên mộ khi con cháu thăm mộ ông bà (nghĩa trang Củ Chi).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:T%E1%BA%A3o_m%E1%BB%99_%C3%94ng_%E1%BB%9F_ngh%C4%A9a_trang_C%E1%BB%A7_Chi,_ng2th7n2022_(13).jpg",
+      "ratio": 0.75
+    },
+    "regional": "Tùy nơi gọi là tạ mộ, chạp mả, chạp mộ hay giẫy mả; có nơi làm từ giữa tháng Chạp, có nơi đợi sau lễ ông Táo 23 tháng Chạp, có nơi đi ngay chiều 30 Tết để mời ông bà về.",
+    "prep": [
+      "Hương, nến, bật lửa; dao, kéo, chổi, khăn để dọn cỏ, lau bia mộ. {mua:huong-sach}",
+      "Hoa tươi, đĩa quả, trầu cau, rượu, nước; xôi, gà hoặc lễ chay tùy nhà.",
+      "Một lễ nhỏ dâng Thổ thần, đặt tại miếu nghĩa trang hoặc cạnh mộ.",
+      "Thắp thêm vài nén hương cho các ngôi mộ xung quanh, nhất là mộ không người thăm.",
+      "Đốt vàng mã đúng nơi quy định của nghĩa trang, dập lửa kỹ trước khi về."
+    ],
+    "buy": [
+      "huong-sach"
+    ]
   },
   {
     "slug": "cung-49-ngay",
@@ -2007,10 +2310,10 @@
       }
     ],
     "related": [
+      "den-phu",
       "ram",
       "mung-1",
-      "ram-thang-gieng",
-      "ram-thang-7"
+      "ram-thang-gieng"
     ],
     "sources": [
       {
@@ -2033,5 +2336,122 @@
       "ratio": 0.75
     },
     "regional": "Mỗi chùa bài trí ban thờ khác nhau (Tam Bảo, Đức Ông, Thánh Mẫu, nhà Tổ…); nên hỏi nhà chùa thứ tự dâng lễ."
+  },
+  {
+    "slug": "den-phu",
+    "category": "chua",
+    "title": "Văn khấn đi lễ đền, phủ",
+    "seoTitle": "Văn khấn đi lễ đền, phủ đầu năm: Thánh Mẫu và Bà Chúa Kho",
+    "description": "Bài văn khấn đi lễ đền, phủ đầu năm: khấn Tam tòa Thánh Mẫu tại phủ, điện Mẫu và khấn Bà Chúa Kho xin lộc, kèm lễ vật, thứ tự lễ và những điều nên tránh.",
+    "intro": "Đầu năm, nhiều người đi lễ đền, phủ thờ Mẫu để cầu bình an, sức khỏe, và đến đền Bà Chúa Kho xin lộc làm ăn. Dưới đây là hai bài khấn dùng nhiều nhất: khấn Tam tòa Thánh Mẫu và khấn Bà Chúa Kho.",
+    "meaningTitle": "Ý nghĩa đi lễ đền, phủ đầu năm",
+    "meaning": [
+      "Đền, phủ là nơi thờ Thánh Mẫu và các vị Thánh trong tín ngưỡng thờ Mẫu của người Việt, như Phủ Tây Hồ (Hà Nội), Phủ Dầy. Thực hành tín ngưỡng thờ Mẫu Tam phủ đã được UNESCO ghi danh là di sản văn hóa phi vật thể đại diện của nhân loại. Người đi lễ đầu năm cầu Mẫu che chở cho gia đình bình an, mạnh khỏe, làm ăn thuận lợi.",
+      "Đền Bà Chúa Kho ở Bắc Ninh thờ bà Chúa Kho, theo truyền thuyết là người có công trông coi kho lương thời xưa. Tục “đầu năm xin lộc, cuối năm tạ lễ” ở đây rất phổ biến với người buôn bán. “Vay lộc” chỉ là cách nói của tín ngưỡng: điều quan trọng là lòng thành và làm ăn chân chính, không cần mua lễ đắt hay đốt nhiều vàng mã."
+    ],
+    "occasion": "Đầu năm (tháng Giêng), mùng 1, ngày Rằm, hoặc khi gia đình có việc cầu xin",
+    "time": "Ban ngày, theo giờ mở cửa của đền, phủ. Tháng Giêng thường rất đông, nên đi sớm hoặc tránh ngày cao điểm.",
+    "offerings": "Lễ chay: hương, hoa tươi, quả, oản, trầu cau, nước. Lễ mặn (nếu có) chỉ đặt ở những ban đền cho phép, không đặt lên ban thờ Phật. Vàng mã, sớ tùy nơi; nhiều di tích khuyến khích hạn chế đốt.",
+    "dateRule": null,
+    "variants": [
+      {
+        "id": "thanh-mau",
+        "label": "Tam tòa Thánh Mẫu",
+        "title": "Văn khấn Tam tòa Thánh Mẫu (lễ phủ, đền Mẫu)",
+        "note": "Khấn tại ban thờ Mẫu của phủ, đền, hoặc điện Mẫu trong chùa (sau khi đã lễ ban Tam Bảo).",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Đức Hiệu thiên Chí tôn Kim quyết Ngọc Hoàng Thượng đế, Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy Cửu trùng Thanh vân Lục cung Công chúa.",
+          "Con kính lạy Đệ nhất Thượng thiên Liễu Hạnh Công chúa, Tiên Hương Thánh Mẫu.",
+          "Con kính lạy Đệ nhị Thượng ngàn Thánh Mẫu, Sơn Tinh Công chúa.",
+          "Con kính lạy Đệ tam Thoải phủ Thánh Mẫu, Lân nữ Công chúa.",
+          "Con kính lạy Đệ tứ Khâm sai Thánh Mẫu, các Chầu bà, năm tòa Quan lớn, mười dinh các Quan, các Ông Hoàng, mười hai Cô, mười hai Cậu, Ngũ hổ Đại tướng, Thanh xà Bạch xà Đại tướng.",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày … tháng … năm …, nhân dịp đầu xuân, tín chủ con thành tâm đến trước cửa Thánh điện, kính dâng lễ vật, hương hoa trà quả, dâng lên Tam tòa Thánh Mẫu.",
+          "Cúi xin Thánh Mẫu cùng chư vị Thánh hiền chứng giám lòng thành, phù hộ độ trì cho tín chủ con cùng cả gia đình sức khỏe dồi dào, phúc thọ khang ninh, cầu tài đắc tài, cầu lộc đắc lộc, cầu bình an đắc bình an, vạn sự tốt lành.",
+          "Tín chủ con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      },
+      {
+        "id": "ba-chua-kho",
+        "label": "Bà Chúa Kho",
+        "title": "Văn khấn Bà Chúa Kho xin lộc đầu năm",
+        "note": "Khấn tại ban chính đền Bà Chúa Kho. Cuối năm đến tạ lễ thì dùng bài này, đổi lời cầu xin thành lời cảm tạ.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy Đức Bà Chúa Kho cùng chư vị Thánh hiền, chư vị Tôn thần cai quản trong đền.",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày … tháng Giêng năm …, nhân dịp đầu xuân năm mới, tín chủ con thành tâm sắm lễ, hương hoa trà quả, đến trước cửa đền kính dâng Đức Bà.",
+          "Tín chủ con làm nghề …, xin Đức Bà ban cho lộc đầu năm, phù hộ cho công việc làm ăn chân chính được hanh thông, buôn bán thuận lợi, gia đình bình an. Cuối năm tín chủ con xin trở lại tạ lễ, đền đáp ơn Bà.",
+          "Cúi xin Đức Bà cùng chư vị Thánh hiền chứng giám lòng thành, phù hộ độ trì.",
+          "Tín chủ con lễ bạc tâm thành, trước án kính lễ, cúi xin được chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Đi lễ đền, phủ nên lễ ban nào trước?",
+        "a": "Thường lễ ban chính (ban Công đồng) trước, sau đó mới đến các ban thờ khác. Mỗi đền, phủ bài trí khác nhau nên hỏi người trông đền; nếu trong khuôn viên có điện Phật thì lễ Phật trước."
+      },
+      {
+        "q": "Có được mang lễ mặn đến đền, phủ không?",
+        "a": "Nhiều đền, phủ nhận lễ mặn ở một số ban, nhưng không đặt lễ mặn lên ban thờ Phật. Lễ chay (hương, hoa, quả, oản) dùng được ở mọi ban."
+      },
+      {
+        "q": "“Vay lộc” Bà Chúa Kho có phải vay tiền thật không?",
+        "a": "Không. “Vay” là cách nói của tín ngưỡng: đầu năm xin lộc, cầu làm ăn thuận lợi, cuối năm quay lại tạ lễ. Không cần mua lễ đắt hay hứa hẹn “vay một trả mười”; lòng thành và làm ăn chân chính mới là điều quan trọng."
+      },
+      {
+        "q": "Đi lễ đầu năm cần tránh điều gì?",
+        "a": "Ăn mặc kín đáo, nói khẽ, không chen lấn; không rải tiền lẻ, nhét tiền vào tay tượng mà đặt công đức đúng hòm; giữ gìn tư trang vì ngày đông người dễ mất cắp."
+      }
+    ],
+    "related": [
+      "le-chua",
+      "xuat-hanh",
+      "than-tai",
+      "ram-thang-gieng"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Hà Tĩnh – Văn khấn tại chùa ngày đầu năm: ban Tam Bảo và Tam tòa Thánh Mẫu",
+        "url": "https://baohatinh.vn/tv/van-khan-tai-chua-ngay-dau-nam-binh-ngo-2026-bai-khan-ban-tam-bao-le-phat-va-tam-toa-thanh-mau-30984.html"
+      },
+      {
+        "name": "VnExpress – Vay vốn thánh thần, làm ăn hạ giới",
+        "url": "https://vnexpress.net/vay-von-thanh-than-lam-an-ha-gioi-2693063.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Sân và các tòa thờ của Phủ Tây Hồ",
+      "caption": "Phủ Tây Hồ (Hà Nội), nơi thờ Thánh Mẫu Liễu Hạnh.",
+      "author": "Bùi Thụy Đào Nguyên",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%A7_T%C3%A2y_H%E1%BB%93.jpg",
+      "ratio": 0.75
+    },
+    "regional": "Tín ngưỡng thờ Mẫu phổ biến nhất ở miền Bắc; miền Trung, miền Nam có thờ Bà Chúa Xứ, Thiên Y A Na… với cách khấn riêng. Bài khấn Bà Chúa Kho dùng riêng cho đền Bà Chúa Kho.",
+    "prep": [
+      "Lễ chay: hương, hoa tươi, quả, oản, trầu cau. {mua:huong-sach}",
+      "Ăn mặc kín đáo, lịch sự; đi sớm để tránh đông.",
+      "Hỏi người trông đền thứ tự dâng lễ các ban, vì mỗi nơi bài trí khác nhau.",
+      "Hạn chế vàng mã, sớ; đặt tiền công đức vào hòm, không nhét tiền lên tay tượng.",
+      "Đầu năm xin lộc ở đền Bà Chúa Kho thì cuối năm nhớ quay lại tạ lễ."
+    ],
+    "buy": [
+      "huong-sach"
+    ]
   }
 ]

@@ -21,6 +21,44 @@ function season(p, jd) {
   return { next, s, l, diff: next - jd, active: next - jd <= lead, name, wd: LC.WEEKDAYS[LC.weekday(next)] };
 }
 
+// Giờ hoàng đạo, hướng Hỷ thần/Tài thần mùng 1–3 Tết sắp tới (bài xuất hành), giống bảng trên web
+function XuatHanh({ jd }) {
+  const today = LC.jdToDate(jd);
+  let ly = LC.solar2lunar(today.d, today.m, today.y).year;
+  let t = LC.lunar2solar(1, 1, ly, 0);
+  if (LC.jdFromDate(t.d, t.m, t.y) + 2 < jd) {
+    ly += 1;
+    t = LC.lunar2solar(1, 1, ly, 0);
+  }
+  const jd0 = LC.jdFromDate(t.d, t.m, t.y);
+  return (
+    <>
+      <H2>{'Giờ và hướng xuất hành Tết ' + LC.canChiYear(ly) + ' ' + ly}</H2>
+      <Card>
+        {[0, 1, 2].map((i) => {
+          const d = jd0 + i;
+          const s = LC.jdToDate(d);
+          const star = LC.dayStar(d, 1);
+          const dir = LC.directions(d);
+          return (
+            <View key={i} style={[st.fact, i < 2 && st.factLine]}>
+              <Text style={st.xhDay}>{'Mùng ' + (i + 1) + ' · ' + LC.WEEKDAYS[LC.weekday(d)] + ', ' + vnDate(s)}</Text>
+              <Muted style={{ fontSize: 13 }}>
+                {'Ngày ' + LC.canChiDay(d) + ', ' + (star.good ? 'hoàng đạo' : 'hắc đạo') + ' (' + star.name + ') · Xung tuổi ' + LC.clash(d)}
+              </Muted>
+              <Text style={[st.factK, { marginTop: 8 }]}>Giờ hoàng đạo</Text>
+              <Text style={st.factV}>{LC.hours(d).good.map((k) => LC.CHI[k] + ' (' + LC.hourRange(k) + ')').join(', ')}</Text>
+              <Text style={[st.factK, { marginTop: 8 }]}>Hướng tốt</Text>
+              <Text style={st.factV}>{'Hỷ thần: ' + dir.hyThan + '\nTài thần: ' + dir.taiThan}</Text>
+            </View>
+          );
+        })}
+      </Card>
+      <Muted style={{ fontSize: 13, marginTop: 6 }}>Tính theo lịch âm Việt Nam và cách tính truyền thống, chỉ để tham khảo.</Muted>
+    </>
+  );
+}
+
 function FontSize() {
   const { state, update } = useStore();
   const step = state.fontStep;
@@ -102,6 +140,8 @@ export default function PrayerScreen() {
             </View>
           ))}
         </Card>
+
+        {p.xuatHanh ? <XuatHanh jd={todayJd()} /> : null}
 
         {buys.length ? (
           <View style={st.buyRow}>
@@ -199,6 +239,7 @@ const st = StyleSheet.create({
   factLine: { borderBottomWidth: 1, borderBottomColor: C.lineSoft },
   factK: { fontSize: 13, fontWeight: '700', color: C.goldDark, textTransform: 'uppercase', letterSpacing: 0.4 },
   factV: { fontSize: 15.5, lineHeight: 23, color: C.text, marginTop: 2 },
+  xhDay: { fontFamily: F.serifBold, fontSize: 16, color: C.brandDark },
   buyRow: { backgroundColor: C.buyBg, borderLeftWidth: 4, borderLeftColor: C.buy, borderRadius: 8, padding: 12, marginBottom: 14 },
   buyH: { fontFamily: F.serifBold, fontSize: 16, color: C.brandDark },
   region: { flexDirection: 'row', gap: 10, backgroundColor: C.surface, borderWidth: 1, borderColor: C.line, borderRadius: R, padding: 12, marginBottom: 6 },

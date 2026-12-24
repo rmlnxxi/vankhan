@@ -300,6 +300,11 @@ svg{flex:none}
   .prayer-text{border:0;box-shadow:none;background:#fff;padding:0}
 }
 .dtable.dates td{white-space:nowrap}
+.dtable.xh th small{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:2px}
+.dtable.xh td{min-width:9.5em}
+.dtable.xh td:last-child{white-space:nowrap;min-width:0}
+.dtable.xh tbody th{min-width:9em}
+@media (max-width:600px){.dtable.xh thead{display:none}.dtable.xh tr{display:block;padding:4px 0;border-bottom:1px solid var(--line)}.dtable.xh tr:last-child{border-bottom:0}.dtable.xh tbody th,.dtable.xh td{display:block;border:0;min-width:0;padding:5px 14px}.dtable.xh tbody th{font-size:1rem;color:var(--brand-dark)}.dtable.xh th small{display:inline;margin:0}.dtable.xh th small::before{content:" · "}.dtable.xh td::before{content:attr(data-l);display:block;font-size:.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}}
 .ev-info .chip{margin-top:4px}
 
 /* Lưu ý phong tục vùng miền (trước bài khấn) */

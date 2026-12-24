@@ -303,6 +303,19 @@ function seasonBox(p, se) {
     (p.prep ? '<h3 class="spot-h">Cần chuẩn bị</h3><ul class="spot-prep">' + p.prep.map((t) => '<li>' + md(t, prayerUrl(p)) + '</li>').join('') + '</ul>' : '') +
     (p.time ? '<p class="spot-t"><b>Giờ cúng:</b> ' + esc(p.time) + '</p>' : '') + '</section>';
 }
+// Bảng giờ hoàng đạo, hướng Hỷ thần/Tài thần mùng 1–3 Tết sắp tới (bài xuất hành); qua mùng 3 thì chuyển sang Tết năm sau
+function xuatHanhSection() {
+  let ly = LC.solar2lunar(TODAY.d, TODAY.m, TODAY.y).year, t = LC.lunar2solar(1, 1, ly, 0);
+  if (LC.jdFromDate(t.d, t.m, t.y) + 2 < TODAY_JD) { ly++; t = LC.lunar2solar(1, 1, ly, 0); }
+  const jd0 = LC.jdFromDate(t.d, t.m, t.y);
+  const rows = [0, 1, 2].map((i) => {
+    const jd = jd0 + i, s = LC.jdToDate(jd), st = LC.dayStar(jd, 1), dir = LC.directions(jd);
+    return '<tr><th scope="row">Mùng ' + (i + 1) + '<small>' + LC.WEEKDAYS[LC.weekday(jd)] + ', <time datetime="' + iso(s) + '">' + vnDate(s) + '</time></small><small>Ngày ' + LC.canChiDay(jd) + ', ' + (st.good ? 'hoàng đạo' : 'hắc đạo') + ' (' + st.name + ')</small><small>Xung tuổi ' + LC.clash(jd) + '</small></th>' +
+      '<td data-l="Giờ hoàng đạo">' + LC.hours(jd).good.map((k) => LC.CHI[k] + ' (' + LC.hourRange(k) + ')').join(', ') + '</td>' +
+      '<td data-l="Hướng tốt">Hỷ thần: ' + dir.hyThan + '<br>Tài thần: ' + dir.taiThan + '</td></tr>';
+  }).join('');
+  return '<section class="section no-print" aria-labelledby="xh-h"><h2 id="xh-h">Giờ và hướng xuất hành Tết ' + LC.canChiYear(ly) + ' ' + ly + '</h2><div class="tbl-wrap"><table class="dtable xh"><caption>Tính theo lịch âm Việt Nam (GMT+7) và cách tính truyền thống, chỉ để tham khảo. Ngày khác xem ở <a href="/lich-am/">Lịch âm</a>.</caption><thead><tr><th scope="col">Ngày</th><th scope="col">Giờ hoàng đạo</th><th scope="col">Hướng tốt</th></tr></thead><tbody>' + rows + '</tbody></table></div></section>';
+}
 function datesTable(nd, firstCol) {
   return '<div class="tbl-wrap"><table class="dtable dates"><caption>Quy đổi theo lịch âm Việt Nam (GMT+7). Cập nhật ' + vnDate(TODAY) + '.</caption><thead><tr><th scope="col">' + firstCol + '</th><th scope="col">Dương lịch</th><th scope="col">Thứ</th></tr></thead><tbody>' +
     nd.rows.map((r) => '<tr><th scope="row">' + esc(r.label) + '</th><td><time datetime="' + iso(r.s) + '">' + vnDate(r.s) + '</time></td><td>' + LC.WEEKDAYS[LC.weekday(r.jd)] + '</td></tr>').join('') + '</tbody></table></div>';
@@ -420,6 +433,7 @@ PRAYERS.forEach((p) => {
 ${seasonBox(p, se)}
 ${p.meaning ? '<section class="meaning" aria-labelledby="mean-h">' + figureHtml(p) + '<h2 id="mean-h">' + esc(p.meaningTitle) + '</h2>' + p.meaning.map((t) => '<p>' + esc(t) + '</p>').join('') + '</section>' : figureHtml(p)}
 <dl class="card facts">${facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('')}</dl>
+${p.xuatHanh ? xuatHanhSection() : ''}
 ${p.buy ? (() => { const l = p.buy.map((id) => buyLink(id, prayerUrl(p))).join(''); return l ? '<div class="buy-row no-print"><b>' + ic('bag') + 'Đồ lễ, đồ thờ tham khảo</b><small>Xem mẫu và giá trên Shopee</small><div class="buy-l">' + l + '</div></div>' : ''; })() : ''}
 ${p.regional ? '<p class="region">' + ic('map') + '<span><b>Phong tục mỗi nơi một khác.</b> ' + esc(p.regional) + ' Dưới đây là bài khấn phổ biến, đầy đủ và được nhiều người sử dụng nhất; bạn có thể điều chỉnh lời khấn cho hợp với phong tục gia đình, địa phương mình.</span></p>' : ''}
 ${multi ? '<nav class="seg" role="tablist" aria-label="Chọn bài khấn">' + p.variants.map((v, i) => '<a role="tab" href="#' + v.id + '" aria-controls="' + v.id + '" aria-selected="' + (i === 0) + '">' + esc(v.label) + '</a>').join('') + '</nav>' : ''}
