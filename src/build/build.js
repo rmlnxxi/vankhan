@@ -20,6 +20,8 @@ const EVENTS = read('events.json');
 const SHOP = read('shop.json').items;
 const GUIDES = read('guides.json').map((g) => Object.assign({ kind: 'guide' }, g));
 
+// Google Analytics 4: mã đo lường (G-XXXXXXXXXX). Để trống thì không gắn GA.
+const GA_ID = process.env.GA_ID || 'G-M2EGN5QSH8';
 const SITE = { url: (process.env.SITE_URL || 'https://vankhan.org').replace(/\/$/, ''), name: 'Văn Khấn' };
 const bd = process.env.BUILD_DATE ? process.env.BUILD_DATE.split('-').map(Number) : null;
 const vn = new Date(Date.now() + 7 * 3600e3); // giờ Việt Nam (GMT+7), không phụ thuộc múi giờ máy build
@@ -50,7 +52,7 @@ function buyLink(id, from) {
   if (!x) { warnings.push((from || '') + ': {mua:' + id + '} không có trong shop.json'); return ''; }
   if (!x.url) return '';
   BUY_USED.add(id);
-  return '<a class="buy" href="' + esc(x.url) + '" rel="sponsored nofollow noopener" target="_blank">' + ic('bag') + '<span>Tham khảo ' + esc(x.name.charAt(0).toLowerCase() + x.name.slice(1)) + ' trên Shopee</span></a>';
+  return '<a class="buy" data-buy="' + id + '" href="' + esc(x.url) + '" rel="sponsored nofollow noopener" target="_blank">' + ic('bag') + '<span>Tham khảo ' + esc(x.name.charAt(0).toLowerCase() + x.name.slice(1)) + ' trên Shopee</span></a>';
 }
 const buyTokens = (h, from) => h.replace(/\s*\{mua:([a-z0-9-]+)\}/g, (m, id) => buyLink(id, from));
 const blocksHtml = (blocks, from) => blocks.map((b) => b.h2 ? '<h2>' + esc(b.h2) + '</h2>' : b.p ? '<p>' + md(b.p, from) + '</p>' : b.ul ? '<ul>' + b.ul.map((li) => '<li>' + md(li, from) + '</li>').join('') + '</ul>' : b.tip ? '<p class="tip"><strong>Lưu ý:</strong> ' + md(b.tip, from) + '</p>' : '').join('\n');
@@ -110,6 +112,9 @@ function check(cond, msg) { if (!cond) warnings.push(msg); }
 })();
 
 /* ---------------- Assets ---------------- */
+// GA nạp sau khi trang tải xong (không ảnh hưởng tốc độ), chỉ chạy trên tên miền thật
+const gaInline = () => "if(/(^|\\.)vankhan\\.org$/.test(location.hostname)){window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','" + GA_ID + "');" +
+  "addEventListener('load',function(){setTimeout(function(){var s=document.createElement('script');s.async=1;s.src='https://www.googletagmanager.com/gtag/js?id=" + GA_ID + "';document.head.appendChild(s)},1500)})}";
 const ASSET_VER = {};
 function copyAssets() {
   const dir = path.join(DIST, 'assets');
@@ -215,7 +220,7 @@ ${o.body}
 </footer>
 <nav class="tabbar" aria-label="Điều hướng nhanh">${navLinks('tab')}</nav>
 ${(o.inlineScript ? '<script>' + o.inlineScript + '</script>\n' : '')}${(o.scripts || []).map((s) => '<script src="' + asset(s) + '" defer></script>').join('\n')}
-<script src="${asset('site.js')}" defer></script>
+<script src="${asset('site.js')}" defer></script>${GA_ID ? '\n<script>' + gaInline() + '</script>' : ''}
 </body>
 </html>
 `;

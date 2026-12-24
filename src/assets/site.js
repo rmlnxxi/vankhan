@@ -118,4 +118,10 @@
       var c = li.querySelector('.cd'); if (c) c.textContent = diff === 0 ? 'Hôm nay' : diff === 1 ? 'Ngày mai' : 'Còn ' + diff + ' ngày';
     });
   });
+
+  /* Đo lượt bấm link mua tham khảo (nếu có GA) */
+  d.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[data-buy]');
+    if (a && window.gtag) gtag('event', 'buy_click', { item_id: a.dataset.buy, link_url: a.href, page_path: location.pathname, transport_type: 'beacon' });
+  });
 })();
