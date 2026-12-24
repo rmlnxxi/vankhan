@@ -1270,7 +1270,7 @@
         ]
       },
       {
-        "tip": "Xem thêm [mâm cúng ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/) và [những điều kiêng kỵ ngày ông Công ông Táo](/van-khan/ong-cong-ong-tao/kieng-ky/)."
+        "tip": "Xem thêm [mâm cúng ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/) và [những điều kiêng kỵ ngày ông Công ông Táo](/van-khan/ong-cong-ong-tao/kieng-ky/). Bếp căn hộ quay hướng xấu, đối diện cửa: xem [bếp chung cư hướng xấu có sao không](/hoi-dap/bep-chung-cu-huong-xau/)."
       }
     ],
     "published": "2026-12-24",
@@ -1432,7 +1432,7 @@
         ]
       },
       {
-        "tip": "Mới chuyển đến căn hộ? Xem [nhập trạch chung cư khác nhà đất thế nào](/hoi-dap/nhap-trach-chung-cu/)."
+        "tip": "Mới chuyển đến căn hộ? Xem [nhập trạch chung cư khác nhà đất thế nào](/hoi-dap/nhap-trach-chung-cu/). Căn hộ nhỏ, chưa biết đặt bàn thờ ở đâu: xem [bàn thờ cho căn hộ nhỏ](/hoi-dap/ban-tho-can-ho-nho/); lo nhà vệ sinh tầng trên nằm trên bàn thờ: xem [cách xử lý](/hoi-dap/nha-ve-sinh-tren-ban-tho/)."
       }
     ],
     "published": "2026-12-24",
@@ -1509,7 +1509,7 @@
         "p": "Nên làm một lễ đơn giản để báo với Thần linh nơi ở mới và xin phù hộ. Khi khấn xưng “tín chủ tạm cư tại…”, ghi đúng địa chỉ căn hộ thuê. Xem thêm [người thuê nhà khấn thế nào](/hoi-dap/ai-dung-khan/)."
       },
       {
-        "tip": "Sau khi về ở, nếu băn khoăn có cần thờ Thổ Công trong căn hộ không, xem [thờ Thổ Công, Thần Tài ở chung cư](/hoi-dap/tho-cung-chung-cu/)."
+        "tip": "Sau khi về ở, nếu băn khoăn có cần thờ Thổ Công trong căn hộ không, xem [thờ Thổ Công, Thần Tài ở chung cư](/hoi-dap/tho-cung-chung-cu/). Sắp sửa căn hộ trước khi về ở: xem [sửa căn hộ có cần cúng không](/hoi-dap/sua-can-ho-chung-cu/)."
       }
     ],
     "published": "2026-12-24",
@@ -1523,6 +1523,599 @@
       "page": "https://commons.wikimedia.org/wiki/File:Chung_c%C6%B0_HH_Linh_%C4%90%C3%A0m,_Ho%C3%A0ng_Mai,_H%C3%A0_N%E1%BB%99i_005.jpg",
       "ratio": 0.75,
       "base": "hd-nhap-trach-chung-cu"
+    }
+  },
+  {
+    "slug": "sua-can-ho-chung-cu",
+    "title": "Sửa căn hộ chung cư có cần cúng không? Cúng thế nào?",
+    "short": "Sửa căn hộ có cần cúng?",
+    "seoTitle": "Sửa căn hộ chung cư có cần cúng không? Cúng thế nào",
+    "description": "Sửa, cải tạo căn hộ chung cư có cần làm lễ cúng không, cúng khi nào, ở đâu, khấn gì; xử lý ban thờ khi sửa và những thủ tục cần làm với ban quản lý.",
+    "for": [
+      "nhap-trach",
+      "dong-tho"
+    ],
+    "answer": "Không bắt buộc, nhưng nhiều gia đình vẫn làm một lễ nhỏ xin phép trước khi sửa, nhất là khi sửa lớn hoặc phải dời ban thờ. Lễ đơn giản hơn lễ sửa nhà đất: cúng ngay trong căn hộ, khấn Thần linh, Thổ địa và Gia tiên xin phép tu sửa. Quan trọng hơn là làm đủ thủ tục với ban quản lý tòa nhà.",
+    "blocks": [
+      {
+        "h2": "Sửa nhỏ hay sửa lớn?"
+      },
+      {
+        "ul": [
+          "Sửa nhỏ (sơn lại, thay thiết bị, đổi đồ nội thất): đa số gia đình không cúng riêng; nếu muốn, chỉ cần thắp nén hương báo với Gia tiên vào ngày mùng 1 hoặc ngày Rằm gần nhất.",
+          "Sửa lớn (đập tường ngăn, làm lại bếp, nhà vệ sinh, ốp lát toàn bộ): nên làm một lễ xin phép trước khi khởi công.",
+          "Phải dời ban thờ, bát hương: nên cúng xin tạm dời trước khi chuyển, và cúng an vị khi sửa xong."
+        ]
+      },
+      {
+        "h2": "Khác lễ sửa nhà đất thế nào?"
+      },
+      {
+        "ul": [
+          "Nhà đất có thể đào móng, nâng nền, đụng đến đất nên lễ sửa nhà gần với [lễ động thổ](/van-khan/dong-tho/). Căn hộ không có phần đất riêng, chỉ sửa bên trong, nên lễ gọn hơn nhiều.",
+          "Lễ cúng ở chung cư làm trong căn hộ, không bày lễ ở hành lang, không đốt vàng mã trong tòa nhà."
+        ]
+      },
+      {
+        "h2": "Cúng thế nào?"
+      },
+      {
+        "ul": [
+          "Thời điểm: trước ngày thợ vào làm; nhiều nhà chọn ngày tốt theo [lịch âm](/lich-am/).",
+          "Lễ vật: hương, hoa, quả, trầu cau, rượu, nước; có thể thêm xôi, gà hoặc mâm chay tùy gia đình.",
+          "Nơi cúng: tại ban thờ, hoặc giữa phòng khách nếu ban thờ đã được tạm cất.",
+          "Lời khấn: theo khung chung, nêu rõ việc tu sửa căn hộ, xin phép Thần linh, Thổ địa và Gia tiên cho thi công an toàn. Xem cách phân biệt [khấn sửa nhà, động thổ, nhập trạch](/hoi-dap/nhap-trach-dong-tho-sua-nha/)."
+        ]
+      },
+      {
+        "h2": "Ban thờ khi sửa căn hộ"
+      },
+      {
+        "ul": [
+          "Nếu không phải dời: che phủ ban thờ bằng vải sạch để tránh bụi, vẫn thắp hương ngày rằm, mùng 1 nếu được.",
+          "Nếu phải dời: cúng xin tạm dời, mang bát hương, đồ thờ để nơi cao ráo, sạch sẽ; không đặt dưới đất, không để lẫn với đồ đạc khác.",
+          "Sửa xong: lau dọn, đặt lại ban thờ, cúng an vị rồi mới thắp hương lại như thường."
+        ]
+      },
+      {
+        "h2": "Thủ tục với ban quản lý (bắt buộc)"
+      },
+      {
+        "ul": [
+          "Đăng ký sửa chữa với ban quản lý trước khi thi công; nhiều tòa nhà yêu cầu bản vẽ, cam kết, tiền đặt cọc.",
+          "Không đục phá tường chịu lực, cột, dầm; không tự ý thay đổi phần sở hữu chung, mặt ngoài tòa nhà.",
+          "Thi công đúng giờ quy định, vận chuyển phế thải đúng nơi."
+        ]
+      },
+      {
+        "tip": "Sửa xong và dọn về ở lại? Nếu căn hộ mới mua rồi sửa trước khi vào ở, xem [nhập trạch chung cư](/hoi-dap/nhap-trach-chung-cu/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Tòa chung cư cao tầng bên hồ Linh Đàm nhìn từ mặt hồ",
+      "caption": "Chung cư bên hồ Linh Đàm, Hoàng Mai, Hà Nội.",
+      "author": "Phan Minh Tuấn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chung_c%C6%B0_VP6_Linh_%C4%90%C3%A0m,_Ho%C3%A0ng_Mai,_H%C3%A0_N%E1%BB%99i_002.jpg",
+      "ratio": 0.75,
+      "base": "hd-sua-can-ho-chung-cu"
+    }
+  },
+  {
+    "slug": "bep-chung-cu-huong-xau",
+    "title": "Bếp chung cư ở hướng xấu có sao không? Không đổi được thì làm gì?",
+    "short": "Bếp chung cư hướng xấu",
+    "seoTitle": "Bếp chung cư hướng xấu có sao không? Xử lý thế nào",
+    "description": "Căn hộ chung cư có bếp quay hướng xấu, đối diện cửa, sát nhà vệ sinh thì có sao không, xử lý thế nào khi không đổi được bếp; cúng Táo quân ở chung cư.",
+    "for": [
+      "ong-cong-ong-tao",
+      "nhap-trach"
+    ],
+    "answer": "Hướng bếp tốt hay xấu là quan niệm phong thủy dân gian, không có cơ sở khoa học chắc chắn. Ở chung cư, bếp thường đã cố định theo thiết kế; điều nên làm là giữ bếp sạch, thông thoáng, đủ sáng, có vách ngăn hợp lý với cửa chính và nhà vệ sinh. Như vậy vừa an tâm vừa có lợi cho sức khỏe.",
+    "blocks": [
+      {
+        "h2": "Vì sao người ta quan tâm hướng bếp?"
+      },
+      {
+        "p": "Người Việt coi bếp là nơi giữ “lửa” của gia đình, gắn với Táo quân (Thổ Công) coi sóc việc nhà. Phong thủy dân gian thường dặn bếp nên “tọa hung, hướng cát” (đặt ở chỗ xấu, quay về hướng tốt theo tuổi gia chủ), tránh đối diện cửa chính, tránh sát nhà vệ sinh. Ở nhà đất, gia đình có thể tự chọn vị trí bếp khi xây; ở chung cư thì gần như không thể."
+      },
+      {
+        "h2": "Bếp chung cư ở hướng “xấu” có sao không?"
+      },
+      {
+        "p": "Không có gì đáng lo. Hàng triệu gia đình ở chung cư vẫn sống bình an với bếp đặt theo thiết kế chung của tòa nhà. Những lời khuyên phong thủy nên xem là tham khảo; điều thực sự ảnh hưởng tới sức khỏe và sinh hoạt là bếp có thoáng khí, sạch sẽ, an toàn hay không."
+      },
+      {
+        "h2": "Những việc nên làm (thực tế, dễ làm)"
+      },
+      {
+        "ul": [
+          "Lắp máy hút mùi, mở cửa sổ khi nấu để khói, hơi gas thoát nhanh.",
+          "Giữ bếp sạch, gọn; sửa ngay vòi nước rò rỉ, chỗ ẩm mốc.",
+          "Bếp đối diện cửa chính: đặt tủ giày, kệ, vách ngăn hoặc rèm để không nhìn thẳng từ cửa vào bếp.",
+          "Bếp sát hoặc đối diện nhà vệ sinh: luôn đóng cửa nhà vệ sinh, có thể làm vách kính mờ, rèm ngăn.",
+          "Không để bồn rửa (nước) sát ngay cạnh bếp nấu (lửa) nếu có thể dịch chuyển, vừa theo quan niệm “thủy hỏa tương khắc”, vừa tránh nước bắn vào bếp.",
+          "Kiểm tra định kỳ bình gas, ổ điện quanh bếp."
+        ]
+      },
+      {
+        "h2": "Có nên treo gương bát quái, đồ “hóa giải”?"
+      },
+      {
+        "p": "Nhiều bài phong thủy gợi ý treo gương bát quái, chuông gió, đặt cây xanh. Cây xanh và ánh sáng thì nên có. Riêng gương bát quái, ở chung cư không nên treo hướng ra hành lang hay nhà đối diện, vì dễ gây mất lòng hàng xóm. Không cần mua đồ “hóa giải” đắt tiền."
+      },
+      {
+        "h2": "Cúng Táo quân ở chung cư"
+      },
+      {
+        "ul": [
+          "Không bắt buộc lập bàn thờ trong bếp; phần lớn gia đình cúng ông Công ông Táo ở ban thờ Gia tiên.",
+          "Nếu có bàn thờ Táo quân trong bếp, đặt trên kệ cao, sạch, cách xa bếp lửa và bồn rửa.",
+          "Cách cúng ông Táo ở chung cư, thả cá chép, đốt vàng mã: xem [cúng ông Táo ở chung cư](/hoi-dap/cung-ong-tao-chung-cu/)."
+        ]
+      },
+      {
+        "tip": "Nếu đang chọn mua căn hộ và quan tâm phong thủy, nên xem vị trí bếp ngay từ đầu; khi đã ở rồi, hãy ưu tiên giải pháp thông gió, vệ sinh và an toàn."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Bàn thờ gỗ nhỏ treo trên tường gạch men in hình hoa quả trong bếp",
+      "caption": "Bàn thờ treo trên tường gạch men trong gian bếp của một gia đình (2021).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A0n_th%E1%BB%9D_b%E1%BA%BFp,_ng11th4n2021_(xu_ng%C5%A9_%C4%91%E1%BA%BF)_(1).jpg",
+      "ratio": 0.75,
+      "base": "hd-bep-chung-cu-huong-xau"
+    }
+  },
+  {
+    "slug": "chuyen-nha-bat-huong",
+    "title": "Chuyển nhà có mang bát hương, bàn thờ theo không? Chuyển thế nào cho đúng?",
+    "short": "Chuyển bát hương khi chuyển nhà",
+    "seoTitle": "Chuyển nhà có mang bát hương theo không? Cách chuyển",
+    "description": "Khi chuyển nhà, chuyển chỗ thuê có mang bát hương, bàn thờ theo không; cúng xin ở nhà cũ thế nào, vận chuyển bát hương ra sao và an vị ở nhà mới.",
+    "for": [
+      "nhap-trach",
+      "mung-1",
+      "than-tai"
+    ],
+    "answer": "Có thể mang theo. Phổ biến nhất là cúng xin ở nhà cũ, mang bát hương Gia tiên (và Thần Tài nếu có) theo sang nhà mới, rồi làm lễ nhập trạch, an vị. Bát hương Thổ Công, Thổ Địa của nhà cũ thường để lại hoặc không mang theo, vì các vị cai quản nơi ở cũ; ở nhà mới sẽ thờ các vị của nơi mới.",
+    "blocks": [
+      {
+        "h2": "Mang theo những gì?"
+      },
+      {
+        "ul": [
+          "Bát hương Gia tiên, ảnh thờ, bài vị: mang theo, vì thờ Tổ tiên đi theo gia đình.",
+          "Bát hương Thần Tài – Thổ Địa: nhiều nhà mang theo, nhiều nhà lập mới ở nơi mới; cả hai cách đều phổ biến.",
+          "Bát hương Thổ Công (Táo quân) riêng: thường không mang theo, nhà mới sẽ lập lại.",
+          "Bàn thờ, đồ thờ (lọ hoa, đèn, mâm bồng): mang theo được; nếu đồ đã cũ hỏng, có thể thay mới."
+        ]
+      },
+      {
+        "h2": "Ở nhà cũ: cúng xin chuyển"
+      },
+      {
+        "ul": [
+          "Chọn ngày chuyển (nhiều nhà xem ngày tốt), cúng một lễ nhỏ: hương, hoa, quả, trầu cau, rượu, nước.",
+          "Khấn tạ ơn Thần linh, Thổ địa nơi ở cũ đã che chở; xin phép Gia tiên cho chuyển bát hương, ban thờ sang địa chỉ mới (nói rõ địa chỉ).",
+          "Đợi hương cháy hết mới hạ bát hương."
+        ]
+      },
+      {
+        "h2": "Vận chuyển bát hương"
+      },
+      {
+        "ul": [
+          "Lau sạch bên ngoài, giữ nguyên tro trong bát; có thể bọc vải đỏ hoặc khăn sạch.",
+          "Người trong gia đình (thường là gia chủ) ôm bát hương, đi trước; không để chung với đồ đạc, không xếp vào thùng hàng.",
+          "Không để người khác bước qua, không đặt bát hương xuống đất.",
+          "Đi xa: để bát hương trong hộp chắc, chèn kín để không nghiêng đổ tro."
+        ]
+      },
+      {
+        "h2": "Ở nhà mới: an vị và nhập trạch"
+      },
+      {
+        "ul": [
+          "Đặt bàn thờ, an vị bát hương ở vị trí đã chọn.",
+          "Làm [lễ nhập trạch](/van-khan/nhap-trach/): khấn Thần linh, Thổ địa nơi ở mới trước, rồi mời Gia tiên về an vị.",
+          "Nhà thuê: xưng “tín chủ tạm cư tại…”. Xem [ở nhà thuê có được lập bàn thờ không](/hoi-dap/tho-cung-nha-thue/)."
+        ]
+      },
+      {
+        "h2": "Nếu không mang bát hương theo"
+      },
+      {
+        "p": "Có gia đình muốn lập bát hương mới ở nhà mới. Khi đó, bát hương cũ không vứt bỏ tùy tiện: nhiều nơi gửi lên chùa, đền, hoặc hóa (đốt) bát hương cũ, lấy tro chôn ở gốc cây, nơi sạch sẽ. Lập bát hương mới nên nhờ người có kinh nghiệm hoặc nhà chùa giúp."
+      },
+      {
+        "tip": "Nếu bát hương bị nghiêng, đổ trong lúc chuyển, đừng quá lo: dọn sạch, đặt lại, thắp hương xin lỗi. Xem thêm [lỡ có sơ suất khi cúng](/hoi-dap/su-co-khi-cung/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Ban thờ gia đình với bát hương sứ, đỉnh đồng, đôi chân nến và hoa lay ơn",
+      "caption": "Ban thờ gia đình với bát hương, bộ tam sự bằng đồng (2015).",
+      "author": "Phương Huy",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:B%E1%BB%99_tam_s%E1%BB%B1_n%C4%83m_2015_(1).JPG",
+      "ratio": 0.75,
+      "base": "hd-chuyen-nha-bat-huong"
+    }
+  },
+  {
+    "slug": "ban-tho-nha-ong-nhieu-tang",
+    "title": "Nhà ống nhiều tầng nên đặt bàn thờ tầng trên cùng hay tầng 1?",
+    "short": "Bàn thờ nhà ống tầng nào?",
+    "seoTitle": "Nhà ống nhiều tầng đặt bàn thờ tầng trên cùng hay tầng 1?",
+    "description": "Nhà ống, nhà phố nhiều tầng nên đặt bàn thờ ở tầng trên cùng hay tầng 1, ưu nhược điểm từng cách, những vị trí cần tránh và cách bố trí khi diện tích hẹp.",
+    "for": [
+      "nhap-trach",
+      "mung-1",
+      "ngay-gio"
+    ],
+    "answer": "Không có quy định bắt buộc. Tầng trên cùng được nhiều nhà chọn vì yên tĩnh, không bị phòng khác “đè” lên trên. Tầng 1 hoặc tầng giữa tiện cho người già, tiện thắp hương hằng ngày. Dù đặt tầng nào, nên tránh để nhà vệ sinh, bếp, phòng ngủ nằm ngay trên hoặc dưới ban thờ.",
+    "blocks": [
+      {
+        "h2": "Đặt ở tầng trên cùng"
+      },
+      {
+        "ul": [
+          "Ưu điểm: không có phòng sinh hoạt nào phía trên, không gian yên tĩnh, trang nghiêm; có thể làm phòng thờ riêng.",
+          "Nhược điểm: người già khó lên xuống cầu thang; ít người lên nên dễ bụi bẩn, quên thắp hương; tầng mái thường nóng, cần chống nóng, thông gió.",
+          "Không nên đặt ban thờ sát sân phơi đồ, khu giặt."
+        ]
+      },
+      {
+        "h2": "Đặt ở tầng 1 hoặc tầng giữa"
+      },
+      {
+        "ul": [
+          "Ưu điểm: tiện thắp hương hằng ngày, tiện cho người già, gần nơi cả nhà sinh hoạt.",
+          "Nhược điểm: phía trên thường là phòng ngủ, nhà vệ sinh; cần bố trí sao cho ngay trên ban thờ là không gian sạch như phòng thờ, phòng sách, phòng khách.",
+          "Tầng 1 nhà phố hay làm cửa hàng, để xe: nếu đặt ban thờ ở đây, chọn góc yên tĩnh, tránh lối đi lại và cửa chính."
+        ]
+      },
+      {
+        "h2": "Những vị trí nên tránh (dù ở tầng nào)"
+      },
+      {
+        "ul": [
+          "Ngay dưới nhà vệ sinh, bếp hoặc giường ngủ của tầng trên.",
+          "Đối diện cửa nhà vệ sinh, sát bếp nấu.",
+          "Dưới gầm cầu thang, nơi người đi lại phía trên.",
+          "Dưới dầm ngang, hoặc đối diện thẳng cửa chính, cửa sổ lớn lộng gió."
+        ]
+      },
+      {
+        "h2": "Ban Thần Tài khác ban Gia tiên"
+      },
+      {
+        "p": "Ban Thần Tài – Thổ Địa thường đặt sát đất ở tầng 1, gần cửa ra vào, nhìn ra cửa chính, nhất là nhà có kinh doanh. Vì vậy nhiều nhà ống có ban Thần Tài ở tầng 1 và ban Gia tiên ở tầng trên cùng. Xem thêm [Thần Tài và Thổ Địa](/hoi-dap/than-tai-tho-dia/)."
+      },
+      {
+        "h2": "Nhà phố diện tích hẹp"
+      },
+      {
+        "ul": [
+          "Có thể dùng tủ thờ hoặc bàn thờ treo tường gọn, đặt ở tầng tiện nhất cho gia đình.",
+          "Đảm bảo phía trước ban thờ có khoảng trống để đứng khấn, phía trên không có vật nặng.",
+          "Nếu phải chọn giữa “đúng sách” và “tiện thắp hương”, nhiều người khuyên chọn chỗ mà gia đình chăm hương khói được thường xuyên."
+        ]
+      },
+      {
+        "tip": "Mới làm nhà hoặc dời ban thờ sang tầng khác? Nên cúng xin dời trước và cúng an vị sau. Xem [văn khấn nhập trạch, động thổ, sửa nhà khác nhau thế nào](/hoi-dap/nhap-trach-dong-tho-sua-nha/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Dãy nhà ống nhiều tầng san sát trong một con phố ở Hà Nội",
+      "caption": "Nhà ống nhiều tầng trong phố Hà Nội.",
+      "author": "Francisco Anzola",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Tube_houses_(7360551884).jpg",
+      "ratio": 0.75,
+      "base": "hd-ban-tho-nha-ong-nhieu-tang"
+    }
+  },
+  {
+    "slug": "ban-tho-can-ho-nho",
+    "title": "Căn hộ nhỏ có đặt bàn thờ trong phòng ngủ được không? Bàn thờ treo tường có được không?",
+    "short": "Bàn thờ cho căn hộ nhỏ",
+    "seoTitle": "Căn hộ nhỏ đặt bàn thờ ở đâu? Phòng ngủ, treo tường?",
+    "description": "Căn hộ studio, 1 phòng ngủ, phòng trọ có đặt bàn thờ trong phòng ngủ được không, bàn thờ treo tường có được không, đặt ở đâu và lưu ý gì khi diện tích nhỏ.",
+    "for": [
+      "mung-1",
+      "nhap-trach",
+      "than-tai"
+    ],
+    "answer": "Không nên đặt bàn thờ trong phòng ngủ nếu còn chỗ khác, vì phòng ngủ là nơi riêng tư và khói hương ảnh hưởng sức khỏe. Căn hộ nhỏ có thể dùng bàn thờ treo tường hoặc tủ thờ gọn ở phòng khách. Nếu bắt buộc chỉ có một phòng, hãy ngăn một góc riêng, đặt cao, sạch và thoáng.",
+    "blocks": [
+      {
+        "h2": "Vì sao không nên đặt trong phòng ngủ?"
+      },
+      {
+        "ul": [
+          "Phòng ngủ là không gian riêng tư, sinh hoạt vợ chồng, thay đồ; nhiều người cảm thấy không trang nghiêm.",
+          "Phòng ngủ thường đóng kín, khói hương tích tụ, không tốt cho người ngủ, nhất là trẻ nhỏ và người già.",
+          "Theo quan niệm dân gian, giường ngủ không nên ở ngay dưới, đối diện hoặc quay chân vào ban thờ."
+        ]
+      },
+      {
+        "h2": "Bàn thờ treo tường có được không?"
+      },
+      {
+        "p": "Được, và rất phổ biến ở căn hộ, nhà phố nhỏ. Bàn thờ treo tường gọn, đặt cao nên trang nghiêm, lại không chiếm diện tích sàn. Lưu ý:"
+      },
+      {
+        "ul": [
+          "Treo trên tường chắc chắn, bắt vít cẩn thận; không treo trên vách thạch cao mỏng.",
+          "Treo cao hơn tầm mắt một chút nhưng vẫn với tới để thắp hương, lau dọn được.",
+          "Phía sau không phải tường nhà vệ sinh, bếp; phía trên không có điều hòa nhỏ nước."
+        ]
+      },
+      {
+        "h2": "Gợi ý vị trí cho căn hộ nhỏ"
+      },
+      {
+        "ul": [
+          "Phòng khách: vị trí phổ biến nhất, chọn bức tường kín, không đối diện cửa chính, cửa nhà vệ sinh.",
+          "Căn studio: chọn góc xa giường và bếp, có thể dùng kệ, vách gỗ, rèm để tách riêng góc thờ.",
+          "Không đặt dưới dầm, dưới điều hòa, cạnh tivi loa lớn.",
+          "Dùng tủ thờ (vừa là ban thờ vừa có ngăn đựng đồ lễ) nếu không muốn khoan tường."
+        ]
+      },
+      {
+        "h2": "Thờ những gì khi diện tích nhỏ?"
+      },
+      {
+        "ul": [
+          "Một bát hương Gia tiên, một lọ hoa, đĩa quả, chén nước là đủ.",
+          "Bàn thờ Thần Tài nếu có kinh doanh; nếu không, có thể chưa cần.",
+          "Không cần nhiều tượng, đồ thờ cầu kỳ; giữ sạch sẽ là quan trọng nhất."
+        ]
+      },
+      {
+        "tip": "Lo nhà vệ sinh căn hộ tầng trên nằm ngay trên ban thờ nhà mình? Xem [cách xử lý](/hoi-dap/nha-ve-sinh-tren-ban-tho/). Nhà ống nhiều tầng: xem [nên đặt bàn thờ tầng nào](/hoi-dap/ban-tho-nha-ong-nhieu-tang/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Bàn thờ gỗ nhỏ treo tường, trên có bát hương, lọ hoa cúc vàng",
+      "caption": "Bàn thờ treo tường gọn, không chiếm diện tích sàn (2021).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A0n_th%E1%BB%9D_b%E1%BA%BFp,_ng11th4n2021_(4).jpg",
+      "ratio": 0.75,
+      "base": "hd-ban-tho-can-ho-nho"
+    }
+  },
+  {
+    "slug": "nha-ve-sinh-tren-ban-tho",
+    "title": "Nhà vệ sinh, giường ngủ tầng trên nằm ngay trên bàn thờ nhà mình thì sao?",
+    "short": "Nhà vệ sinh tầng trên đè bàn thờ",
+    "seoTitle": "Nhà vệ sinh tầng trên nằm trên bàn thờ chung cư thì sao?",
+    "description": "Ở chung cư, nhà vệ sinh hoặc giường ngủ của căn hộ tầng trên nằm ngay trên ban thờ nhà mình có sao không, xử lý thế nào khi không đổi được vị trí.",
+    "for": [
+      "mung-1",
+      "nhap-trach"
+    ],
+    "answer": "Đừng quá lo. Ở chung cư, nhiều người quan niệm các vị thần cai quản cả tòa nhà, không ngự riêng ở căn hộ nào, nên việc nhà trên bố trí thế nào không “phạm” tới ban thờ nhà mình. Nếu vẫn chưa yên tâm, có thể dời ban thờ sang vị trí khác hoặc làm trần, tấm che phía trên ban thờ.",
+    "blocks": [
+      {
+        "h2": "Vì sao nhiều người lo?"
+      },
+      {
+        "p": "Theo quan niệm dân gian, phía trên ban thờ phải là không gian sạch sẽ, không bị “đè”. Ở nhà đất, gia đình tự bố trí được. Ở chung cư, căn hộ tầng trên có thể đặt nhà vệ sinh, giường ngủ, bếp đúng vị trí trên ban thờ nhà mình mà mình không biết hoặc không thay đổi được."
+      },
+      {
+        "h2": "Quan niệm phổ biến ở chung cư"
+      },
+      {
+        "p": "Nhiều người cho rằng ở chung cư, đất là đất chung, các vị thần cai quản cả tòa nhà, bát hương trong căn hộ mang ý nghĩa thờ vọng. Vì vậy những gì nhà hàng xóm bố trí không ảnh hưởng tới việc thờ cúng nhà mình. Quan trọng là trong phạm vi căn hộ của mình, ban thờ được đặt sạch sẽ, trang nghiêm."
+      },
+      {
+        "h2": "Cách xử lý nếu vẫn chưa yên tâm"
+      },
+      {
+        "ul": [
+          "Hỏi bố trí căn hộ tầng trên: chung cư thường có thiết kế giống nhau giữa các tầng, xem bản vẽ là biết vị trí nhà vệ sinh, bếp phía trên.",
+          "Dời ban thờ sang bức tường khác mà phía trên là phòng khách, hành lang của căn hộ tầng trên.",
+          "Làm trần thạch cao hoặc lắp tấm che (tấm chắn) bằng gỗ phía trên ban thờ, tạo “mái” riêng cho không gian thờ.",
+          "Chọn bàn thờ có nóc (tủ thờ, khám thờ có mái)."
+        ]
+      },
+      {
+        "h2": "Những thứ trong căn hộ của mình nên tránh"
+      },
+      {
+        "ul": [
+          "Ban thờ ngay sát tường nhà vệ sinh, đối diện cửa nhà vệ sinh.",
+          "Ban thờ dưới dầm ngang, dưới cục điều hòa.",
+          "Giường ngủ của chính nhà mình ở phía dưới hoặc quay chân vào ban thờ."
+        ]
+      },
+      {
+        "tip": "Đang chọn chỗ đặt bàn thờ cho căn hộ nhỏ? Xem [căn hộ nhỏ đặt bàn thờ ở đâu](/hoi-dap/ban-tho-can-ho-nho/) và [thờ Thổ Công ở chung cư](/hoi-dap/tho-cung-chung-cu/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Cụm tòa chung cư cao tầng HH Linh Đàm bên hồ",
+      "caption": "Các tòa chung cư cao tầng HH Linh Đàm, Hoàng Mai, Hà Nội.",
+      "author": "Phan Minh Tuấn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chung_c%C6%B0_HH_Linh_%C4%90%C3%A0m,_Ho%C3%A0ng_Mai,_H%C3%A0_N%E1%BB%99i_003.jpg",
+      "ratio": 0.75,
+      "base": "hd-nha-ve-sinh-tren-ban-tho"
+    }
+  },
+  {
+    "slug": "tho-cung-nha-thue",
+    "title": "Ở nhà thuê có được lập bàn thờ không? Chủ nhà không cho thắp hương thì làm sao?",
+    "short": "Lập bàn thờ ở nhà thuê",
+    "seoTitle": "Ở nhà thuê có được lập bàn thờ không? Không được thắp hương",
+    "description": "Người thuê nhà, thuê căn hộ, ở trọ có được lập bàn thờ không, có cần cúng xin không, chủ nhà không cho thắp hương thì thờ cúng thế nào cho trọn lòng thành.",
+    "for": [
+      "nhap-trach",
+      "mung-1",
+      "ram"
+    ],
+    "answer": "Được. Người thuê nhà vẫn có thể lập ban thờ Gia tiên, Thần Tài nếu chủ nhà đồng ý; nên thỏa thuận ngay từ khi ký hợp đồng. Nếu chủ nhà không cho thắp hương, có thể dùng hương điện, chỉ dâng hoa quả, nước, hoặc thắp hương ở nhà người thân, ở chùa vào ngày rằm, mùng 1.",
+    "blocks": [
+      {
+        "h2": "Thuê nhà có nên lập bàn thờ?"
+      },
+      {
+        "ul": [
+          "Thuê cả nhà, cả căn hộ ở lâu dài (gia đình): nhiều gia đình lập ban thờ Gia tiên như nhà mình, kèm lễ nhập trạch đơn giản.",
+          "Ở trọ tập thể, thuê phòng ngắn hạn: không cần lập bàn thờ; vẫn có thể thắp hương ở nhà bố mẹ, ở quê, hoặc lên chùa vào ngày rằm, mùng 1.",
+          "Kinh doanh trên nhà thuê: nhiều người lập ban Thần Tài – Thổ Địa ở cửa hàng."
+        ]
+      },
+      {
+        "h2": "Thỏa thuận với chủ nhà"
+      },
+      {
+        "ul": [
+          "Hỏi trước khi ký hợp đồng: có được đặt bàn thờ, thắp hương, đốt vàng mã hay không.",
+          "Một số chủ nhà, nhất là căn hộ cao cấp, nội thất gỗ, không cho thắp hương vì sợ cháy, ám khói, hoặc vì khác tín ngưỡng. Hãy tôn trọng.",
+          "Thỏa thuận cách khoan tường, treo bàn thờ, và khi trả nhà sẽ hoàn trả nguyên trạng."
+        ]
+      },
+      {
+        "h2": "Khi chủ nhà không cho thắp hương"
+      },
+      {
+        "ul": [
+          "Dùng hương điện, đèn thờ điện: vẫn giữ được ý nghĩa hương khói, không khói, không lửa.",
+          "Chỉ dâng hoa tươi, quả, chén nước sạch, và khấn thầm ngày rằm, mùng 1.",
+          "Thờ vọng: không lập bàn thờ, ngày giỗ, lễ Tết về quê hoặc nhà người thân thắp hương.",
+          "Lên chùa, đền gần nhà thắp hương vào các ngày lễ."
+        ]
+      },
+      {
+        "h2": "Khấn thế nào khi ở nhà thuê?"
+      },
+      {
+        "ul": [
+          "Xưng “tín chủ con là… hiện tạm cư tại…”, ghi đúng địa chỉ nhà thuê.",
+          "Kính lạy Thần linh, Thổ địa nơi đang ở, rồi đến Gia tiên. Xem [người thuê nhà khấn thế nào](/hoi-dap/ai-dung-khan/).",
+          "Khi trả nhà, cúng tạ và xin chuyển bát hương. Xem [chuyển nhà có mang bát hương theo không](/hoi-dap/chuyen-nha-bat-huong/)."
+        ]
+      },
+      {
+        "tip": "Lòng thành quan trọng hơn hình thức. Một nén hương điện hay đĩa quả sạch, khấn đúng tâm, vẫn trọn đạo hiếu."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Tủ thờ gỗ khảm trai đặt trong căn phòng lát gạch trắng",
+      "caption": "Tủ thờ gỗ khảm trai trong một ngôi nhà (2022).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:T%E1%BB%A7_th%E1%BB%9D_c%E1%BB%A7a_nh%C3%A0_c%E1%BA%ADu_D%C5%A9ng,_ng3th7n2022_(1).jpg",
+      "ratio": 0.75,
+      "base": "hd-tho-cung-nha-thue"
+    }
+  },
+  {
+    "slug": "bao-sai-ban-tho",
+    "title": "Bao sái, lau dọn bàn thờ cuối năm vào ngày nào? Cách rút chân hương và kiêng kỵ",
+    "short": "Bao sái bàn thờ cuối năm",
+    "seoTitle": "Bao sái bàn thờ cuối năm ngày nào? Cách rút chân hương",
+    "description": "Bao sái, lau dọn bàn thờ cuối năm nên làm ngày nào, trước hay sau 23 tháng Chạp; cách rút chân hương, lau đồ thờ, xử lý chân hương cũ và điều kiêng kỵ.",
+    "for": [
+      "ong-cong-ong-tao",
+      "tat-nien",
+      "mung-1"
+    ],
+    "answer": "Phổ biến nhất là sau lễ tiễn ông Công ông Táo (từ chiều 23 tháng Chạp) đến trước lễ Tất niên. Nhiều gia đình làm trước ngày 23 cũng được. Khi bao sái: thắp hương xin phép, lau dọn nhẹ nhàng, rút bớt chân hương chỉ để lại số lẻ (3, 5 hoặc 7 chân), không xê dịch hay xoay bát hương.",
+    "blocks": [
+      {
+        "h2": "Bao sái là gì?"
+      },
+      {
+        "p": "Bao sái là việc lau dọn, tẩy rửa ban thờ, đồ thờ và rút tỉa bớt chân hương trong bát hương, thường làm mỗi năm một lần vào dịp cuối năm để đón Tết sạch sẽ. Đây là phong tục, không phải nghi lễ bắt buộc phải theo một ngày cố định."
+      },
+      {
+        "h2": "Làm vào ngày nào?"
+      },
+      {
+        "ul": [
+          "Phổ biến: sau khi tiễn ông Công ông Táo về trời, từ chiều 23 đến khoảng 27, 28 tháng Chạp, trước lễ Tất niên.",
+          "Nhiều nhà làm trước 23 tháng Chạp để kịp bày lễ cúng ông Táo trên ban thờ sạch sẽ; cách này cũng phổ biến.",
+          "Nên làm vào buổi sáng hoặc đầu giờ chiều, ngày khô ráo.",
+          "Nếu bận, có thể làm bất cứ ngày nào trong tháng Chạp trước Tết; điều quan trọng là thành tâm."
+        ]
+      },
+      {
+        "h2": "Các bước bao sái"
+      },
+      {
+        "ul": [
+          "Thắp hương, khấn xin phép Thần linh, Gia tiên cho được lau dọn ban thờ (khấn ngắn, nêu tên tín chủ, địa chỉ).",
+          "Đợi hương cháy hết mới bắt đầu.",
+          "Lau đồ thờ (đèn, lọ hoa, mâm bồng, chén nước) bằng khăn sạch, nước ấm; nhiều nơi dùng nước ngũ vị hương hoặc rượu gừng pha loãng.",
+          "Lau bát hương bên ngoài nhẹ nhàng, giữ nguyên vị trí; không nhấc lên, không xoay.",
+          "Rút bớt chân hương: chỉ giữ lại số lẻ (3, 5 hoặc 7 chân), không rút hết.",
+          "Đặt lại đồ thờ đúng chỗ cũ, thay nước, cắm hoa, bày quả rồi thắp hương."
+        ]
+      },
+      {
+        "h2": "Xử lý chân hương, tro cũ"
+      },
+      {
+        "ul": [
+          "Chân hương rút ra đem hóa (đốt) ở nơi sạch sẽ.",
+          "Tro hóa xong có thể chôn gốc cây, rắc vào chậu cây, hoặc thả xuống sông, hồ theo tục nhiều nơi.",
+          "Không vứt chân hương, đồ thờ cũ vào thùng rác, chỗ ô uế."
+        ]
+      },
+      {
+        "h2": "Những điều kiêng kỵ"
+      },
+      {
+        "ul": [
+          "Không xê dịch, xoay hướng bát hương; nếu lỡ, đặt lại đúng vị trí và thắp hương xin lỗi.",
+          "Không rút hết chân hương, không đổ hết tro trong bát hương.",
+          "Không dùng hóa chất tẩy rửa mạnh, khăn lau bẩn.",
+          "Một số nơi còn giữ quan niệm phụ nữ đang mang thai hoặc trong kỳ kinh nguyệt không bao sái; đây là quan niệm cũ, mỗi gia đình tùy chọn.",
+          "Ở chung cư: chân hương hóa ở khu vực ban quản lý cho phép, không đốt ngoài ban công. Xem [đốt vàng mã ở chung cư](/hoi-dap/dot-vang-ma-chung-cu/)."
+        ]
+      },
+      {
+        "tip": "Bát hương bị nứt vỡ, hay nhiều năm chưa bao sái, tro đầy? Nên nhờ người có kinh nghiệm hoặc nhà chùa hướng dẫn trước khi thay bát hương mới."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Đỉnh đồng có nắp hình con nghê, được lau sáng bóng",
+      "caption": "Đỉnh đồng trong bộ đồ thờ của một gia đình (2022).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:B%E1%BB%99_%C4%91%E1%BB%93_th%E1%BB%9D_c%E1%BB%A7a_nh%C3%A0_c%E1%BA%ADu_D%C5%A9ng,_ng3th7n2022_(l%C6%B0_%C4%91%E1%BB%93ng)_(1).jpg",
+      "ratio": 0.75,
+      "base": "hd-bao-sai-ban-tho"
     }
   }
 ]
