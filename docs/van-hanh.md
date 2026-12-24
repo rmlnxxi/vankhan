@@ -33,7 +33,7 @@ Hết hạn Claude thì website **vẫn chạy**, và việc tự build lại m�
    - `prayers.json`: bài văn khấn (lời khấn, lễ vật, giờ cúng, danh sách "Cần chuẩn bị" ở trường `prep`, link mua ở trường `buy`).
    - `articles.json`: bài phụ (mâm cúng, kiêng kỵ).
    - `guides.json`: bài hỏi đáp.
-   - `events.json`: ngày lễ; `lead` = số ngày báo trước ở khung "Sắp đến" trên trang chủ.
+   - `events.json`: ngày lễ; `lead` = số ngày báo trước ở khung "Sắp đến" trên trang chủ; `seoLead` = số ngày làm mới bài khấn trước dịp (`monthly` cho mùng 1, Rằm; `other` cho các dịp khác). Trong khoảng đó bài tự đổi tiêu đề trên Google có ngày cụ thể (mẫu ở trường `seasonTitle` trong `prayers.json`) và hiện khung "Sắp đến" ở đầu bài; hết dịp tự trả về như cũ.
    - `shop.json`: link mua Shopee (`url`). Trong nội dung, ghi `{mua:mã-món}` ở cuối dòng để hiện link mua ngay dưới dòng đó.
 2. Bấm biểu tượng **bút chì** (Edit) → sửa → **Commit changes…** → **Commit changes**.
 3. Website tự cập nhật sau khoảng 1–2 phút.

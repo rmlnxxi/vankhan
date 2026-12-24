@@ -255,6 +255,54 @@ function nextDates(rule) {
   }
   return { title: rule.label + ' các năm tới là ngày nào?', rows };
 }
+// Làm mới bài khấn theo dịp (cho Google): trước dịp N ngày (mùng 1, Rằm: seoLead.monthly; dịp khác: seoLead.other)
+// bài đổi tiêu đề/mô tả có ngày cụ thể, có khung "Sắp đến" ở đầu bài; hết dịp tự trả về như cũ.
+// Ngày cập nhật (sitemap, dateModified) = ngày bài thực sự đổi (bắt đầu khoảng làm mới, hoặc ngày sau dịp vừa qua).
+function occursOn(rule, jd) {
+  const s = LC.jdToDate(jd), l = LC.solar2lunar(s.d, s.m, s.y);
+  if (rule.type === 'monthly') return l.day === rule.day;
+  if (rule.type === 'solar') return s.d === rule.day && s.m === rule.month;
+  if (rule.type === 'yearly') return !l.leap && l.day === rule.day && l.month === rule.month;
+  if (rule.type === 'new-year-eve') { const n = LC.jdToDate(jd + 1), ln = LC.solar2lunar(n.d, n.m, n.y); return ln.day === 1 && ln.month === 1 && !ln.leap; }
+  return false;
+}
+function seasonFor(p) {
+  const rule = p.dateRule; if (!rule) return null;
+  const SL = EVENTS.seoLead || { monthly: 1, other: 7 };
+  const lead = rule.type === 'monthly' ? SL.monthly : SL.other;
+  let next = null, prev = null;
+  for (let jd = TODAY_JD; jd < TODAY_JD + 400; jd++) if (occursOn(rule, jd)) { next = jd; break; }
+  for (let jd = TODAY_JD - 1; jd > TODAY_JD - 400; jd--) if (occursOn(rule, jd)) { prev = jd; break; }
+  const iso2 = (jd) => iso(LC.jdToDate(jd));
+  const active = next !== null && next - TODAY_JD <= lead;
+  const changed = active ? next - lead : prev !== null ? prev + 1 : null;
+  const updated = changed !== null && iso2(changed) > p.updated ? iso2(changed) : p.updated;
+  if (!active) return { active: false, updated };
+  const s = LC.jdToDate(next), l = LC.solar2lunar(s.d, s.m, s.y), n1 = LC.jdToDate(next + 1);
+  const canchi = LC.canChiYear(LC.solar2lunar(n1.d, n1.m, n1.y).year);
+  const wd = LC.WEEKDAYS[LC.weekday(next)];
+  let name, title;
+  if (rule.type === 'monthly') {
+    name = (rule.day === 15 ? 'Rằm ' : 'Mùng 1 ') + LC.lunarMonthName(l.month, l.leap);
+    title = 'Văn khấn ' + (rule.day === 15 ? 'Rằm ' : 'mùng 1 ') + LC.lunarMonthName(l.month, l.leap) + ' năm ' + LC.canChiYear(l.year) + ' (' + vnDate(s) + ')';
+  } else {
+    name = rule.label;
+    title = (p.seasonTitle || p.title).replace('{y}', s.y).replace('{canchi}', canchi) + ' (' + wd + ' ' + s.d + '/' + s.m + ')';
+  }
+  if ((title + ' | Văn Khấn').length > 70) title = p.seoTitle;
+  const lead1 = name + ': ' + wd + ', ' + vnDate(s) + (rule.type === 'new-year-eve' ? ' (' + l.day + ' tháng Chạp)' : '') + '. ';
+  let description = lead1 + p.description;
+  if (description.length > 160) description = description.slice(0, 157).replace(/\s+\S*$/, '') + '…';
+  return { active: true, updated, title, description, name, s, l, diff: next - TODAY_JD, wd };
+}
+function seasonBox(p, se) {
+  if (!se || !se.active) return '';
+  return '<section class="season no-print" aria-labelledby="season-h" data-date="' + iso(se.s) + '"><p class="spot-k">Sắp đến · <span class="cd">' + (se.diff === 0 ? 'Hôm nay' : se.diff === 1 ? 'Ngày mai' : 'Còn ' + se.diff + ' ngày') + '</span></p>' +
+    '<h2 id="season-h">' + esc(se.name) + ': <time datetime="' + iso(se.s) + '">' + se.wd + ', ' + vnDate(se.s) + '</time></h2>' +
+    (p.dateRule.type === 'solar' ? '' : '<p class="spot-w">Âm lịch: ngày ' + se.l.day + ' ' + LC.lunarMonthName(se.l.month, se.l.leap) + ' năm ' + LC.canChiYear(se.l.year) + '</p>') +
+    (p.prep ? '<h3 class="spot-h">Cần chuẩn bị</h3><ul class="spot-prep">' + p.prep.map((t) => '<li>' + md(t, prayerUrl(p)) + '</li>').join('') + '</ul>' : '') +
+    (p.time ? '<p class="spot-t"><b>Giờ cúng:</b> ' + esc(p.time) + '</p>' : '') + '</section>';
+}
 function datesTable(nd, firstCol) {
   return '<div class="tbl-wrap"><table class="dtable dates"><caption>Quy đổi theo lịch âm Việt Nam (GMT+7). Cập nhật ' + vnDate(TODAY) + '.</caption><thead><tr><th scope="col">' + firstCol + '</th><th scope="col">Dương lịch</th><th scope="col">Thứ</th></tr></thead><tbody>' +
     nd.rows.map((r) => '<tr><th scope="row">' + esc(r.label) + '</th><td><time datetime="' + iso(r.s) + '">' + vnDate(r.s) + '</time></td><td>' + LC.WEEKDAYS[LC.weekday(r.jd)] + '</td></tr>').join('') + '</tbody></table></div>';
@@ -287,15 +335,6 @@ function eventsList(max, showN) {
 // HTML lúc build hiện sẵn khối đúng với ngày build (Google đọc được).
 function spotlights() {
   const list = upcomingEvents(400, 60).filter((x) => x.e.prayer);
-  // Mùng 1, Rằm hằng tháng (62 ngày tới; site build lại mỗi đêm). Bỏ qua ngày đã có dịp lớn trùng.
-  for (let jd = TODAY_JD; jd < TODAY_JD + 62; jd++) {
-    const s = LC.jdToDate(jd), l = LC.solar2lunar(s.d, s.m, s.y);
-    if (l.day !== 1 && l.day !== 15) continue;
-    if (list.some((x) => LC.jdFromDate(x.s.d, x.s.m, x.s.y) === jd)) continue;
-    const mn = LC.lunarMonthName(l.month, l.leap);
-    list.push({ s, l, diff: jd - TODAY_JD, e: { lunar: true, prayer: l.day === 1 ? 'mung-1' : 'ram', lead: EVENTS.monthlyLead || 1, name: (l.day === 1 ? 'Mùng 1 ' : 'Rằm ') + mn } });
-  }
-  list.sort((a, b) => a.diff - b.diff);
   let active = -1;
   list.forEach((x, i) => { if (active < 0 && x.diff <= (x.e.lead || 7)) active = i; });
   return list.map((x, i) => {
@@ -366,6 +405,7 @@ const C_HOME = { name: 'Trang chủ', path: '/' }, C_VK = { name: 'Văn khấn',
 PRAYERS.forEach((p) => {
   const cat = byCat(p.category), multi = p.variants.length > 1, nd = nextDates(p.dateRule);
   const crumbs = [C_HOME, C_VK, { name: p.title, path: prayerUrl(p) }];
+  const se = seasonFor(p), upd = se ? se.updated : p.updated;
   const facts = [['Thời điểm', p.occasion], ['Giờ cúng', p.time]].concat(p.offerings ? [['Lễ vật', p.offerings]] : []).concat(nd && nd.rows[0] ? [['Lần tới', nd.rows[0].label + ': ' + LC.WEEKDAYS[LC.weekday(nd.rows[0].jd)] + ', ' + vnDate(nd.rows[0].s)]] : []);
   const variants = p.variants.map((v, i) =>
     '<section class="variant" id="' + v.id + '" aria-labelledby="' + v.id + '-h">' +
@@ -376,7 +416,8 @@ PRAYERS.forEach((p) => {
   const related = (p.related || []).map(prayer).concat(PRAYERS.filter((x) => x.category === p.category && x.slug !== p.slug && !(p.related || []).includes(x.slug)));
   const sources = (p.sources || []).map((s) => '<li>' + (s.url ? '<a href="' + esc(s.url) + '" rel="nofollow noopener" target="_blank">' + esc(s.name) + '</a>' : esc(s.name)) + '</li>').join('');
   const body = `<article>
-<header class="page-head"><a class="chip" href="/van-khan/#${cat.id}">${esc(cat.short)}</a><h1>${esc(p.title)}</h1><p class="lead">${esc(p.intro)}</p><p class="updated">Cập nhật: <time datetime="${p.updated}">${vnIso(p.updated)}</time></p></header>
+<header class="page-head"><a class="chip" href="/van-khan/#${cat.id}">${esc(cat.short)}</a><h1>${esc(p.title)}</h1><p class="lead">${esc(p.intro)}</p><p class="updated">Cập nhật: <time datetime="${upd}">${vnIso(upd)}</time></p></header>
+${seasonBox(p, se)}
 ${p.meaning ? '<section class="meaning" aria-labelledby="mean-h">' + figureHtml(p) + '<h2 id="mean-h">' + esc(p.meaningTitle) + '</h2>' + p.meaning.map((t) => '<p>' + esc(t) + '</p>').join('') + '</section>' : figureHtml(p)}
 <dl class="card facts">${facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('')}</dl>
 ${p.buy ? (() => { const l = p.buy.map((id) => buyLink(id, prayerUrl(p))).join(''); return l ? '<div class="buy-row no-print"><b>' + ic('bag') + 'Đồ lễ, đồ thờ tham khảo</b><small>Xem mẫu và giá trên Shopee</small><div class="buy-l">' + l + '</div></div>' : ''; })() : ''}
@@ -389,8 +430,8 @@ ${nd && nd.rows.length ? '<section class="section no-print" aria-labelledby="dat
 ${p.faq && p.faq.length ? '<section class="section faq no-print" aria-labelledby="faq-h"><h2 id="faq-h">Câu hỏi thường gặp</h2>' + p.faq.map((f) => '<h3>' + esc(f.q) + '</h3><p>' + esc(f.a) + '</p>').join('') + '</section>' : ''}
 <section class="section no-print" aria-labelledby="rel-h"><h2 id="rel-h">Bài văn khấn liên quan</h2><ul class="plist">${related.slice(0, 4).map((r) => prayerRow(r)).join('')}</ul></section>
 </article>`;
-  const meta = { path: prayerUrl(p), title: p.seoTitle, description: p.description, published: p.published, updated: p.updated, image: ogImage(p) };
-  add(prayerUrl(p), layout(Object.assign({}, meta, { type: 'article', section: 'van-khan', crumbs, narrow: true, body, jsonld: [articleLd(Object.assign({ title: p.title }, meta))] })), p.updated);
+  const meta = { path: prayerUrl(p), title: se && se.active ? se.title : p.seoTitle, description: se && se.active ? se.description : p.description, published: p.published, updated: upd, image: ogImage(p) };
+  add(prayerUrl(p), layout(Object.assign({}, meta, { type: 'article', section: 'van-khan', crumbs, narrow: true, body, jsonld: [articleLd(Object.assign({ title: p.title }, meta))] })), upd);
 });
 
 // Bài viết phụ: mâm cúng, kiêng kỵ

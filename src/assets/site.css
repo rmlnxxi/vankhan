@@ -398,3 +398,7 @@ svg{flex:none}
   .seg{top:64px}
   .variant{scroll-margin-top:136px}
 }
+/* Khung "Sắp đến" ở đầu bài khấn (khi sắp tới dịp) */
+.season{margin:16px 0 4px;padding:14px 16px;border-radius:var(--r);background:linear-gradient(180deg,var(--gold-tint),#fff 80%);border:1px solid #EAD6AE;border-left:4px solid var(--gold)}
+.season h2{font-size:1.2rem;margin:4px 0 2px;color:var(--brand-dark)}
+.season .spot-t{margin-bottom:0}

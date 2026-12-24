@@ -314,7 +314,8 @@
     ],
     "buy": [
       "huong-sach"
-    ]
+    ],
+    "seasonTitle": "Văn khấn Tết Dương lịch {y}"
   },
   {
     "slug": "ong-cong-ong-tao",
@@ -397,7 +398,8 @@
       "mu-ao-ong-tao",
       "ca-chep-giay",
       "thung-dot-vang-ma"
-    ]
+    ],
+    "seasonTitle": "Văn khấn ông Công ông Táo {y}"
   },
   {
     "slug": "tat-nien",
@@ -484,7 +486,8 @@
     "buy": [
       "mam-bong",
       "huong-sach"
-    ]
+    ],
+    "seasonTitle": "Văn khấn Tất niên Tết {canchi}"
   },
   {
     "slug": "giao-thua",
@@ -567,7 +570,8 @@
     "buy": [
       "mam-bong",
       "huong-sach"
-    ]
+    ],
+    "seasonTitle": "Văn khấn Giao thừa Tết {canchi}"
   },
   {
     "slug": "mung-1-tet",
@@ -639,7 +643,8 @@
     "buy": [
       "mam-bong",
       "huong-sach"
-    ]
+    ],
+    "seasonTitle": "Văn khấn mùng 1 Tết {canchi} {y}"
   },
   {
     "slug": "hoa-vang",
@@ -737,7 +742,8 @@
     ],
     "buy": [
       "thung-dot-vang-ma"
-    ]
+    ],
+    "seasonTitle": "Văn khấn hóa vàng mùng 3 Tết {y}"
   },
   {
     "slug": "ram-thang-gieng",
@@ -825,7 +831,8 @@
       "Xôi, chè hoặc chè trôi nước.",
       "Mâm cỗ chay hoặc mặn tùy gia đình.",
       "Nhiều người đi lễ chùa đầu năm vào dịp này."
-    ]
+    ],
+    "seasonTitle": "Văn khấn Rằm tháng Giêng {y}"
   },
   {
     "slug": "doan-ngo",
@@ -914,7 +921,8 @@
       "Bánh tro (bánh gio), chè kê hoặc chè trôi nước.",
       "Hương, hoa, đèn nến; mâm cỗ mặn nếu muốn.",
       "Cúng xong cả nhà ăn rượu nếp, hoa quả để “giết sâu bọ”."
-    ]
+    ],
+    "seasonTitle": "Văn khấn Tết Đoan Ngọ {y}"
   },
   {
     "slug": "trung-thu",
@@ -1003,7 +1011,8 @@
       "Hương, hoa, đèn nến, trà, rượu; mâm cỗ nếu muốn.",
       "Đèn lồng, đồ chơi cho trẻ phá cỗ.",
       "Cúng buổi tối lúc trăng lên rồi cả nhà phá cỗ."
-    ]
+    ],
+    "seasonTitle": "Văn khấn Trung thu {y}"
   },
   {
     "slug": "than-tai",
@@ -1086,7 +1095,8 @@
     "buy": [
       "ban-tho-than-tai",
       "huong-sach"
-    ]
+    ],
+    "seasonTitle": "Văn khấn vía Thần Tài {y}"
   },
   {
     "slug": "khai-truong",
@@ -1247,7 +1257,8 @@
     "buy": [
       "thung-dot-vang-ma",
       "huong-sach"
-    ]
+    ],
+    "seasonTitle": "Văn khấn Rằm tháng Bảy {y}"
   },
   {
     "slug": "cung-chung-sinh",
@@ -1308,7 +1319,8 @@
       "page": "https://commons.wikimedia.org/wiki/File:C%C3%BAng_c%C3%B4_h%E1%BB%93n_trong_ng%C3%B5_%E1%BB%9F_BHHA,_ng13th8n2022.jpg",
       "ratio": 0.75
     },
-    "regional": "Miền Bắc thường cúng vào dịp Rằm tháng Bảy; miền Nam nhiều hộ kinh doanh cúng cô hồn mùng 2 và 16 hằng tháng."
+    "regional": "Miền Bắc thường cúng vào dịp Rằm tháng Bảy; miền Nam nhiều hộ kinh doanh cúng cô hồn mùng 2 và 16 hằng tháng.",
+    "seasonTitle": "Văn khấn cúng cô hồn Rằm tháng 7 {y}"
   },
   {
     "slug": "ngay-gio",

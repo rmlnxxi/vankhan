@@ -119,6 +119,13 @@
     });
   });
 
+  /* Khung "Sắp đến" đầu bài khấn: cập nhật số ngày, ẩn khi dịp đã qua */
+  d.querySelectorAll('.season[data-date]').forEach(function (el) {
+    var p = el.dataset.date.split('-'), diff = Math.round((new Date(+p[0], +p[1] - 1, +p[2]) - t) / 864e5), c = el.querySelector('.cd');
+    if (diff < 0) { el.hidden = true; return; }
+    if (c) c.textContent = diff === 0 ? 'Hôm nay' : diff === 1 ? 'Ngày mai' : 'Còn ' + diff + ' ngày';
+  });
+
   /* Đo lượt bấm link mua tham khảo (nếu có GA) */
   d.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-buy]');
