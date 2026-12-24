@@ -306,6 +306,16 @@ svg{flex:none}
 .dtable.xh tbody th{min-width:9em}
 @media (max-width:600px){.dtable.xh thead{display:none}.dtable.xh tr{display:block;padding:4px 0;border-bottom:1px solid var(--line)}.dtable.xh tr:last-child{border-bottom:0}.dtable.xh tbody th,.dtable.xh td{display:block;border:0;min-width:0;padding:5px 14px}.dtable.xh tbody th{font-size:1rem;color:var(--brand-dark)}.dtable.xh th small{display:inline;margin:0}.dtable.xh th small::before{content:" · "}.dtable.xh td::before{content:attr(data-l);display:block;font-size:.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}}
 .ev-info .chip{margin-top:4px}
+/* Sao chiếu mệnh (bài cúng sao giải hạn) */
+.sao-t{display:inline-block;font-size:.72rem;font-weight:700;padding:1px 7px;border-radius:999px;background:#EFE9DF;color:var(--muted);vertical-align:2px;margin-left:4px}
+.sao-t.good{background:#E3F1E4;color:#2E6B35}.sao-t.bad{background:#F8E1DD;color:#A33A2B}
+.dtable.sh tbody th{white-space:nowrap}
+.sao-q{background:var(--gold-tint);border:1px solid #EAD6AE;border-radius:14px;padding:12px 14px;margin:12px 0 16px;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.sao-q select{font:inherit;min-height:44px;padding:6px 10px;border:1px solid var(--line);border-radius:10px;background:#fff;margin-left:6px}
+.sao-g{display:flex;gap:14px}.sao-g label{display:flex;align-items:center;gap:6px;min-height:44px;cursor:pointer}.sao-g input{width:20px;height:20px;accent-color:var(--brand)}
+.sao-r{flex-basis:100%;margin:0;line-height:1.6}.sao-r b{color:var(--brand-dark)}
+.sao-h3{margin-top:24px}
+@media (max-width:600px){.dtable.sh thead{display:none}.dtable.sh tr{display:block;padding:4px 0;border-bottom:1px solid var(--line)}.dtable.sh tr:last-child{border-bottom:0}.dtable.sh tbody th,.dtable.sh td{display:block;border:0;padding:5px 14px}.dtable.sh tbody th{font-size:1rem;color:var(--brand-dark)}.dtable.sh td::before{content:attr(data-l);display:block;font-size:.78rem;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.03em}.dtable.sh2 td{padding:2px 14px}.dtable.sh2 td::before{content:attr(data-l) ": ";display:inline;font-size:inherit;text-transform:none;letter-spacing:0;font-weight:600}}
 
 /* Lưu ý phong tục vùng miền (trước bài khấn) */
 .region{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;line-height:1.55;background:#FBF7F0;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r);padding:10px 12px;margin:16px 0}

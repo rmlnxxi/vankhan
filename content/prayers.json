@@ -997,6 +997,7 @@
     ],
     "related": [
       "ram",
+      "cung-sao-giai-han",
       "le-chua",
       "hoa-vang",
       "than-tai"
@@ -1028,6 +1029,117 @@
       "Nhiều người đi lễ chùa đầu năm vào dịp này."
     ],
     "seasonTitle": "Văn khấn Rằm tháng Giêng {y}"
+  },
+  {
+    "slug": "cung-sao-giai-han",
+    "category": "le-tet",
+    "title": "Văn khấn cúng sao giải hạn đầu năm",
+    "seoTitle": "Văn khấn cúng sao giải hạn đầu năm, bảng sao chiếu mệnh",
+    "description": "Văn khấn cúng sao giải hạn đầu năm tại nhà, kèm bảng tra sao chiếu mệnh theo năm sinh nam nữ, ngày cúng, số đèn, hướng và bài vị của từng sao.",
+    "intro": "Đầu năm mới, nhiều gia đình xem sao chiếu mệnh của từng người và làm lễ cúng sao (dâng sao) để cầu một năm bình an, giảm bớt vận hạn. Bài này có bảng tra sao theo năm sinh và cách cúng từng sao tại nhà.",
+    "meaningTitle": "Ý nghĩa lễ cúng sao giải hạn",
+    "meaning": [
+      "Theo quan niệm dân gian, mỗi năm mỗi người có một trong chín ngôi sao (cửu diệu) chiếu mệnh: Thái Dương, Thái Âm, Mộc Đức là sao tốt; La Hầu, Kế Đô, Thái Bạch là sao xấu; Thổ Tú, Thủy Diệu, Vân Hớn ở mức trung bình. Gặp năm sao xấu, người ta làm lễ cúng sao để cầu giảm bớt điều không may, gặp sao tốt thì cúng để cầu thêm phúc lộc.",
+      "Tục này bắt nguồn từ tín ngưỡng dân gian và Đạo giáo, không phải nghi lễ của nhà Phật. Giáo hội Phật giáo Việt Nam nhiều lần khẳng định trong giáo lý không có việc cúng sao giải hạn; ở chùa chỉ có lễ cầu an. Vì vậy lễ cúng sao nên làm giản dị, coi là dịp để mỗi người sống cẩn trọng, làm việc thiện, không nên tốn kém hay tin vào lời hứa “giải hạn” bằng tiền."
+    ],
+    "occasion": "Đầu năm âm lịch; nhiều nhà cúng vào mùng 8 tháng Giêng (ngày sao hội) hoặc Rằm tháng Giêng, có nhà cúng hằng tháng vào ngày riêng của sao",
+    "time": "Buổi tối, khi sao đã mọc; sách cũ thường ghi khoảng 19–23 giờ. Bày lễ ngoài trời hoặc trước sân, quay về hướng của sao.",
+    "offerings": "Hương, hoa tươi, mâm ngũ quả, trầu cau, nước, đĩa gạo, đĩa muối, phẩm oản; đèn hoặc nến đúng số ngọn của sao; bài vị giấy đúng màu của sao. Tiền vàng, mũ vàng tùy nơi. Cúng xong hóa bài vị, văn khấn và tiền vàng.",
+    "dateRule": {
+      "type": "yearly",
+      "day": 8,
+      "month": 1,
+      "label": "Mùng 8 tháng Giêng (sao hội)"
+    },
+    "saoHan": true,
+    "variants": [
+      {
+        "id": "bai-khan",
+        "title": "Văn khấn cúng sao giải hạn",
+        "note": "Chỉ đọc tên sao đang chiếu mệnh của người được cúng (xem bảng bên trên). Mỗi người một lễ, một bài vị; người chủ lễ có thể khấn thay cho cả nhà, đọc lần lượt tên, tuổi và sao của từng người.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Đức Hiệu Thiên chí tôn Kim Quyết Ngọc Hoàng Thượng đế.",
+          "Con kính lạy Đức Trung Thiên tinh chúa Bắc cực Tử Vi Tràng Sinh Đại đế.",
+          "Con kính lạy Đức Tả Nam Tào Lục ty Duyên thọ Tinh quân.",
+          "Con kính lạy Đức Hữu Bắc Đẩu Cửu hàm Giải ách Tinh quân.",
+          "Con kính lạy Đức … (đọc tên trên bài vị của sao chiếu mệnh, ví dụ: Thiên cung Thần thủ La Hầu Tinh quân).",
+          "Con kính lạy Đức Thượng Thanh Bản mệnh Nguyên thần Chân quân.",
+          "Tín chủ con là: … Tuổi: …\nNgụ tại: …",
+          "Hôm nay là ngày … tháng … năm …, tín chủ con thành tâm sắm sửa hương hoa, lễ vật, trà quả, thắp đèn, đốt nén tâm hương, dâng lên trước án, làm lễ cúng sao cho bản mệnh, năm nay gặp sao … chiếu mệnh.",
+          "Cúi xin chư vị Tôn thần giáng lâm chứng giám lòng thành, thụ hưởng lễ vật, phù hộ cho tín chủ tai qua nạn khỏi, giảm trừ vận hạn, gặp dữ hóa lành; cả năm được mạnh khỏe, bình an, công việc hanh thông, gia đạo yên vui.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Cúng sao giải hạn vào ngày nào?",
+        "a": "Phổ biến nhất là đầu năm: mùng 8 tháng Giêng (dân gian gọi là ngày các sao hội) hoặc Rằm tháng Giêng. Có nhà cúng hằng tháng vào ngày riêng của sao chiếu mệnh, ví dụ La Hầu ngày 8, Kế Đô ngày 18, Thái Bạch ngày 15 âm lịch."
+      },
+      {
+        "q": "Sao chiếu mệnh tính theo tuổi nào?",
+        "a": "Theo tuổi mụ: lấy năm âm lịch đang xem trừ năm sinh âm lịch rồi cộng 1. Ai sinh vào tháng 1, tháng 2 dương lịch mà trước Tết thì năm sinh âm lịch là năm trước. Nam và nữ cùng tuổi gặp sao khác nhau."
+      },
+      {
+        "q": "Gặp sao tốt có cần cúng không?",
+        "a": "Không bắt buộc. Nhiều gia đình chỉ cúng khi gặp sao xấu (La Hầu, Kế Đô, Thái Bạch); có nhà gặp sao tốt vẫn cúng để cầu thêm may mắn. Quan trọng là lòng thành và sống cẩn thận, không nhất thiết phải làm lễ lớn."
+      },
+      {
+        "q": "Có nên đóng tiền dâng sao giải hạn ở chùa không?",
+        "a": "Giáo hội Phật giáo Việt Nam khẳng định cúng sao giải hạn không phải nghi lễ nhà Phật; nhiều chùa chỉ tổ chức lễ cầu an đầu năm. Nếu đi chùa, nên dự lễ cầu an, công đức tùy tâm, không nên tin vào việc trả tiền để “giải hạn”."
+      }
+    ],
+    "related": [
+      "ram-thang-gieng",
+      "le-chua",
+      "mung-1-tet",
+      "xuat-hanh"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Quốc tế – Văn khấn cúng sao giải hạn",
+        "url": "https://baoquocte.vn/van-khan-cung-sao-giai-han-bai-cung-sao-giai-han-day-du-nhat-2023-212251.html"
+      },
+      {
+        "name": "Hoatieu.vn – Bài vị cúng sao giải hạn",
+        "url": "https://hoatieu.vn/tai-lieu/bai-vi-cung-sao-206246"
+      },
+      {
+        "name": "Xemlicham – Sao hạn năm 2027",
+        "url": "https://www.xemlicham.com/sao-han/2027"
+      },
+      {
+        "name": "Báo Pháp Luật TP.HCM – Dâng sao giải hạn, đừng rơi vào bẫy mê tín",
+        "url": "https://plo.vn/dang-sao-giai-han-dung-roi-vao-bay-me-tin-post558982.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Những bó nến đỏ bày bán cho người đi lễ thắp",
+      "caption": "Nến đỏ bán cho người đi lễ tại Hội quán Nghĩa An (TP.HCM).",
+      "author": "兵庫胡志明倶楽部",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Nghia_An_Hoi_Quan_Pagoda_Candle_%E3%82%AE%E3%82%A2%E3%82%A2%E3%83%B3%E3%83%9B%E3%82%A4%E3%82%AF%E3%82%A2%E3%83%B3%E5%AF%BA_PB309844.jpg",
+      "ratio": 0.75
+    },
+    "regional": "Miền Bắc hay cúng sao tại chùa, phủ vào Rằm tháng Giêng; miền Nam nhiều nhà cúng tại nhà vào mùng 8 tháng Giêng hoặc ngày riêng của sao. Số đèn, màu bài vị mỗi sách ghi có chỗ khác nhau, theo nếp nhà hoặc nơi mình đi lễ.",
+    "prep": [
+      "Tra sao chiếu mệnh của từng người trong nhà ở bảng bên dưới.",
+      "Viết bài vị trên giấy đúng màu của sao, chuẩn bị đèn hoặc nến đúng số ngọn.",
+      "Hương, hoa, quả, trầu cau, nước, đĩa gạo, đĩa muối. {mua:huong-sach}"
+    ],
+    "buy": [
+      "huong-sach"
+    ],
+    "seasonTitle": "Văn khấn cúng sao giải hạn {y}"
   },
   {
     "slug": "doan-ngo",
@@ -2407,6 +2519,7 @@
     "related": [
       "den-phu",
       "ram",
+      "cung-sao-giai-han",
       "mung-1",
       "ram-thang-gieng"
     ],

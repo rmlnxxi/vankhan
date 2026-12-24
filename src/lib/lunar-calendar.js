@@ -133,12 +133,29 @@
   function directions(jd) { var c = (jd + 9) % 10; return { hyThan: HY_THAN[c], taiThan: TAI_THAN[c] }; }
   function clash(jd) { return CHI[(dayChi(jd) + 6) % 12]; }
 
+  /** Cửu diệu (sao chiếu mệnh): tên, tốt/xấu (1 tốt, 0 trung bình, -1 xấu), ngày cúng hằng tháng (âm lịch), số đèn, hướng, màu bài vị, chữ trên bài vị */
+  var SAO = [
+    ['La Hầu', -1, 8, 9, 'Bắc', 'đỏ', 'Thiên cung Thần thủ La Hầu Tinh quân'],
+    ['Thổ Tú', 0, 19, 5, 'Tây', 'vàng', 'Trung ương Mậu Kỷ Thổ đức Tinh quân'],
+    ['Thủy Diệu', 0, 21, 7, 'Bắc', 'đen', 'Bắc phương Nhâm Quý Thủy đức Tinh quân'],
+    ['Thái Bạch', -1, 15, 8, 'Tây', 'trắng', 'Tây phương Canh Tân Kim đức Thái Bạch Tinh quân'],
+    ['Thái Dương', 1, 27, 12, 'Đông', 'vàng', 'Nhật cung Thái Dương Thiên tử Tinh quân'],
+    ['Vân Hớn', 0, 29, 15, 'Nam', 'đỏ', 'Nam phương Bính Đinh Hỏa đức Tinh quân'],
+    ['Kế Đô', -1, 18, 21, 'Tây', 'cam', 'Thiên cung Thần vĩ Kế Đô Tinh quân'],
+    ['Thái Âm', 1, 26, 7, 'Tây', 'vàng', 'Nguyệt cung Thái Âm Hoàng hậu Tinh quân'],
+    ['Mộc Đức', 1, 25, 20, 'Đông', 'xanh', 'Đông phương Giáp Ất Mộc đức Tinh quân']
+  ].map(function (a) { return { name: a[0], good: a[1], day: a[2], lamps: a[3], dir: a[4], color: a[5], tablet: a[6] }; });
+  // Thứ tự sao theo tuổi mụ chia 9 (dư 1…8, 0 → vị trí 9): nam bắt đầu từ La Hầu, nữ từ Kế Đô
+  var SAO_NAM = [0, 1, 2, 3, 4, 5, 6, 7, 8], SAO_NU = [6, 5, 8, 7, 1, 0, 4, 3, 2];
+  /** Sao chiếu mệnh của người sinh năm âm lịch `birthYear` trong năm âm lịch `year` */
+  function saoChieuMenh(birthYear, year, female) { var age = year - birthYear + 1, r = (age - 1) % 9; return SAO[(female ? SAO_NU : SAO_NAM)[r]]; }
+
   var api = {
     jdFromDate: jdFromDate, jdToDate: jdToDate, solar2lunar: solar2lunar, lunar2solar: lunar2solar,
     lunarMonthLength: lunarMonthLength, weekday: weekday, canChiDay: canChiDay, canChiMonth: canChiMonth,
     canChiYear: canChiYear, dayStar: dayStar, tietKhi: tietKhi, hours: hours, hoursByChi: hoursByChi, hourRange: hourRange,
     hourIndex: hourIndex, lunarMonthName: lunarMonthName, directions: directions, clash: clash, dayChi: dayChi,
-    pad: pad, CAN: CAN, CHI: CHI, WEEKDAYS: WEEKDAYS, LUNAR_MONTHS: LUNAR_MONTHS
+    pad: pad, saoChieuMenh: saoChieuMenh, SAO: SAO, CAN: CAN, CHI: CHI, WEEKDAYS: WEEKDAYS, LUNAR_MONTHS: LUNAR_MONTHS
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LunarCalendar = api;
 })(this);

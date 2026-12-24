@@ -320,6 +320,27 @@ function xuatHanhSection() {
   }).join('');
   return '<section class="section no-print" aria-labelledby="xh-h"><h2 id="xh-h">Giờ và hướng xuất hành Tết ' + LC.canChiYear(ly) + ' ' + ly + '</h2><div class="tbl-wrap"><table class="dtable xh"><caption>Tính theo lịch âm Việt Nam (GMT+7) và cách tính truyền thống, chỉ để tham khảo. Ngày khác xem ở <a href="/lich-am/">Lịch âm</a>.</caption><thead><tr><th scope="col">Ngày</th><th scope="col">Giờ hoàng đạo</th><th scope="col">Hướng tốt</th></tr></thead><tbody>' + rows + '</tbody></table></div></section>';
 }
+// Năm âm lịch cần xem sao: từ tháng Một (11) âm lịch đã tính sang năm mới sắp tới
+function saoYear() { const l = LC.solar2lunar(TODAY.d, TODAY.m, TODAY.y); return l.year + (l.month >= 11 ? 1 : 0); }
+const SAO_TAG = (g) => g > 0 ? '<span class="sao-t good">Tốt</span>' : g < 0 ? '<span class="sao-t bad">Xấu</span>' : '<span class="sao-t">Trung bình</span>';
+// Bảng sao chiếu mệnh theo năm sinh (tuổi mụ 11–90) và cách cúng từng sao (bài cúng sao giải hạn)
+function saoHanSection() {
+  const Y = saoYear(), yrs = [];
+  for (let b = Y - 10; b >= Y - 89; b--) yrs.push(b);
+  const by = (sao, f) => yrs.filter((b) => LC.saoChieuMenh(b, Y, f) === sao).sort((a, b) => a - b).join(', ');
+  const order = LC.SAO.slice().sort((a, b) => b.good - a.good);
+  const rows1 = order.map((x) => '<tr><th scope="row">' + x.name + ' ' + SAO_TAG(x.good) + '</th><td data-l="Nam sinh năm">' + by(x, false) + '</td><td data-l="Nữ sinh năm">' + by(x, true) + '</td></tr>').join('');
+  const rows2 = order.map((x) => '<tr><th scope="row">' + x.name + '</th><td data-l="Ngày cúng hằng tháng">Ngày ' + x.day + ' âm lịch</td><td data-l="Số đèn, nến">' + x.lamps + ' ngọn</td><td data-l="Hướng">' + x.dir + '</td><td data-l="Bài vị">Giấy ' + x.color + ': “' + x.tablet + '”</td></tr>').join('');
+  const opts = yrs.slice().sort((a, b) => a - b).map((b) => '<option value="' + b + '" data-m="' + LC.SAO.indexOf(LC.saoChieuMenh(b, Y, false)) + '" data-f="' + LC.SAO.indexOf(LC.saoChieuMenh(b, Y, true)) + '"' + (b === Y - 35 ? ' selected' : '') + '>' + b + ' – ' + LC.canChiYear(b) + '</option>').join('');
+  const cy = LC.canChiYear(Y) + ' ' + Y;
+  return '<section class="section no-print" aria-labelledby="sh-h"><h2 id="sh-h">Sao chiếu mệnh năm ' + cy + '</h2>' +
+    '<p>Tính theo tuổi mụ (năm ' + Y + ' trừ năm sinh âm lịch, cộng 1), áp dụng từ 11 tuổi. Người sinh vào tháng 1, tháng 2 dương lịch mà trước Tết thì lấy năm sinh âm lịch là năm trước.</p>' +
+    '<div class="sao-q" id="sao-q" hidden><label>Năm sinh âm lịch <select id="sao-y">' + opts + '</select></label><span class="sao-g" role="radiogroup" aria-label="Giới tính"><label><input type="radio" name="sao-g" value="m" checked> Nam</label><label><input type="radio" name="sao-g" value="f"> Nữ</label></span><p class="sao-r" id="sao-r" aria-live="polite"></p></div>' +
+    '<div class="tbl-wrap"><table class="dtable sh"><caption>Tuổi mụ 11–90 trong năm ' + cy + '. Tốt: Thái Dương, Thái Âm, Mộc Đức; xấu: La Hầu, Kế Đô, Thái Bạch; còn lại trung bình.</caption><thead><tr><th scope="col">Sao</th><th scope="col">Nam sinh năm</th><th scope="col">Nữ sinh năm</th></tr></thead><tbody>' + rows1 + '</tbody></table></div>' +
+    '<h3 id="cach-cung-sao" class="sao-h3">Ngày cúng, số đèn và bài vị từng sao</h3><div class="tbl-wrap"><table class="dtable sh sh2"><caption>Theo sách văn khấn dân gian; các nguồn có chỗ ghi khác nhau, chỉ để tham khảo.</caption><thead><tr><th scope="col">Sao</th><th scope="col">Ngày cúng hằng tháng</th><th scope="col">Số đèn, nến</th><th scope="col">Hướng</th><th scope="col">Bài vị</th></tr></thead><tbody>' + rows2 + '</tbody></table></div>' +
+    '<script>(function(){var S=' + JSON.stringify(LC.SAO.map((x) => [x.name, x.good, x.day, x.lamps, x.dir])) + ',q=document.getElementById("sao-q"),y=document.getElementById("sao-y"),r=document.getElementById("sao-r"),Y=' + Y + ';q.hidden=false;function u(){var o=y.options[y.selectedIndex],f=q.querySelector("input:checked").value==="f",s=S[+o.getAttribute(f?"data-f":"data-m")];r.innerHTML="Năm "+Y+", "+(f?"nữ":"nam")+" sinh năm "+o.value+" ("+(Y-o.value+1)+" tuổi mụ) gặp sao <b>"+s[0]+"</b> ("+(s[1]>0?"tốt":s[1]<0?"xấu":"trung bình")+"). Cúng ngày "+s[2]+" âm lịch hằng tháng, thắp "+s[3]+" ngọn đèn, khấn quay về hướng "+s[4]+".";}y.onchange=u;q.querySelectorAll("input").forEach(function(i){i.onchange=u});u();})();</script>' +
+    '</section>';
+}
 // Dòng "Còn N ngày · Thứ…, dd/mm/yyyy (mùng 1/Rằm tháng …)" tính sẵn lúc build, cùng định dạng với calendar.js
 // (JS chỉ cập nhật lại nếu ngày đã đổi) để trang không bị xô lệch khi JS chạy
 function nextLunarText(day) {
@@ -449,7 +470,7 @@ PRAYERS.forEach((p) => {
 ${seasonBox(p, se)}
 ${p.meaning ? '<section class="meaning" aria-labelledby="mean-h">' + figureHtml(p) + '<h2 id="mean-h">' + esc(p.meaningTitle) + '</h2>' + p.meaning.map((t) => '<p>' + esc(t) + '</p>').join('') + '</section>' : figureHtml(p)}
 <dl class="card facts">${facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('')}</dl>
-${p.xuatHanh ? xuatHanhSection() : ''}
+${p.xuatHanh ? xuatHanhSection() : ''}${p.saoHan ? saoHanSection() : ''}
 ${p.buy ? (() => { const l = p.buy.map((id) => buyLink(id, prayerUrl(p))).join(''); return l ? '<div class="buy-row no-print"><b>' + ic('bag') + 'Đồ lễ, đồ thờ tham khảo</b><small>Xem mẫu và giá trên Shopee</small><div class="buy-l">' + l + '</div></div>' : ''; })() : ''}
 ${p.regional ? '<p class="region">' + ic('map') + '<span><b>Phong tục mỗi nơi một khác.</b> ' + esc(p.regional) + ' Dưới đây là bài khấn phổ biến, đầy đủ và được nhiều người sử dụng nhất; bạn có thể điều chỉnh lời khấn cho hợp với phong tục gia đình, địa phương mình.</span></p>' : ''}
 ${multi ? '<nav class="seg" role="tablist" aria-label="Chọn bài khấn">' + p.variants.map((v, i) => '<a role="tab" href="#' + v.id + '" aria-controls="' + v.id + '" aria-selected="' + (i === 0) + '">' + esc(v.label) + '</a>').join('') + '</nav>' : ''}

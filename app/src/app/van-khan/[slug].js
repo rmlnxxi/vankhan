@@ -59,6 +59,62 @@ function XuatHanh({ jd }) {
   );
 }
 
+// Sao chiếu mệnh theo năm sinh (bài cúng sao giải hạn), cùng cách tính và dữ liệu với bảng trên web
+const SAO_TAG = (g) => (g > 0 ? 'tốt' : g < 0 ? 'xấu' : 'trung bình');
+function SaoHan({ jd }) {
+  const t = LC.jdToDate(jd);
+  const l = LC.solar2lunar(t.d, t.m, t.y);
+  const Y = l.year + (l.month >= 11 ? 1 : 0);
+  const [b, setB] = useState(Y - 35);
+  const [female, setFemale] = useState(false);
+  const sao = LC.saoChieuMenh(b, Y, female);
+  const step = (d) => setB((x) => Math.max(Y - 89, Math.min(Y - 10, x + d)));
+  const years = (x, f) => {
+    const out = [];
+    for (let y = Y - 89; y <= Y - 10; y++) if (LC.saoChieuMenh(y, Y, f) === x) out.push(y);
+    return out.join(', ');
+  };
+  const order = LC.SAO.slice().sort((a, c) => c.good - a.good);
+  return (
+    <>
+      <H2>{'Sao chiếu mệnh năm ' + LC.canChiYear(Y) + ' ' + Y}</H2>
+      <Muted style={{ fontSize: 13, marginBottom: 8 }}>
+        {'Tính theo tuổi mụ (năm ' + Y + ' trừ năm sinh âm lịch, cộng 1). Sinh tháng 1, 2 dương lịch mà trước Tết thì lấy năm trước.'}
+      </Muted>
+      <View style={st.season}>
+        <Text style={st.factK}>Năm sinh âm lịch</Text>
+        <View style={st.saoPick}>
+          <Pressable onPress={() => step(-1)} style={st.fs} accessibilityLabel="Năm sinh trước"><Text style={st.fsT}>−</Text></Pressable>
+          <Text style={st.saoYear}>{b + ' · ' + LC.canChiYear(b)}</Text>
+          <Pressable onPress={() => step(1)} style={st.fs} accessibilityLabel="Năm sinh sau"><Text style={st.fsT}>+</Text></Pressable>
+        </View>
+        <View style={{ flexDirection: 'row', gap: 8, marginBottom: 10 }}>
+          <Chip label="Nam" active={!female} onPress={() => setFemale(false)} />
+          <Chip label="Nữ" active={female} onPress={() => setFemale(true)} />
+        </View>
+        <Text style={st.factV}>
+          {(female ? 'Nữ' : 'Nam') + ' sinh năm ' + b + ' (' + (Y - b + 1) + ' tuổi mụ) gặp sao '}
+          <Text style={{ fontWeight: '700', color: C.brandDark }}>{sao.name}</Text>
+          {' (' + SAO_TAG(sao.good) + '). Cúng ngày ' + sao.day + ' âm lịch hằng tháng, thắp ' + sao.lamps + ' ngọn đèn, khấn quay về hướng ' + sao.dir + '. Bài vị giấy ' + sao.color + ': “' + sao.tablet + '”.'}
+        </Text>
+      </View>
+      <Card style={{ marginTop: 12 }}>
+        {order.map((x, i) => (
+          <View key={x.name} style={[st.fact, i < order.length - 1 && st.factLine]}>
+            <Text style={st.xhDay}>{x.name + ' · ' + SAO_TAG(x.good)}</Text>
+            <Muted style={{ fontSize: 13 }}>{'Ngày ' + x.day + ' âm lịch · ' + x.lamps + ' ngọn đèn · hướng ' + x.dir + ' · bài vị ' + x.color}</Muted>
+            <Text style={[st.factK, { marginTop: 6 }]}>Nam sinh năm</Text>
+            <Text style={st.factV}>{years(x, false)}</Text>
+            <Text style={[st.factK, { marginTop: 6 }]}>Nữ sinh năm</Text>
+            <Text style={st.factV}>{years(x, true)}</Text>
+          </View>
+        ))}
+      </Card>
+      <Muted style={{ fontSize: 13, marginTop: 6 }}>Theo sách văn khấn dân gian; các nguồn có chỗ ghi khác nhau, chỉ để tham khảo.</Muted>
+    </>
+  );
+}
+
 function FontSize() {
   const { state, update } = useStore();
   const step = state.fontStep;
@@ -142,6 +198,7 @@ export default function PrayerScreen() {
         </Card>
 
         {p.xuatHanh ? <XuatHanh jd={todayJd()} /> : null}
+        {p.saoHan ? <SaoHan jd={todayJd()} /> : null}
 
         {buys.length ? (
           <View style={st.buyRow}>
@@ -239,6 +296,8 @@ const st = StyleSheet.create({
   factLine: { borderBottomWidth: 1, borderBottomColor: C.lineSoft },
   factK: { fontSize: 13, fontWeight: '700', color: C.goldDark, textTransform: 'uppercase', letterSpacing: 0.4 },
   factV: { fontSize: 15.5, lineHeight: 23, color: C.text, marginTop: 2 },
+  saoPick: { flexDirection: 'row', alignItems: 'center', gap: 10, marginVertical: 8 },
+  saoYear: { flex: 1, textAlign: 'center', fontFamily: F.serifBold, fontSize: 17, color: C.brandDark },
   xhDay: { fontFamily: F.serifBold, fontSize: 16, color: C.brandDark },
   buyRow: { backgroundColor: C.buyBg, borderLeftWidth: 4, borderLeftColor: C.buy, borderRadius: 8, padding: 12, marginBottom: 14 },
   buyH: { fontFamily: F.serifBold, fontSize: 16, color: C.brandDark },
