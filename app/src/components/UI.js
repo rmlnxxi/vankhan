@@ -109,13 +109,18 @@ export function Rich({ text, style, buys = true }) {
   );
 }
 
+// Chỉ mở link https (nội dung có thể tải về qua mạng, không mở các kiểu link lạ)
+export const openExternal = (url) => {
+  if (typeof url === 'string' && /^https:\/\//i.test(url)) Linking.openURL(url).catch(() => {});
+};
+
 // Link mua tham khảo (affiliate Shopee): mở ngoài app để app Shopee nhận đúng link
 export function BuyLink({ id }) {
   const x = shopItem(id);
   if (!x) return null;
   return (
     <Pressable
-      onPress={() => Linking.openURL(x.url)}
+      onPress={() => openExternal(x.url)}
       accessibilityRole="link"
       style={({ pressed }) => [s.buy, pressed && { opacity: 0.75 }]}
     >
@@ -181,7 +186,7 @@ export function Figure({ item }) {
       <Image source={src} resizeMode="cover" style={{ width: '100%', aspectRatio: 4 / 3, maxHeight: 300, borderRadius: R }} accessibilityLabel={im.alt} />
       <Text style={s.cap}>
         {im.caption}{' '}
-        <Text style={s.credit} onPress={() => Linking.openURL(im.page)}>
+        <Text style={s.credit} onPress={() => openExternal(im.page)}>
           Ảnh: {im.author} / Wikimedia Commons ({im.license})
         </Text>
       </Text>

@@ -4,7 +4,7 @@
 //   kiểm tra hợp lệ rồi lưu lại; bản mới được dùng từ lần mở app sau.
 // Mất mạng, lỗi máy chủ, dữ liệu hỏng → bỏ qua, app vẫn dùng bản đang có.
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { CONTENT_INFO, FORMAT, applyContent, isValidContent } from './content';
+import { CONTENT_INFO, FORMAT, applyContent, isValidContent, resetContent } from './content';
 
 export const REMOTE = 'https://vankhan.org/app/';
 const KEY = 'vk-content-v' + FORMAT;
@@ -20,6 +20,11 @@ export async function loadCachedContent() {
     applyContent(d, 'downloaded');
     return true;
   } catch {
+    // Bản đã lưu hỏng: dùng lại bản đóng gói và xóa bản lỗi để lần sau tải lại
+    try {
+      resetContent();
+    } catch {}
+    AsyncStorage.removeItem(KEY).catch(() => {});
     return false;
   }
 }

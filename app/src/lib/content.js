@@ -24,9 +24,15 @@ let INDEX = [];
 
 const fill = (arr, items) => arr.splice(0, arr.length, ...items);
 
+const isList = (x) => Array.isArray(x) && x.every((o) => !!o && typeof o === 'object');
+const hasSlugs = (x) => isList(x) && x.every((o) => typeof o.slug === 'string' && typeof o.title === 'string');
 export const isValidContent = (d) =>
-  !!d && d.format === FORMAT && Array.isArray(d.prayers) && d.prayers.length > 0 && Array.isArray(d.categories) &&
-  !!d.events && Array.isArray(d.events.lunar) && !!d.shop && Array.isArray(d.shop.items);
+  !!d && d.format === FORMAT && typeof d.version === 'string' && typeof d.builtAt === 'string' &&
+  hasSlugs(d.prayers) && d.prayers.length > 0 && hasSlugs(d.articles) && hasSlugs(d.guides) && isList(d.categories) &&
+  !!d.events && isList(d.events.lunar) && isList(d.events.solar) && !!d.shop && isList(d.shop.items);
+
+// Quay về bản đóng gói sẵn (khi bản tải về bị lỗi lúc nạp)
+export const resetContent = () => applyContent(bundled);
 
 export function applyContent(d, source = 'bundled') {
   fill(PRAYERS, d.prayers);
