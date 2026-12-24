@@ -382,8 +382,18 @@ svg{flex:none}
 .buy{display:flex;align-items:center;gap:6px;width:fit-content;max-width:100%;margin-top:6px;min-height:36px;padding:4px 12px 4px 10px;border-radius:18px;background:#FFF4EC;border:1px solid #F3C9AE;color:#B4441C;font-size:.84rem;font-weight:600;line-height:1.3;text-decoration:none}
 .buy:hover{background:#FFE8D9;color:#8F3415}
 .buy svg{flex:none;width:16px;height:16px}
-.buy-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:-4px 0 18px}
-.buy-row b{width:100%;font-size:.9rem;color:var(--brand-dark)}
-.buy-row .buy{margin-top:0}
+.buy-row{margin:16px 0 20px;padding:14px 16px 16px;background:#FFF8F2;border:1px solid #F3C9AE;border-left:4px solid #D9622B;border-radius:var(--r);box-shadow:0 3px 10px rgba(180,68,28,.08)}
+.buy-row b{display:flex;align-items:center;gap:8px;font-size:1rem;color:#8F3415}
+.buy-row b svg{width:20px;height:20px;flex:none}
+.buy-row small{display:block;margin:2px 0 10px;font-size:.84rem;color:var(--muted)}
+.buy-row .buy-l{display:flex;flex-wrap:wrap;gap:8px}
+.buy-row .buy{margin-top:0;background:#fff;min-height:44px;font-size:.88rem;box-shadow:0 1px 3px rgba(180,68,28,.1)}
 .buy-note{font-size:.78rem;color:var(--muted);margin:20px 0 4px}
 .spot-prep .buy{margin-top:4px}
+/* Máy tính: thanh menu dính trên cùng khi cuộn */
+@media (min-width:1024px){
+  .site-header{position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(60,25,10,.18)}
+  html{scroll-padding-top:72px}
+  .seg{top:64px}
+  .variant{scroll-margin-top:136px}
+}

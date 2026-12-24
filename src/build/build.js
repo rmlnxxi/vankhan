@@ -364,7 +364,7 @@ PRAYERS.forEach((p) => {
 <header class="page-head"><a class="chip" href="/van-khan/#${cat.id}">${esc(cat.short)}</a><h1>${esc(p.title)}</h1><p class="lead">${esc(p.intro)}</p><p class="updated">Cập nhật: <time datetime="${p.updated}">${vnIso(p.updated)}</time></p></header>
 ${p.meaning ? '<section class="meaning" aria-labelledby="mean-h">' + figureHtml(p) + '<h2 id="mean-h">' + esc(p.meaningTitle) + '</h2>' + p.meaning.map((t) => '<p>' + esc(t) + '</p>').join('') + '</section>' : figureHtml(p)}
 <dl class="card facts">${facts.map((f) => '<div><dt>' + f[0] + '</dt><dd>' + esc(f[1]) + '</dd></div>').join('')}</dl>
-${p.buy ? (() => { const l = p.buy.map((id) => buyLink(id, prayerUrl(p))).join(''); return l ? '<div class="buy-row no-print"><b>Đồ lễ, đồ thờ tham khảo</b>' + l + '</div>' : ''; })() : ''}
+${p.buy ? (() => { const l = p.buy.map((id) => buyLink(id, prayerUrl(p))).join(''); return l ? '<div class="buy-row no-print"><b>' + ic('bag') + 'Đồ lễ, đồ thờ tham khảo</b><small>Xem mẫu và giá trên Shopee</small><div class="buy-l">' + l + '</div></div>' : ''; })() : ''}
 ${p.regional ? '<p class="region">' + ic('map') + '<span><b>Phong tục mỗi nơi một khác.</b> ' + esc(p.regional) + ' Dưới đây là bài khấn phổ biến, đầy đủ và được nhiều người sử dụng nhất; bạn có thể điều chỉnh lời khấn cho hợp với phong tục gia đình, địa phương mình.</span></p>' : ''}
 ${multi ? '<nav class="seg" role="tablist" aria-label="Chọn bài khấn">' + p.variants.map((v, i) => '<a role="tab" href="#' + v.id + '" aria-controls="' + v.id + '" aria-selected="' + (i === 0) + '">' + esc(v.label) + '</a>').join('') + '</nav>' : ''}
 ${variants}
