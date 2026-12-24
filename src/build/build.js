@@ -94,7 +94,7 @@ function check(cond, msg) { if (!cond) warnings.push(msg); }
     check(g.description.length <= 160, articleUrl(g) + ': description dài ' + g.description.length);
     check((g.seoTitle + ' | Văn Khấn').length <= 70, articleUrl(g) + ': title dài ' + (g.seoTitle + ' | Văn Khấn').length);
   });
-  EVENTS.lunar.concat([EVENTS.newYearEve]).forEach((e) => { if (e.prayer) check(prayer(e.prayer), 'Ngày lễ ' + e.name + ': bài khấn không tồn tại ' + e.prayer); });
+  EVENTS.lunar.concat([EVENTS.newYearEve], EVENTS.solar).forEach((e) => { if (e.prayer) check(prayer(e.prayer), 'Ngày lễ ' + e.name + ': bài khấn không tồn tại ' + e.prayer); });
 })();
 
 /* ---------------- Assets ---------------- */
@@ -220,6 +220,13 @@ function nextDates(rule) {
       if (l.day === rule.day) rows.push(solarRow(s, (rule.day === 15 ? 'Rằm ' : 'Mùng 1 ') + LC.lunarMonthName(l.month, l.leap) + ' năm ' + LC.canChiYear(l.year)));
     }
     return { title: 'Lịch ' + (rule.day === 15 ? 'ngày Rằm' : 'mùng 1') + ' âm lịch 12 tháng tới', rows };
+  }
+  if (rule.type === 'solar') {
+    for (let y = TODAY.y; y < TODAY.y + 6 && rows.length < 3; y++) {
+      const s = { d: rule.day, m: rule.month, y }, l = LC.solar2lunar(s.d, s.m, s.y);
+      if (LC.jdFromDate(s.d, s.m, s.y) >= TODAY_JD) rows.push(solarRow(s, rule.label + ' ' + y + ' (âm lịch ' + l.day + ' ' + LC.lunarMonthName(l.month, l.leap) + ' năm ' + LC.canChiYear(l.year) + ')'));
+    }
+    return { title: rule.title || rule.label + ' các năm tới', rows };
   }
   const ly0 = LC.solar2lunar(TODAY.d, TODAY.m, TODAY.y).year;
   for (let ly = ly0; ly < ly0 + 6 && rows.length < 3; ly++) {

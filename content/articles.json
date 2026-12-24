@@ -684,5 +684,246 @@
       "ratio": 0.75,
       "base": "ram-thang-7-kieng-ky"
     }
+  },
+  {
+    "slug": "mam-cung",
+    "parent": "tet-duong-lich",
+    "alsoFor": [],
+    "title": "Mâm cúng Tết Dương lịch gồm những gì?",
+    "short": "Mâm cúng Tết Dương lịch",
+    "seoTitle": "Mâm cúng Tết Dương lịch 1/1 gồm những gì?",
+    "description": "Chuẩn bị mâm cúng Tết Dương lịch ngày 1/1: lễ đơn giản với hương, hoa, ngũ quả hoặc mâm cỗ mặn, chay; cách bày, giờ cúng và những điều nên tránh.",
+    "teaser": "Lễ đơn giản hay mâm cỗ, cách bày và giờ cúng.",
+    "blocks": [
+      {
+        "p": "Tết Dương lịch không phải Tết cổ truyền nên lễ cúng không có quy định chặt chẽ. Phần lớn gia đình chỉ dâng một lễ đơn giản; nếu có điều kiện, con cháu tụ họp thì làm thêm mâm cỗ. Dưới đây là cách chuẩn bị phổ biến."
+      },
+      {
+        "h2": "Lễ đơn giản (đủ cho hầu hết gia đình)"
+      },
+      {
+        "ul": [
+          "Hương (nhang) và một đôi nến hoặc đèn dầu.",
+          "Hoa tươi: cúc vàng, hoa ly, hoa lay ơn, hoa đồng tiền… Tránh hoa giả và hoa đã héo.",
+          "Mâm ngũ quả: 5 loại quả tươi, đẹp, tùy mùa và vùng miền; không cần cầu kỳ như mâm ngũ quả ngày Tết Nguyên Đán.",
+          "Trầu cau, rượu trắng, trà, một chén nước sạch.",
+          "Có thể thêm bánh kẹo, mứt."
+        ]
+      },
+      {
+        "h2": "Mâm cỗ (nếu gia đình muốn làm)"
+      },
+      {
+        "ul": [
+          "Mâm mặn miền Bắc: gà luộc, xôi, giò chả, canh, một món xào, nem rán.",
+          "Mâm mặn miền Nam: thịt kho, canh, chả giò, gỏi, xôi hoặc bánh.",
+          "Mâm chay: xôi, chè, đậu phụ, rau củ xào, canh nấm. Xem thêm [cúng chay hay cúng mặn](/hoi-dap/cung-chay-hay-man/).",
+          "Cỗ cúng xong thì cả nhà quây quần dùng bữa đầu năm, không bỏ phí."
+        ]
+      },
+      {
+        "h2": "Cách bày và giờ cúng"
+      },
+      {
+        "ul": [
+          "Lau dọn bàn thờ, thay nước, thay hoa từ chiều hoặc tối 31/12.",
+          "Bày hoa bên trái, ngũ quả bên phải (nhìn từ ngoài vào), hương và nước ở giữa; mâm cỗ đặt phía trước.",
+          "Thắp hương vào sáng 1/1, nên trước 12 giờ trưa. Khấn Thần linh, Thổ địa trước rồi mới khấn Gia tiên, hoặc dùng một [bài khấn chung](/van-khan/tet-duong-lich/#gia-tien).",
+          "Đợi hương cháy hết mới hạ lễ."
+        ]
+      },
+      {
+        "h2": "Những điều nên tránh"
+      },
+      {
+        "ul": [
+          "Không cần mua nhiều vàng mã; lễ đầu năm dương lịch quý ở sự gọn gàng, sạch sẽ.",
+          "Không dùng quả dập, hoa héo, đồ ăn ôi thiu để cúng.",
+          "Nếu ngày 1/1 trùng mùng 1 hoặc Rằm âm lịch, chỉ làm một lễ, không cần cúng hai lần."
+        ]
+      },
+      {
+        "tip": "Tết Dương lịch chỉ cách Tết ông Công ông Táo (23 tháng Chạp) vài tuần. Bạn có thể xem trước [mâm cúng ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/) để chuẩn bị dần cho mùa Tết."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Mâm ngũ quả gồm đu đủ, mãng cầu, xoài, táo và cam trên khay đỏ",
+      "caption": "Mâm ngũ quả của một gia đình ở Đông Hà, Quảng Trị (Tết 2017).",
+      "author": "Phương Huy",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:M%C3%A2m_ng%C5%A9_qu%E1%BA%A3_c%C3%BAng_giao_th%E1%BB%ABa_T%E1%BA%BFt_%C4%90inh_D%E1%BA%ADu_2017_t%E1%BA%A1i_%C4%90%C3%B4ng_H%C3%A0.jpg",
+      "ratio": 0.75,
+      "base": "tet-duong-lich-mam-cung"
+    }
+  },
+  {
+    "slug": "mam-cung",
+    "parent": "tat-nien",
+    "alsoFor": [],
+    "title": "Mâm cúng Tất niên gồm những gì? Cách làm theo 3 miền",
+    "short": "Mâm cúng Tất niên",
+    "seoTitle": "Mâm cúng Tất niên gồm những gì? Mâm cỗ 3 miền",
+    "description": "Mâm cúng Tất niên miền Bắc, miền Trung, miền Nam gồm những món gì; mâm chay, lễ vật đi kèm, thời gian cúng và những lưu ý để bữa cơm cuối năm đủ đầy.",
+    "teaser": "Món cúng từng miền, mâm chay và lễ vật đi kèm.",
+    "blocks": [
+      {
+        "p": "Cúng Tất niên là lễ cúng cuối năm, mời Tổ tiên về sum họp cùng con cháu trước khi bước sang năm mới. Mâm cỗ Tất niên thường đầy đặn hơn ngày thường, và mỗi miền có những món đặc trưng riêng. Không có quy định bắt buộc phải đủ món nào; gia đình làm theo điều kiện và nếp nhà."
+      },
+      {
+        "h2": "Mâm cúng Tất niên miền Bắc"
+      },
+      {
+        "p": "Người miền Bắc thường bày theo lối “4 bát, 4 đĩa” (hoặc 6 bát, 6 đĩa với mâm lớn):"
+      },
+      {
+        "ul": [
+          "Các bát: canh măng móng giò, canh bóng thả, miến xào hoặc miến nấu, canh mọc nấm.",
+          "Các đĩa: gà luộc, giò lụa hoặc chả, xôi gấc, nem rán, một món xào.",
+          "Không thể thiếu bánh chưng và đĩa dưa hành."
+        ]
+      },
+      {
+        "h2": "Mâm cúng Tất niên miền Trung"
+      },
+      {
+        "ul": [
+          "Kết hợp nét của cả hai miền: thường có cả bánh chưng và bánh tét.",
+          "Giò lụa, thịt heo luộc, nem chua, tré, các món kho mặn mà.",
+          "Dưa món, củ kiệu ăn kèm."
+        ]
+      },
+      {
+        "h2": "Mâm cúng Tất niên miền Nam"
+      },
+      {
+        "p": "Thời tiết nóng nên mâm cúng miền Nam chuộng các món để được lâu và món nguội:"
+      },
+      {
+        "ul": [
+          "Thịt kho trứng (thịt kho tàu) và canh khổ qua nhồi thịt, mang ý nghĩa mong cái khổ đã qua.",
+          "Bánh tét, chả giò, gỏi tôm thịt.",
+          "Củ kiệu tôm khô, dưa giá, dưa cải hoặc củ cải ngâm."
+        ]
+      },
+      {
+        "h2": "Mâm cúng chay"
+      },
+      {
+        "p": "Gia đình ăn chay hoặc muốn cúng thanh tịnh có thể làm mâm chay: xôi, chè, nem chay, đậu phụ sốt, canh nấm, rau củ xào, bánh chưng hoặc bánh tét nhân đậu. Xem thêm [cúng chay hay cúng mặn](/hoi-dap/cung-chay-hay-man/)."
+      },
+      {
+        "h2": "Lễ vật đi kèm mâm cỗ"
+      },
+      {
+        "ul": [
+          "Hương, hoa tươi, đèn nến, trầu cau, rượu, trà, nước.",
+          "Mâm ngũ quả bày trên bàn thờ từ lúc này đến hết Tết.",
+          "Tiền vàng: chỉ hóa sau khi hương đã cháy hết. Đồ nào đốt ngay, đồ nào để đến lễ hóa vàng, xem [hướng dẫn đồ đốt từ ngày 23 đến hóa vàng](/hoi-dap/hoa-vang-ong-tao/)."
+        ]
+      },
+      {
+        "h2": "Thời gian cúng"
+      },
+      {
+        "p": "Lễ Tất niên thường cúng vào chiều ngày cuối năm (30 Tết, hoặc 29 nếu tháng Chạp thiếu), trước lễ Giao thừa. Nhiều gia đình cúng sớm vào 27, 28 Tết để con cháu ở xa kịp về đông đủ; điều này hoàn toàn được. Xem [bài văn khấn Tất niên](/van-khan/tat-nien/) và ngày cúng cụ thể các năm."
+      },
+      {
+        "tip": "Tất niên, Giao thừa và mùng 1 Tết là ba lễ khác nhau, mâm cúng cũng khác nhau. Nếu hay nhầm, xem bài [so sánh mâm cúng các ngày Tết](/hoi-dap/mam-cung-tet-khac-nhau/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Mâm cỗ cúng Tất niên bày trên bàn với bánh chưng, các món mặn, xấp vàng mã và chén rượu",
+      "caption": "Mâm cúng Tất niên của một gia đình Việt (2013).",
+      "author": "Phương Huy",
+      "license": "Public domain",
+      "licenseUrl": "",
+      "page": "https://commons.wikimedia.org/wiki/File:C%C3%BAng_T%E1%BA%A5t_ni%C3%AAn_n%C4%83m_2013.JPG",
+      "ratio": 0.75,
+      "base": "tat-nien-mam-cung"
+    }
+  },
+  {
+    "slug": "mam-cung",
+    "parent": "hoa-vang",
+    "alsoFor": [],
+    "title": "Lễ hóa vàng: mâm cúng, đồ hóa vàng và cách hóa đúng",
+    "short": "Mâm cúng và cách hóa vàng",
+    "seoTitle": "Mâm cúng hóa vàng gồm những gì? Cách hóa vàng đúng",
+    "description": "Lễ hóa vàng sau Tết cần mâm cúng gì, hóa những đồ gì, ngày nào và làm thế nào cho đúng, an toàn: từ lúc khấn, hóa vàng, cây mía đến cách xử lý tro.",
+    "teaser": "Mâm cúng, đồ cần hóa và các bước hóa vàng an toàn.",
+    "blocks": [
+      {
+        "p": "Lễ hóa vàng là lễ tiễn Tổ tiên trở về sau những ngày ăn Tết cùng con cháu. Sau khi cúng, gia chủ hóa (đốt) tiền vàng, vàng mã đã dâng trong dịp Tết, coi như gửi lộc cho người đã khuất. Lễ này kết thúc chuỗi lễ cúng Tết Nguyên Đán."
+      },
+      {
+        "h2": "Hóa vàng ngày nào?"
+      },
+      {
+        "p": "Phổ biến nhất là mùng 3 Tết, nhưng không cố định: tùy nếp nhà, có gia đình hóa vàng mùng 4, mùng 5, có nơi để đến mùng 7 hoặc mùng 10. Nên làm lễ vào buổi sáng, trước 12 giờ trưa."
+      },
+      {
+        "h2": "Mâm cúng hóa vàng"
+      },
+      {
+        "ul": [
+          "Mâm cỗ mặn: gà trống luộc, xôi, bánh chưng hoặc bánh tét, giò chả, canh, một vài món xào; nhiều nơi gọi gọn là “giò, nem, ninh, mọc”.",
+          "Hoặc mâm chay nếu gia đình cúng chay.",
+          "Mâm ngũ quả (vẫn bày từ Tết), hoa tươi, trầu cau.",
+          "Hương, đèn nến, rượu, trà, nước."
+        ]
+      },
+      {
+        "h2": "Những đồ đem hóa"
+      },
+      {
+        "ul": [
+          "Tiền vàng, vàng mã đã dâng lên bàn thờ trong dịp Tết.",
+          "Ở miền Bắc, nhiều nhà dùng thêm một đôi mía (thường là hai cây mía dựng hai bên bàn thờ từ Tết) để làm “gậy chống”, “đòn gánh” cho Tổ tiên mang lộc về.",
+          "Không hóa ảnh thờ, câu đối, đồ thật như quần áo, tiền thật."
+        ]
+      },
+      {
+        "h2": "Các bước hóa vàng"
+      },
+      {
+        "ul": [
+          "Thắp hương, đọc [văn khấn hóa vàng](/van-khan/hoa-vang/) xin phép tiễn Tổ tiên.",
+          "Đợi hương cháy gần hết (khoảng một tuần hương) mới hạ tiền vàng xuống để hóa.",
+          "Hóa ở sân, ban công thoáng, trong thùng hoặc lò đốt chuyên dụng; dùng que dài khều cho vàng cháy hết, không để giấy bay.",
+          "Khi vàng đã cháy, nhiều nhà hơ đôi mía qua lửa rồi chặt làm đôi đặt lên đống tro; một số nơi vẩy một chút rượu lên tro như lời tiễn biệt.",
+          "Hóa vàng xong mới hạ lễ, dọn mâm cỗ để cả nhà cùng dùng."
+        ]
+      },
+      {
+        "h2": "An toàn và xử lý tro"
+      },
+      {
+        "ul": [
+          "Không đốt vàng mã trong phòng kín, gần rèm, gần bình gas; ở chung cư, hóa đúng nơi ban quản lý quy định.",
+          "Chuẩn bị sẵn xô nước, dập kỹ tro khi đã tàn hẳn.",
+          "Tro nguội gom lại, có thể bón gốc cây; không đổ xuống ao hồ, cống rãnh."
+        ]
+      },
+      {
+        "tip": "Những đồ nào đốt ngay lễ ông Táo, đồ nào để đến Giao thừa hay đến lễ hóa vàng mới đốt? Xem [hướng dẫn chi tiết](/hoi-dap/hoa-vang-ong-tao/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Thùng sắt đốt vàng mã còn tro, cắm que khều dài",
+      "caption": "Thùng đốt vàng mã đặt ngoài sân, dùng que dài khều cho vàng cháy hết (2022).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93_%C4%91%E1%BB%91t_v%C3%A0ng_m%C3%A3,_ng24th12n2022.jpg",
+      "ratio": 0.75,
+      "base": "hoa-vang-mam-cung"
+    }
   }
 ]

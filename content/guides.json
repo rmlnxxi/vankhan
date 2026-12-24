@@ -1133,5 +1133,76 @@
       "ratio": 0.75,
       "base": "hd-than-tai-tho-dia"
     }
+  },
+  {
+    "slug": "co-nen-cung-tet-duong-lich",
+    "title": "Có nên cúng Tết Dương lịch không? Cúng thế nào cho đúng",
+    "short": "Có nên cúng Tết Dương lịch?",
+    "seoTitle": "Có nên cúng Tết Dương lịch 1/1 không? Cúng thế nào",
+    "description": "Tết Dương lịch có phải cúng không, khác gì Tết Nguyên Đán, nếu cúng thì cần lễ vật gì, khấn thế nào, và nên làm gì khi ngày 1/1 trùng mùng 1 hay Rằm.",
+    "for": [
+      "tet-duong-lich",
+      "mung-1",
+      "tat-nien"
+    ],
+    "answer": "Không bắt buộc. Tết cổ truyền của người Việt là Tết Nguyên Đán theo âm lịch; cúng ngày 1/1 dương lịch là tùy tâm. Nếu muốn cúng, chỉ cần lễ đơn giản (hương, hoa, quả, nước) vào sáng 1/1 và khấn theo [bài văn khấn Tết Dương lịch](/van-khan/tet-duong-lich/).",
+    "blocks": [
+      {
+        "h2": "Tết Dương lịch và Tết Nguyên Đán khác nhau thế nào?"
+      },
+      {
+        "p": "Tết Nguyên Đán (Tết âm lịch) là Tết cổ truyền, gắn với các lễ cúng ông Công ông Táo, Tất niên, Giao thừa, mùng 1 và hóa vàng. Tết Dương lịch (1/1) là mốc năm mới theo lịch quốc tế, được nghỉ lễ nhưng không có nghi lễ cúng bái truyền thống đi kèm."
+      },
+      {
+        "h2": "Vì sao nhiều gia đình vẫn thắp hương ngày 1/1?"
+      },
+      {
+        "ul": [
+          "Ngày 1/1 là lúc bắt đầu năm làm việc, năm tài chính; người làm kinh doanh muốn “khai năm” suôn sẻ.",
+          "Gia đình ở thành phố, đi làm xa, muốn có một dịp quây quần và báo cáo với Tổ tiên khi sang năm mới.",
+          "Đơn giản là một nén hương tạ ơn năm cũ, cầu bình an năm mới."
+        ]
+      },
+      {
+        "h2": "Không cúng có sao không?"
+      },
+      {
+        "p": "Không. Không có điều kiêng kỵ nào về việc không cúng Tết Dương lịch. Nhiều gia đình vẫn giữ nếp thắp hương hằng ngày hoặc ngày mùng 1, ngày Rằm; như vậy đã đủ đầy."
+      },
+      {
+        "h2": "Nếu cúng thì cần chuẩn bị gì?"
+      },
+      {
+        "ul": [
+          "Lễ đơn giản: hương, hoa tươi, ngũ quả, trầu cau, rượu, trà, nước. Chi tiết xem [mâm cúng Tết Dương lịch](/van-khan/tet-duong-lich/mam-cung/).",
+          "Thời gian: sáng 1/1, nên trước 12 giờ trưa.",
+          "Bài khấn: khấn Thần linh, Thổ địa trước rồi đến Gia tiên, hoặc dùng một bài khấn chung. Nếu chưa rõ, xem [nên khấn ai trước](/hoi-dap/thu-tu-khan/)."
+        ]
+      },
+      {
+        "h2": "Ngày 1/1 trùng mùng 1 hoặc Rằm âm lịch thì sao?"
+      },
+      {
+        "p": "Chỉ làm một lễ. Dùng [bài khấn mùng 1](/van-khan/mung-1/) hoặc [bài khấn ngày Rằm](/van-khan/ram/) như thường lệ, thêm một câu cảm tạ năm cũ, cầu chúc năm mới dương lịch. Không cần cúng hai lần trong ngày."
+      },
+      {
+        "h2": "Sau Tết Dương lịch là các lễ nào?"
+      },
+      {
+        "p": "Khoảng 3 đến 6 tuần sau ngày 1/1 là mùa lễ Tết cổ truyền: [cúng ông Công ông Táo](/van-khan/ong-cong-ong-tao/) ngày 23 tháng Chạp, [cúng Tất niên](/van-khan/tat-nien/), [Giao thừa](/van-khan/giao-thua/) và [mùng 1 Tết](/van-khan/mung-1-tet/). Mỗi trang đều có bảng ngày dương lịch tương ứng để bạn chuẩn bị sớm."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Pháo hoa rực sáng trên mặt hồ trong đêm đón năm mới",
+      "caption": "Pháo hoa đón năm mới ở Vĩnh Tường, Vĩnh Phúc (đêm Giao thừa 2015).",
+      "author": "Luonganhchien",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Gi%E1%BB%9D_ph%C3%BAt_giao_th%E1%BB%ABa.jpg",
+      "ratio": 0.75,
+      "base": "tet-duong-lich"
+    }
   }
 ]
