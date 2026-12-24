@@ -186,7 +186,7 @@ ${o.noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="ro
 <meta property="og:image:height" content="630">
 ${o.type === 'article' ? `<meta property="article:published_time" content="${o.published}">\n<meta property="article:modified_time" content="${o.updated}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#7A3B1E">
-<script>document.documentElement.className+=' js'</script>
+<script>document.documentElement.className+=' js';(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0],r=n?n.type==='reload':performance.navigation&&performance.navigation.type===1;if(r&&!location.hash&&'scrollRestoration'in history){history.scrollRestoration='manual';addEventListener('load',function(){scrollTo(0,0);setTimeout(function(){history.scrollRestoration='auto'},0)})}}catch(e){}})()</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${asset('site.css')}">
 ${ld.map(ldJson).join('\n')}
