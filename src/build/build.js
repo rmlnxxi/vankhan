@@ -320,6 +320,18 @@ function xuatHanhSection() {
   }).join('');
   return '<section class="section no-print" aria-labelledby="xh-h"><h2 id="xh-h">Giờ và hướng xuất hành Tết ' + LC.canChiYear(ly) + ' ' + ly + '</h2><div class="tbl-wrap"><table class="dtable xh"><caption>Tính theo lịch âm Việt Nam (GMT+7) và cách tính truyền thống, chỉ để tham khảo. Ngày khác xem ở <a href="/lich-am/">Lịch âm</a>.</caption><thead><tr><th scope="col">Ngày</th><th scope="col">Giờ hoàng đạo</th><th scope="col">Hướng tốt</th></tr></thead><tbody>' + rows + '</tbody></table></div></section>';
 }
+// Dòng "Còn N ngày · Thứ…, dd/mm/yyyy (mùng 1/Rằm tháng …)" tính sẵn lúc build, cùng định dạng với calendar.js
+// (JS chỉ cập nhật lại nếu ngày đã đổi) để trang không bị xô lệch khi JS chạy
+function nextLunarText(day) {
+  for (let jd = TODAY_JD; jd < TODAY_JD + 32; jd++) {
+    const s = LC.jdToDate(jd), x = LC.solar2lunar(s.d, s.m, s.y);
+    if (x.day === day) {
+      const diff = jd - TODAY_JD;
+      return (diff === 0 ? 'Hôm nay' : diff === 1 ? 'Ngày mai' : 'Còn ' + diff + ' ngày') + ' · ' + LC.WEEKDAYS[LC.weekday(jd)] + ', ' + vnDate(s) + ' (' + (day === 15 ? 'Rằm' : 'mùng 1') + ' ' + LC.lunarMonthName(x.month, x.leap) + ')';
+    }
+  }
+  return '';
+}
 function datesTable(nd, firstCol) {
   return '<div class="tbl-wrap"><table class="dtable dates"><caption>Quy đổi theo lịch âm Việt Nam (GMT+7). Cập nhật ' + vnDate(TODAY) + '.</caption><thead><tr><th scope="col">' + firstCol + '</th><th scope="col">Dương lịch</th><th scope="col">Thứ</th></tr></thead><tbody>' +
     nd.rows.map((r) => '<tr><th scope="row">' + esc(r.label) + '</th><td><time datetime="' + iso(r.s) + '">' + vnDate(r.s) + '</time></td><td>' + LC.WEEKDAYS[LC.weekday(r.jd)] + '</td></tr>').join('') + '</tbody></table></div>';
@@ -518,7 +530,7 @@ ${CATS.map((c) => { const ps = PRAYERS.filter((p) => p.category === c.id); retur
 <div class="home-main">
 <div class="spots">${spotlights()}</div><script>${SPOT_JS}</script>
 <section class="section" aria-labelledby="m-h" style="margin-top:8px"><h2 id="m-h">Văn khấn hàng tháng</h2><div class="monthly">
-${monthly.map((p) => '<div class="feature"><h3><a href="' + prayerUrl(p) + '">' + esc(p.title) + '</a></h3><p class="when" data-next-lunar="' + p.dateRule.day + '">' + esc(p.occasion) + '</p><div class="vlinks">' + p.variants.map((v) => '<a href="' + prayerUrl(p) + '#' + v.id + '">Khấn ' + esc(v.label) + ic('right') + '</a>').join('') + '</div></div>').join('')}
+${monthly.map((p) => '<div class="feature"><h3><a href="' + prayerUrl(p) + '">' + esc(p.title) + '</a></h3><p class="when" data-next-lunar="' + p.dateRule.day + '">' + esc(nextLunarText(p.dateRule.day) || p.occasion) + '</p><div class="vlinks">' + p.variants.map((v) => '<a href="' + prayerUrl(p) + '#' + v.id + '">Khấn ' + esc(v.label) + ic('right') + '</a>').join('') + '</div></div>').join('')}
 </div></section>
 <section class="section" aria-labelledby="o-h"><h2 id="o-h">Văn khấn lễ Tết và các dịp trong năm</h2>
 ${CATS.filter((c) => c.id !== 'hang-thang').map((c) => { const ps = others.filter((p) => p.category === c.id); return ps.length ? '<h3 class="grp-h">' + esc(c.short) + '</h3><ul class="plist">' + ps.map((p) => prayerRow(p)).join('') + '</ul>' : ''; }).join('\n')}
