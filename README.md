@@ -16,7 +16,7 @@ Env khi build: `SITE_URL` (mặc định `https://vankhan.org`), `BUILD_DATE=YYY
 ## Cấu trúc
 
 ```
-content/                 Nội dung (JSON) – nguồn duy nhất, app iOS/Android sau này dùng lại
+content/                 Nội dung (JSON) – nguồn duy nhất cho cả web và app
   prayers.json           Bài văn khấn (variants = các phiên bản, VD: Thần linh / Gia tiên)
   articles.json          Bài phụ: mâm cúng, kiêng kỵ (parent = bài khấn chính)
   categories.json        Danh mục
@@ -28,6 +28,7 @@ src/assets/              site.css, site.js (tiện ích nhỏ), calendar.js (l�
 static/                  favicon, logo, ảnh OG – copy nguyên vào dist/
 docs/seo-guidelines.md   Lưu ý SEO, checklist khi deploy, hướng phát triển
 docs/screenshots/        Ảnh chụp kiểm tra giao diện
+app/                     App iOS/Android (Expo), dùng lại content/ và lịch âm: xem app/README.md
 ```
 
 ## Thêm nội dung
