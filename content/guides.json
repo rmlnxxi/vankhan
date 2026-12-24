@@ -1145,7 +1145,7 @@
       "mung-1",
       "tat-nien"
     ],
-    "answer": "Không bắt buộc. Tết cổ truyền của người Việt là Tết Nguyên Đán theo âm lịch; cúng ngày 1/1 dương lịch là tùy tâm. Nếu muốn cúng, chỉ cần lễ đơn giản (hương, hoa, quả, nước) vào sáng 1/1 và khấn theo [bài văn khấn Tết Dương lịch](/van-khan/tet-duong-lich/).",
+    "answer": "Không bắt buộc. Tết cổ truyền của người Việt là Tết Nguyên Đán theo âm lịch; thắp hương ngày 1/1 là tùy tâm. Nếu muốn, chỉ cần thắp nén hương hoặc bày hoa, quả vào sáng 1/1 và khấn theo [bài khấn ngắn ngày Tết Dương lịch](/van-khan/tet-duong-lich/).",
     "blocks": [
       {
         "h2": "Tết Dương lịch và Tết Nguyên Đán khác nhau thế nào?"
@@ -1174,9 +1174,10 @@
       },
       {
         "ul": [
-          "Lễ đơn giản: hương, hoa tươi, ngũ quả, trầu cau, rượu, trà, nước. Chi tiết xem [mâm cúng Tết Dương lịch](/van-khan/tet-duong-lich/mam-cung/).",
+          "Tối thiểu: lau bàn thờ, thay nước, thắp nén hương.",
+          "Nếu muốn: thêm bình hoa, đĩa quả, chén trà. Không cần mâm cỗ, không cần vàng mã. Chi tiết xem [lễ cúng Tết Dương lịch](/van-khan/tet-duong-lich/mam-cung/).",
           "Thời gian: sáng 1/1, nên trước 12 giờ trưa.",
-          "Bài khấn: khấn Thần linh, Thổ địa trước rồi đến Gia tiên, hoặc dùng một bài khấn chung. Nếu chưa rõ, xem [nên khấn ai trước](/hoi-dap/thu-tu-khan/)."
+          "Bài khấn: một [bài khấn ngắn](/van-khan/tet-duong-lich/#khan-ngan) tại ban thờ Gia tiên là đủ."
         ]
       },
       {
@@ -1203,6 +1204,325 @@
       "page": "https://commons.wikimedia.org/wiki/File:Gi%E1%BB%9D_ph%C3%BAt_giao_th%E1%BB%ABa.jpg",
       "ratio": 0.75,
       "base": "tet-duong-lich"
+    }
+  },
+  {
+    "slug": "cung-ong-tao-chung-cu",
+    "title": "Cúng ông Táo ở chung cư: thả cá chép ở đâu, đốt vàng mã thế nào?",
+    "short": "Cúng ông Táo ở chung cư",
+    "seoTitle": "Cúng ông Táo ở chung cư: thả cá chép, đốt vàng mã",
+    "description": "Ở chung cư cúng ông Công ông Táo ở đâu, không có ao hồ thì thả cá chép thế nào, đốt mũ áo vàng mã chỗ nào cho đúng nội quy. So sánh với nhà đất.",
+    "for": [
+      "ong-cong-ong-tao",
+      "hoa-vang",
+      "tat-nien"
+    ],
+    "answer": "Cúng tại ban thờ Gia tiên trong căn hộ như nhà đất. Cá chép: dùng cá chép giấy nếu không tiện ra hồ, hoặc mang cá sống đựng trong xô ra hồ sạch gần nhất. Mũ áo, vàng mã: không đốt trong căn hộ, ban công hay hành lang; mang xuống nơi ban quản lý bố trí để hóa.",
+    "blocks": [
+      {
+        "p": "Lễ tiễn ông Công ông Táo vốn gắn với gian bếp, sân nhà và ao hồ quanh làng. Ở chung cư, bếp nhỏ, không có sân, không có ao, và nội quy cấm đốt lửa trong tòa nhà, nên nhiều gia đình lúng túng. Thực ra lễ vẫn làm đầy đủ được, chỉ cần điều chỉnh vài khâu."
+      },
+      {
+        "h2": "Cúng ở đâu trong căn hộ?"
+      },
+      {
+        "ul": [
+          "Cúng tại ban thờ Gia tiên. Không bắt buộc phải bày lễ ở bếp; phần lớn gia đình, cả nhà đất lẫn chung cư, đều cúng ông Táo ở ban thờ chính.",
+          "Nếu nhà không có ban thờ, có thể bày lễ trên một chiếc bàn sạch, đặt trang trọng ở phòng khách.",
+          "Hạn chế số nén hương, dùng nến ly thay vì nến cây; một số tòa nhà có đầu báo khói rất nhạy.",
+          "Bài khấn dùng như bình thường: [văn khấn ông Công ông Táo](/van-khan/ong-cong-ong-tao/). Ghi đúng địa chỉ căn hộ, ví dụ “căn hộ 1205, tòa …”."
+        ]
+      },
+      {
+        "h2": "Thả cá chép khi ở chung cư"
+      },
+      {
+        "p": "Cá chép là “phương tiện” đưa Táo quân về trời. Ở chung cư bạn có mấy cách:"
+      },
+      {
+        "ul": [
+          "Dùng cá chép giấy, đi kèm bộ mũ áo, hóa cùng vàng mã. Cách này gọn, được nhiều gia đình miền Trung và miền Nam dùng từ lâu.",
+          "Nếu dùng cá sống: thả cá vào chậu hoặc xô nước đặt cạnh mâm lễ, cúng xong mang ra hồ, sông có nước sạch gần nhất. Một số khu đô thị có hồ nội khu và có điểm thả cá riêng; hỏi ban quản lý trước.",
+          "Thả nhẹ nhàng sát mặt nước, không ném cá từ trên cầu, bờ kè cao. Mang xô về, không thả cả túi nilon xuống hồ.",
+          "Không thả cá vào bể bơi, đài phun nước, bể cảnh quan của tòa nhà, hay đổ xuống bồn cầu, cống rãnh.",
+          "Nếu không thể ra hồ, có thể nuôi cá trong bể ở nhà, hoặc nhờ người thân ở gần ao hồ thả giúp. Điều cốt lõi của tục thả cá là phóng sinh, nên để cá được sống."
+        ]
+      },
+      {
+        "h2": "Đốt mũ áo, vàng mã ở đâu?"
+      },
+      {
+        "ul": [
+          "Không đốt trong căn hộ, ngoài ban công, lô gia, hành lang hay cầu thang bộ. Nội quy hầu hết các tòa nhà đều cấm, và đây là nguy cơ cháy lớn.",
+          "Mang mũ áo, vàng mã xuống khu vực đốt vàng mã ban quản lý bố trí (thường là thùng, lò đốt dưới sân hoặc gần khu để xe), đốt xong dập kỹ tro.",
+          "Đợi hương cháy hết mới hạ lễ mang đi hóa.",
+          "Có thể giảm bớt vàng mã, chỉ giữ bộ mũ áo ông Công ông Táo. Xem [đồ nào đốt ngày 23, đồ nào để đến hóa vàng](/hoi-dap/hoa-vang-ong-tao/)."
+        ]
+      },
+      {
+        "h2": "Khác gì so với nhà đất?"
+      },
+      {
+        "ul": [
+          "Nhà đất có sân: hóa vàng trong thùng sắt ngoài sân, tránh xa đồ dễ cháy, dập tro khi đã tàn.",
+          "Nhà gần ao hồ: thả cá ngay sau khi hóa vàng, càng sớm cá càng khỏe.",
+          "Nhà phố không có sân: giống chung cư, hóa ở nơi thoáng, an toàn hoặc điểm hóa vàng chung của tổ dân phố."
+        ]
+      },
+      {
+        "tip": "Xem thêm [mâm cúng ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/) và [những điều kiêng kỵ ngày ông Công ông Táo](/van-khan/ong-cong-ong-tao/kieng-ky/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Bộ đồ mã cúng Táo quân gồm mũ áo, hình ông bà Táo và cá chép giấy",
+      "caption": "Đồ mã cúng Táo quân với mũ áo và cá chép giấy, chuẩn bị đem hóa (TP.HCM, 2023).",
+      "author": "Phương Huy",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A0_T%C3%A1o,_%C3%B4ng_T%C3%A1o,_SG_th1n2023_(%C4%91%E1%BB%91t_v%C3%A0ng_m%C3%A3_c%C3%BAng_T%C3%A1o_qu%C3%A2n)_(3).jpg",
+      "ratio": 0.75,
+      "base": "hd-cung-ong-tao-chung-cu"
+    }
+  },
+  {
+    "slug": "dot-vang-ma-chung-cu",
+    "title": "Ở chung cư đốt vàng mã ở đâu? Có được đốt ngoài ban công không?",
+    "short": "Đốt vàng mã ở chung cư",
+    "seoTitle": "Ở chung cư đốt vàng mã ở đâu? Có đốt ở ban công được?",
+    "description": "Đốt vàng mã ở chung cư: có được đốt ngoài ban công, hành lang không, đốt ở đâu cho đúng nội quy, an toàn; dịp nào cần hóa vàng và cách giảm vàng mã.",
+    "for": [
+      "hoa-vang",
+      "ram-thang-7",
+      "cung-chung-sinh",
+      "ong-cong-ong-tao",
+      "ngay-gio"
+    ],
+    "answer": "Không đốt trong căn hộ, ngoài ban công, lô gia hay hành lang. Quy chế quản lý nhà chung cư và nội quy các tòa nhà đều cấm đốt lửa, đốt vàng mã trong nhà, chỉ được đốt ở nơi ban quản lý bố trí. Hãy mang vàng mã xuống khu vực đốt chung, hoặc giảm bớt vàng mã.",
+    "blocks": [
+      {
+        "h2": "Vì sao không được đốt trong căn hộ, ban công?"
+      },
+      {
+        "ul": [
+          "Chung cư nhiều tầng, nhiều hộ: tàn lửa bay vào rèm, đồ phơi, căn hộ khác rất dễ gây cháy.",
+          "Khói ám hành lang, kích hoạt đầu báo khói, ảnh hưởng hàng xóm.",
+          "Quy chế quản lý, sử dụng nhà chung cư và nội quy từng tòa nhà đều cấm đốt lửa, đốt vàng mã ngoài khu vực cho phép; vi phạm có thể bị nhắc nhở, xử phạt."
+        ]
+      },
+      {
+        "h2": "Vậy đốt ở đâu?"
+      },
+      {
+        "ul": [
+          "Khu vực đốt vàng mã chung: nhiều tòa nhà đặt thùng, lò đốt có nắp ở sân, gần nhà xe hoặc khu đất trống. Hỏi ban quản lý nếu chưa biết vị trí.",
+          "Dịp Rằm tháng Bảy, Tết, nhiều tòa nhà bố trí thêm điểm hóa vàng và người trực.",
+          "Nếu tòa nhà chưa có chỗ đốt, có thể mang ra điểm hóa vàng của tổ dân phố, đình, chùa gần nhà (nhiều chùa có lò hóa vàng)."
+        ]
+      },
+      {
+        "h2": "Đốt thế nào cho an toàn?"
+      },
+      {
+        "ul": [
+          "Đợi hương cháy hết mới hạ vàng mã mang đi hóa.",
+          "Đốt từng ít một trong thùng, dùng que dài khều cho cháy hết, không để giấy bay.",
+          "Đứng trông đến khi tàn hẳn, dập tro bằng nước.",
+          "Không mang vàng mã đang cháy dở lên thang máy, không vứt tro vào thùng rác của tòa nhà khi còn nóng."
+        ]
+      },
+      {
+        "h2": "Dịp nào thường phải hóa vàng?"
+      },
+      {
+        "ul": [
+          "[Cúng ông Công ông Táo](/van-khan/ong-cong-ong-tao/) (23 tháng Chạp): mũ áo, cá chép giấy.",
+          "[Lễ hóa vàng sau Tết](/van-khan/hoa-vang/mam-cung/) (mùng 3 đến mùng 10 tháng Giêng).",
+          "[Rằm tháng Bảy](/van-khan/ram-thang-7/) và [cúng chúng sinh](/van-khan/cung-chung-sinh/): quần áo giấy, tiền vàng.",
+          "[Ngày giỗ](/van-khan/ngay-gio/) và một số lễ cúng khác, tùy gia đình.",
+          "Mùng 1, ngày Rằm, Tết Dương lịch: không cần vàng mã, chỉ cần hương, hoa, quả."
+        ]
+      },
+      {
+        "h2": "Có thể bớt vàng mã không?"
+      },
+      {
+        "p": "Được. Vàng mã không phải lễ vật bắt buộc trong mọi lễ; nhiều nhà chùa và nhà nghiên cứu văn hóa khuyên giảm vàng mã, lấy lòng thành làm trọng. Ở chung cư, nhiều gia đình chỉ giữ những món gắn với ý nghĩa của lễ (như mũ áo ông Táo) và bỏ bớt tiền vàng."
+      },
+      {
+        "tip": "Ở chung cư, cúng cô hồn tháng Bảy cũng có lưu ý riêng: xem [cúng cô hồn trong nhà hay ngoài sân](/hoi-dap/cung-co-hon/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Thùng sắt đốt vàng mã có nắp đục lỗ đặt trên nền gạch",
+      "caption": "Thùng đốt vàng mã có nắp, dùng dịp Rằm tháng Bảy (2022).",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%93_%C4%91%E1%BB%91t_v%C3%A0ng_m%C3%A3_v%C3%A0o_r%E1%BA%B1mg_th7,_ng24th8n2022.jpg",
+      "ratio": 0.75,
+      "base": "hd-dot-vang-ma-chung-cu"
+    }
+  },
+  {
+    "slug": "tho-cung-chung-cu",
+    "title": "Ở chung cư có cần thờ Thổ Công, Thần Tài – Thổ Địa không?",
+    "short": "Thờ Thổ Công ở chung cư",
+    "seoTitle": "Ở chung cư có cần thờ Thổ Công, Thần Tài không?",
+    "description": "Căn hộ chung cư không có đất riêng thì có cần thờ Thổ Công, Thần Tài – Thổ Địa không, khấn thế nào, đặt bàn thờ ở đâu. So sánh với nhà đất.",
+    "for": [
+      "than-tai",
+      "mung-1",
+      "ram",
+      "nhap-trach"
+    ],
+    "answer": "Không bắt buộc. Nhiều gia đình ở chung cư vẫn thờ, coi đó là thờ vọng các vị thần cai quản nơi mình ở. Phổ biến nhất là chỉ có ban thờ Gia tiên, khi khấn vẫn kính mời Thần linh, Thổ địa; nhà làm kinh doanh thì thêm ban Thần Tài – Thổ Địa.",
+    "blocks": [
+      {
+        "h2": "Thổ Công, Thổ Địa, Thần Tài là ai?"
+      },
+      {
+        "ul": [
+          "Thổ Công (Táo quân, Đông trù Tư mệnh Táo phủ Thần quân): vị thần coi sóc việc trong nhà, bếp núc của mỗi gia đình.",
+          "Thổ Địa: vị thần cai quản đất đai nơi ở.",
+          "Thần Tài: vị thần mang lại tài lộc, thường được thờ chung với Thổ Địa (ông Địa) ở nhà buôn bán."
+        ]
+      },
+      {
+        "h2": "Ở chung cư có khác nhà đất không?"
+      },
+      {
+        "p": "Theo quan niệm phổ biến, ở nhà đất, đất là của riêng gia đình nên thờ Thổ Công, Thổ Địa là thờ thần cai quản chính mảnh đất đó. Ở chung cư, đất là đất chung của cả tòa nhà; vì vậy nhiều người cho rằng bát hương Thổ Công trong căn hộ mang ý nghĩa thờ vọng, thể hiện lòng tôn kính với các vị thần cai quản nơi mình sinh sống. Cả hai cách hiểu đều dẫn đến một điều: ở chung cư vẫn có thể thờ và khấn bình thường."
+      },
+      {
+        "h2": "Những cách thờ phổ biến ở chung cư"
+      },
+      {
+        "ul": [
+          "Chỉ có ban thờ Gia tiên: phổ biến nhất. Khi khấn mùng 1, ngày Rằm vẫn kính mời Thần linh, Thổ địa trước rồi đến Tổ tiên, như [bài khấn mùng 1](/van-khan/mung-1/#gia-tien).",
+          "Ban thờ Gia tiên có thêm một bát hương Thổ Công riêng, cho gia đình muốn thờ riêng; vị trí đặt bát hương theo nếp từng nhà, từng vùng.",
+          "Thêm ban Thần Tài – Thổ Địa: chủ yếu ở nhà có kinh doanh, buôn bán, kể cả bán hàng online. Xem [Thần Tài và Thổ Địa khác nhau thế nào](/hoi-dap/than-tai-tho-dia/)."
+        ]
+      },
+      {
+        "h2": "Khấn thế nào khi ở chung cư?"
+      },
+      {
+        "ul": [
+          "Bài khấn giữ nguyên; câu “các ngài Thần linh, Thổ địa cai quản trong xứ này” đã bao gồm nơi bạn ở.",
+          "Ghi đúng địa chỉ: số căn hộ, tòa nhà, khu đô thị.",
+          "Nếu thuê căn hộ, xưng “tín chủ tạm cư tại…”, xem [người thuê nhà có khấn được không](/hoi-dap/ai-dung-khan/)."
+        ]
+      },
+      {
+        "h2": "Đặt bàn thờ ở đâu trong căn hộ?"
+      },
+      {
+        "p": "Căn hộ thường không có phòng thờ riêng nên ban thờ hay đặt ở phòng khách hoặc một góc yên tĩnh. Theo quan niệm dân gian, nên tránh:"
+      },
+      {
+        "ul": [
+          "Đặt dưới dầm ngang, đối diện thẳng cửa ra vào, cửa nhà vệ sinh.",
+          "Đặt sát bếp, sát nhà vệ sinh, hoặc ở vị trí ngay dưới nhà vệ sinh, bếp của căn hộ tầng trên.",
+          "Đặt gương soi thẳng vào bàn thờ.",
+          "Ban Thần Tài thường đặt sát đất, gần cửa ra vào, nhìn ra cửa chính."
+        ]
+      },
+      {
+        "tip": "Mới chuyển đến căn hộ? Xem [nhập trạch chung cư khác nhà đất thế nào](/hoi-dap/nhap-trach-chung-cu/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Tòa chung cư cao tầng bên hồ Linh Đàm, Hà Nội",
+      "caption": "Chung cư VP6 bên hồ Linh Đàm, Hoàng Mai, Hà Nội.",
+      "author": "Phan Minh Tuấn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chung_c%C6%B0_VP6_Linh_%C4%90%C3%A0m,_Ho%C3%A0ng_Mai,_H%C3%A0_N%E1%BB%99i_001.jpg",
+      "ratio": 0.75,
+      "base": "hd-tho-cung-chung-cu"
+    }
+  },
+  {
+    "slug": "nhap-trach-chung-cu",
+    "title": "Nhập trạch chung cư khác nhà đất thế nào? Có cần cúng không?",
+    "short": "Nhập trạch chung cư",
+    "seoTitle": "Nhập trạch chung cư khác nhà đất thế nào? Cách làm",
+    "description": "Về căn hộ chung cư mới có cần cúng nhập trạch không, khác nhà đất ở điểm nào, chuẩn bị gì, khấn ra sao, lưu ý về báo khói, đốt vàng mã và căn hộ thuê.",
+    "for": [
+      "nhap-trach",
+      "dong-tho"
+    ],
+    "answer": "Nên làm, dù là căn hộ mua hay thuê. Cách cúng giống nhà đất nhưng gọn hơn: không có lễ động thổ, cất nóc; cúng ngay trong căn hộ, hạn chế khói hương vì báo khói; vàng mã không đốt trong nhà mà mang xuống khu vực đốt của tòa nhà, hoặc bỏ bớt.",
+    "blocks": [
+      {
+        "h2": "Khác nhà đất ở điểm nào?"
+      },
+      {
+        "ul": [
+          "Nhà đất tự xây thường trải qua nhiều lễ: động thổ, cất nóc, hoàn công rồi mới nhập trạch. Căn hộ chung cư nhận bàn giao sẵn nên thường chỉ có lễ nhập trạch.",
+          "Nhà đất có thể bày lễ cả ngoài sân, hóa vàng tại chỗ. Chung cư chỉ cúng trong căn hộ, không đốt lửa trong tòa nhà.",
+          "Lời khấn giống nhau, chỉ khác địa chỉ: ghi số căn hộ, tòa, khu đô thị."
+        ]
+      },
+      {
+        "h2": "Chuẩn bị trước ngày nhập trạch"
+      },
+      {
+        "ul": [
+          "Dọn dẹp, lau chùi căn hộ sạch sẽ; nếu có sửa chữa thì xong trước khi nhập trạch.",
+          "Chọn ngày, giờ tốt nếu gia đình có thói quen xem ngày; xem [lịch âm và ngày hoàng đạo](/lich-am/).",
+          "Hỏi ban quản lý về giờ được dùng thang máy chở đồ, chỗ đốt vàng mã.",
+          "Chuẩn bị đồ mang vào nhà đầu tiên: bát hương, bếp (hoặc ấm đun nước), gạo, muối, nước, chổi mới."
+        ]
+      },
+      {
+        "h2": "Lễ vật và cách cúng"
+      },
+      {
+        "ul": [
+          "Lễ vật như [văn khấn nhập trạch](/van-khan/nhap-trach/): hương, hoa, ngũ quả, trầu cau, rượu, nước; mâm cỗ mặn hoặc chay tùy gia đình.",
+          "Bày lễ ở vị trí sẽ đặt ban thờ, hoặc giữa phòng khách nếu chưa có ban thờ.",
+          "Khấn Thần linh, Thổ địa nơi ở mới trước, sau đó khấn mời Gia tiên về nhà mới.",
+          "Đun nước pha trà trong căn hộ để “khai bếp”, nhiều nhà nấu một nồi chè hoặc xôi."
+        ]
+      },
+      {
+        "h2": "Những lưu ý riêng ở chung cư"
+      },
+      {
+        "ul": [
+          "Báo khói: thắp ít nén hương, dùng nến ly, mở cửa sổ cho thoáng; tránh hương vòng, trầm cháy lâu nhiều khói.",
+          "Vàng mã: không đốt trong căn hộ, ban công; mang xuống khu vực đốt của tòa nhà, hoặc không dùng. Xem [đốt vàng mã ở chung cư](/hoi-dap/dot-vang-ma-chung-cu/).",
+          "Giữ trật tự, không làm ồn hành lang khi đông người đến mừng nhà mới."
+        ]
+      },
+      {
+        "h2": "Căn hộ thuê có cần nhập trạch không?"
+      },
+      {
+        "p": "Nên làm một lễ đơn giản để báo với Thần linh nơi ở mới và xin phù hộ. Khi khấn xưng “tín chủ tạm cư tại…”, ghi đúng địa chỉ căn hộ thuê. Xem thêm [người thuê nhà khấn thế nào](/hoi-dap/ai-dung-khan/)."
+      },
+      {
+        "tip": "Sau khi về ở, nếu băn khoăn có cần thờ Thổ Công trong căn hộ không, xem [thờ Thổ Công, Thần Tài ở chung cư](/hoi-dap/tho-cung-chung-cu/)."
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Dãy chung cư cao tầng HH Linh Đàm nhìn từ bên kia hồ",
+      "caption": "Các tòa chung cư HH Linh Đàm, Hoàng Mai, Hà Nội.",
+      "author": "Phan Minh Tuấn",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Chung_c%C6%B0_HH_Linh_%C4%90%C3%A0m,_Ho%C3%A0ng_Mai,_H%C3%A0_N%E1%BB%99i_005.jpg",
+      "ratio": 0.75,
+      "base": "hd-nhap-trach-chung-cu"
     }
   }
 ]

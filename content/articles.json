@@ -689,61 +689,60 @@
     "slug": "mam-cung",
     "parent": "tet-duong-lich",
     "alsoFor": [],
-    "title": "Mâm cúng Tết Dương lịch gồm những gì?",
-    "short": "Mâm cúng Tết Dương lịch",
-    "seoTitle": "Mâm cúng Tết Dương lịch 1/1 gồm những gì?",
-    "description": "Chuẩn bị mâm cúng Tết Dương lịch ngày 1/1: lễ đơn giản với hương, hoa, ngũ quả hoặc mâm cỗ mặn, chay; cách bày, giờ cúng và những điều nên tránh.",
-    "teaser": "Lễ đơn giản hay mâm cỗ, cách bày và giờ cúng.",
+    "title": "Cúng Tết Dương lịch cần chuẩn bị gì?",
+    "short": "Lễ cúng Tết Dương lịch",
+    "seoTitle": "Cúng Tết Dương lịch 1/1 cần chuẩn bị gì? Lễ đơn giản",
+    "description": "Cúng Tết Dương lịch ngày 1/1 chỉ cần lễ đơn giản: hương, hoa, quả, nước. Cách bày, giờ thắp hương và những điều không cần làm.",
+    "teaser": "Lễ đơn giản: hương, hoa, quả, nước và cách bày.",
     "blocks": [
       {
-        "p": "Tết Dương lịch không phải Tết cổ truyền nên lễ cúng không có quy định chặt chẽ. Phần lớn gia đình chỉ dâng một lễ đơn giản; nếu có điều kiện, con cháu tụ họp thì làm thêm mâm cỗ. Dưới đây là cách chuẩn bị phổ biến."
+        "p": "Tết Dương lịch không phải Tết cổ truyền nên lễ cúng rất đơn giản. Phần lớn gia đình chỉ thắp nén hương; có nhà bày thêm bình hoa, đĩa quả. Không cần mâm cỗ hay vàng mã như Tết Nguyên Đán."
       },
       {
-        "h2": "Lễ đơn giản (đủ cho hầu hết gia đình)"
-      },
-      {
-        "ul": [
-          "Hương (nhang) và một đôi nến hoặc đèn dầu.",
-          "Hoa tươi: cúc vàng, hoa ly, hoa lay ơn, hoa đồng tiền… Tránh hoa giả và hoa đã héo.",
-          "Mâm ngũ quả: 5 loại quả tươi, đẹp, tùy mùa và vùng miền; không cần cầu kỳ như mâm ngũ quả ngày Tết Nguyên Đán.",
-          "Trầu cau, rượu trắng, trà, một chén nước sạch.",
-          "Có thể thêm bánh kẹo, mứt."
-        ]
-      },
-      {
-        "h2": "Mâm cỗ (nếu gia đình muốn làm)"
+        "h2": "Lễ tối thiểu: chỉ thắp hương"
       },
       {
         "ul": [
-          "Mâm mặn miền Bắc: gà luộc, xôi, giò chả, canh, một món xào, nem rán.",
-          "Mâm mặn miền Nam: thịt kho, canh, chả giò, gỏi, xôi hoặc bánh.",
-          "Mâm chay: xôi, chè, đậu phụ, rau củ xào, canh nấm. Xem thêm [cúng chay hay cúng mặn](/hoi-dap/cung-chay-hay-man/).",
-          "Cỗ cúng xong thì cả nhà quây quần dùng bữa đầu năm, không bỏ phí."
+          "Lau bàn thờ, thay nước sạch.",
+          "Thắp nén hương và khấn [bài khấn ngắn](/van-khan/tet-duong-lich/#khan-ngan)."
         ]
       },
       {
-        "h2": "Cách bày và giờ cúng"
+        "h2": "Nếu muốn bày lễ"
       },
       {
         "ul": [
-          "Lau dọn bàn thờ, thay nước, thay hoa từ chiều hoặc tối 31/12.",
-          "Bày hoa bên trái, ngũ quả bên phải (nhìn từ ngoài vào), hương và nước ở giữa; mâm cỗ đặt phía trước.",
-          "Thắp hương vào sáng 1/1, nên trước 12 giờ trưa. Khấn Thần linh, Thổ địa trước rồi mới khấn Gia tiên, hoặc dùng một [bài khấn chung](/van-khan/tet-duong-lich/#gia-tien).",
-          "Đợi hương cháy hết mới hạ lễ."
+          "Một bình hoa tươi: cúc, ly, đồng tiền… tránh hoa giả, hoa héo.",
+          "Một đĩa quả tươi, không cần đủ 5 loại.",
+          "Trầu cau, chén trà hoặc chén rượu nhỏ, có thể thêm vài chiếc bánh, viên kẹo.",
+          "Khấn theo [bài khấn khi có lễ](/van-khan/tet-duong-lich/#co-le)."
         ]
       },
       {
-        "h2": "Những điều nên tránh"
+        "p": "Nếu cả nhà quây quần ăn bữa cơm đầu năm, có thể đặt mâm cơm lên mời Tổ tiên trước khi ăn, như bữa cơm thường ngày; không cần nấu cỗ riêng. Mâm chay hay mặn đều được, xem [cúng chay hay cúng mặn](/hoi-dap/cung-chay-hay-man/)."
+      },
+      {
+        "h2": "Cách bày và giờ thắp hương"
       },
       {
         "ul": [
-          "Không cần mua nhiều vàng mã; lễ đầu năm dương lịch quý ở sự gọn gàng, sạch sẽ.",
-          "Không dùng quả dập, hoa héo, đồ ăn ôi thiu để cúng.",
-          "Nếu ngày 1/1 trùng mùng 1 hoặc Rằm âm lịch, chỉ làm một lễ, không cần cúng hai lần."
+          "Hoa bên trái, quả bên phải (nhìn từ ngoài vào), bát hương và nước ở giữa.",
+          "Thắp hương sáng 1/1, nên trước 12 giờ trưa; một số nhà thắp từ tối 31/12.",
+          "Hương tàn thì hạ lễ, quả và bánh chia cho cả nhà."
         ]
       },
       {
-        "tip": "Tết Dương lịch chỉ cách Tết ông Công ông Táo (23 tháng Chạp) vài tuần. Bạn có thể xem trước [mâm cúng ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/) để chuẩn bị dần cho mùa Tết."
+        "h2": "Những điều không cần làm"
+      },
+      {
+        "ul": [
+          "Không cần vàng mã, mũ áo hay mâm cỗ nhiều món.",
+          "Không cần xem giờ, chọn ngày cầu kỳ.",
+          "Nếu ngày 1/1 trùng mùng 1 hoặc Rằm âm lịch, chỉ làm một lễ."
+        ]
+      },
+      {
+        "tip": "Sau Tết Dương lịch vài tuần là [Tết ông Công ông Táo](/van-khan/ong-cong-ong-tao/), lễ cúng lớn đầu tiên của mùa Tết cổ truyền. Bạn có thể xem trước [mâm cúng ông Táo](/van-khan/ong-cong-ong-tao/mam-cung/) để chuẩn bị."
       }
     ],
     "published": "2026-12-24",

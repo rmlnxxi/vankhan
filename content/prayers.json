@@ -194,17 +194,17 @@
     "slug": "tet-duong-lich",
     "category": "le-tet",
     "title": "Văn khấn Tết Dương lịch (ngày 1/1)",
-    "seoTitle": "Văn khấn Tết Dương lịch 1/1: Thần linh, Gia tiên",
-    "description": "Bài văn khấn Tết Dương lịch ngày 1/1 đầy đủ, chia 2 bài: khấn Thần linh, Thổ địa và khấn chung cả Gia tiên. Kèm lễ vật, giờ cúng và lưu ý.",
-    "intro": "Tết Dương lịch (ngày 1/1) không phải Tết cổ truyền, nhưng ngày càng nhiều gia đình vẫn thắp nén hương đầu năm mới để tạ ơn Thần linh, Tổ tiên đã che chở suốt năm cũ và cầu mong năm mới bình an. Việc cúng là tùy tâm, lễ vật đơn giản; bạn chọn một trong hai bài khấn dưới đây.",
+    "seoTitle": "Văn khấn Tết Dương lịch 1/1 ngắn gọn, dễ đọc",
+    "description": "Bài văn khấn Tết Dương lịch ngày 1/1 ngắn gọn: khấn khi chỉ thắp nén hương hoặc khi có lễ đơn giản. Kèm lễ vật, giờ thắp hương và lưu ý.",
+    "intro": "Tết Dương lịch (ngày 1/1) không phải Tết cổ truyền. Nhiều gia đình chỉ thắp nén hương hoặc bày một lễ nhỏ gồm hoa, quả để báo với Thần linh, Tổ tiên rằng gia đình đã sang năm mới và cầu mong bình an; không cần mâm cao cỗ đầy như Tết Nguyên Đán. Bạn chọn bài khấn ngắn hoặc bài có lễ dưới đây.",
     "meaningTitle": "Ý nghĩa nén hương ngày Tết Dương lịch",
     "meaning": [
-      "Người Việt ăn Tết cổ truyền theo âm lịch, còn ngày 1/1 dương lịch là mốc năm mới của công việc, học hành và giấy tờ. Vì vậy nhiều gia đình, nhất là ở thành phố, gia đình làm kinh doanh hay công chức, coi sáng 1/1 là dịp “khai năm”: dọn dẹp bàn thờ, thắp hương báo cáo Thần linh, Tổ tiên rằng gia đình đã bước sang năm mới.",
-      "Nén hương ngày Tết Dương lịch mang ý nghĩa tạ ơn và khởi đầu: cảm tạ những điều tốt lành của năm cũ, cầu mong sức khỏe, công việc hanh thông cho năm mới. Đây không phải lễ bắt buộc; nếu không cúng thì cũng không phạm điều kiêng kỵ nào. Điều quan trọng là lòng thành, không cần mâm cao cỗ đầy."
+      "Người Việt ăn Tết cổ truyền theo âm lịch, còn ngày 1/1 dương lịch là mốc năm mới của công việc, học hành. Vì thế lễ ngày 1/1 thường rất giản dị: lau bàn thờ, thay nước, thắp nén hương, có nhà bày thêm đĩa quả, bình hoa.",
+      "Nén hương ngày đầu năm dương lịch mang ý nghĩa tạ ơn năm cũ và cầu bình an cho năm mới. Đây không phải lễ bắt buộc; không cúng cũng không phạm điều kiêng kỵ nào. Quan trọng là lòng thành."
     ],
     "occasion": "Ngày 1/1 dương lịch hằng năm",
-    "time": "Sáng ngày 1/1, nên xong trước 12 giờ trưa. Một số gia đình thắp hương từ tối 31/12.",
-    "offerings": "Hương, hoa tươi, mâm ngũ quả, trầu cau, rượu, trà, nước sạch; có thể thêm bánh kẹo hoặc một mâm cỗ mặn, cỗ chay tùy gia đình.",
+    "time": "Sáng ngày 1/1, nên trước 12 giờ trưa. Một số gia đình thắp hương từ tối 31/12.",
+    "offerings": "Hương, nước sạch; nếu muốn thì thêm hoa tươi, một đĩa quả, trầu cau, chén rượu hoặc trà. Không cần mâm cỗ, không cần vàng mã.",
     "dateRule": {
       "type": "solar",
       "day": 1,
@@ -212,46 +212,37 @@
       "label": "Tết Dương lịch",
       "title": "Tết Dương lịch các năm tới rơi vào thứ mấy, ngày âm nào?"
     },
-    "regional": "Tết Dương lịch không nằm trong các lễ tiết cổ truyền nên không có một bài khấn riêng thống nhất; phần lớn gia đình khấn theo lối bài khấn mùng 1, chỉ thay ngày tháng và lời cầu cho năm mới.",
+    "regional": "Tết Dương lịch không nằm trong các lễ tiết cổ truyền nên không có một bài khấn riêng thống nhất; phần lớn gia đình khấn ngắn theo lối bài khấn mùng 1, chỉ thay ngày tháng và lời cầu cho năm mới.",
     "variants": [
       {
-        "id": "than-linh-tho-dia",
-        "label": "Thần linh – Thổ địa",
-        "title": "Văn khấn Thần linh, Thổ địa ngày Tết Dương lịch",
-        "note": "Dùng khi khấn tại ban Thần Tài – Thổ Công hoặc ban thờ Thần linh. Nếu gia đình cúng cả Gia tiên, khấn bài này trước rồi mới khấn Gia tiên.",
+        "id": "khan-ngan",
+        "label": "Khấn ngắn khi thắp hương",
+        "title": "Bài khấn ngắn ngày Tết Dương lịch",
+        "note": "Dùng khi chỉ thắp nén hương, không bày lễ. Khấn một lần tại ban thờ Gia tiên.",
         "text": [
           "Nam mô A Di Đà Phật! (3 lần)",
-          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
-          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
-          "Con kính lạy ngài Kim Niên Đương cai Thái tuế chí đức Tôn thần.",
-          "Con kính lạy ngài Bản cảnh Thành hoàng Chư vị Đại vương.",
-          "Con kính lạy ngài Đông Trù Tư mệnh Táo phủ Thần quân.",
-          "Con kính lạy ngài Bản gia Thổ địa Long mạch Tôn thần, Ngũ phương Tài thần cùng chư vị Tôn thần cai quản trong xứ này.",
-          "Tín chủ con là: …\nNgụ tại: …",
-          "Hôm nay là ngày 01 tháng 01 năm … (dương lịch), tức ngày … tháng … năm … (âm lịch).",
-          "Nhân dịp năm mới dương lịch, tín chủ con thành tâm sắm sửa hương hoa, lễ vật, trà quả, đốt nén tâm hương dâng lên trước án, kính mời chư vị Tôn thần giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.",
-          "Chúng con xin cảm tạ chư vị Tôn thần đã che chở cho gia đình chúng con một năm qua. Cúi xin chư vị phù hộ độ trì cho toàn gia chúng con năm mới mạnh khỏe, công việc hanh thông, làm ăn thuận lợi, tài lộc dồi dào, gia đạo an khang.",
-          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Con kính lạy chư vị Tôn thần, Thần linh, Thổ địa cai quản trong xứ này.",
+          "Con kính lạy Tổ tiên nội ngoại họ …",
+          "Tín chủ con là: …, ngụ tại: …",
+          "Hôm nay ngày 01 tháng 01 năm … là ngày đầu năm mới dương lịch, con thành tâm thắp nén hương thơm, kính cáo năm mới. Cảm tạ chư vị và Tổ tiên đã che chở gia đình con một năm qua; cúi xin phù hộ cho cả nhà năm mới bình an, mạnh khỏe, công việc thuận lợi.",
+          "Con kính lễ, cúi xin chứng giám.",
           "Nam mô A Di Đà Phật! (3 lần)"
         ]
       },
       {
-        "id": "gia-tien",
-        "label": "Thần linh, Thổ địa & Gia tiên",
-        "title": "Văn khấn Thần linh, Thổ địa và Gia tiên ngày Tết Dương lịch",
-        "note": "Dùng khi gia đình cúng chung một lần tại ban thờ Gia tiên, mời cả Thần linh, Thổ địa và Tổ tiên về chứng giám.",
+        "id": "co-le",
+        "label": "Khấn khi có lễ",
+        "title": "Văn khấn Tết Dương lịch khi có hoa, quả",
+        "note": "Dùng khi bày lễ đơn giản (hoa, quả, trà, rượu). Khấn chung Thần linh, Thổ địa và Gia tiên tại ban thờ Gia tiên.",
         "text": [
           "Nam mô A Di Đà Phật! (3 lần)",
           "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
-          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
-          "Con kính lạy ngài Đông Trù Tư mệnh Táo phủ Thần quân.",
-          "Con kính lạy các ngài Thần linh, Thổ địa cai quản trong xứ này.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần, ngài Bản gia Táo quân, các ngài Thần linh, Thổ địa cai quản trong xứ này.",
           "Con kính lạy Tổ tiên nội ngoại họ …",
           "Tín chủ con là: …\nNgụ tại: …",
           "Hôm nay là ngày 01 tháng 01 năm … (dương lịch), tức ngày … tháng … năm … (âm lịch).",
-          "Nhân dịp năm mới dương lịch, tín chủ con thành tâm sắm sửa hương hoa lễ vật, trà quả, đốt nén tâm hương dâng lên trước án.",
-          "Chúng con kính mời ngài Kim Niên Đương cai Thái tuế chí đức Tôn thần, ngài Bản cảnh Thành hoàng Chư vị Đại vương, ngài Bản xứ Thần linh Thổ địa, ngài Bản gia Táo quân, Ngũ phương, Long mạch, Tài thần, các cụ Tổ khảo, Tổ tỷ, chư vị Hương linh Gia tiên nội ngoại họ …",
-          "Chúng con xin cảm tạ các Ngài đã che chở cho gia đình chúng con một năm qua. Cúi xin các Ngài giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật, phù trì tín chủ chúng con năm mới toàn gia an lạc, người người mạnh khỏe, công việc hanh thông, lộc tài vượng tiến, gia đạo hưng long.",
+          "Nhân dịp năm mới dương lịch, tín chủ con thành tâm sắm lễ hương hoa, trà quả, dâng lên trước án. Kính mời chư vị Tôn thần và chư vị Hương linh Gia tiên giáng lâm chứng giám lòng thành.",
+          "Chúng con cảm tạ các Ngài đã che chở gia đình một năm qua; cúi xin phù hộ cho toàn gia năm mới bình an, mạnh khỏe, công việc hanh thông, gia đạo hòa thuận.",
           "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
           "Nam mô A Di Đà Phật! (3 lần)"
         ]
@@ -260,19 +251,19 @@
     "faq": [
       {
         "q": "Có bắt buộc phải cúng Tết Dương lịch không?",
-        "a": "Không. Tết cổ truyền của người Việt là Tết Nguyên Đán theo âm lịch. Cúng ngày 1/1 dương lịch là tùy tâm từng gia đình; không cúng cũng không phạm điều kiêng kỵ nào."
+        "a": "Không. Tết cổ truyền của người Việt là Tết Nguyên Đán theo âm lịch. Thắp hương ngày 1/1 là tùy tâm; không cúng cũng không phạm điều kiêng kỵ nào."
       },
       {
-        "q": "Cúng Tết Dương lịch vào giờ nào?",
-        "a": "Phổ biến nhất là sáng ngày 1/1, nên xong trước 12 giờ trưa. Một số gia đình thắp hương từ tối 31/12 để đón năm mới. Nếu muốn, có thể chọn một giờ hoàng đạo trong buổi sáng."
+        "q": "Chỉ thắp nén hương, không có lễ có được không?",
+        "a": "Được. Nhiều gia đình chỉ lau bàn thờ, thay nước và thắp nén hương ngày 1/1. Bạn dùng bài khấn ngắn ở trên là đủ."
       },
       {
         "q": "Ngày 1/1 trùng mùng 1 hoặc ngày Rằm âm lịch thì cúng thế nào?",
-        "a": "Chỉ cần làm một lễ. Bạn dùng bài khấn mùng 1 hoặc ngày Rằm như thường lệ và thêm lời cảm tạ năm cũ, cầu chúc năm mới dương lịch; không cần cúng hai lần trong ngày."
+        "a": "Chỉ làm một lễ. Dùng bài khấn mùng 1 hoặc ngày Rằm như thường lệ, thêm một câu cảm tạ năm cũ, cầu chúc năm mới; không cần cúng hai lần."
       },
       {
-        "q": "Cúng Tết Dương lịch có cần đốt vàng mã không?",
-        "a": "Không bắt buộc. Lễ ngày 1/1 thường đơn giản: hương, hoa, quả, nước. Nếu gia đình có dâng tiền vàng thì đợi hương cháy hết rồi mới hóa, và hóa ở nơi an toàn."
+        "q": "Tết Dương lịch có cần đốt vàng mã không?",
+        "a": "Không cần. Lễ ngày 1/1 chỉ cần hương, hoa, quả, nước là đủ."
       }
     ],
     "related": [
