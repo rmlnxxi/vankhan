@@ -279,6 +279,8 @@ function spotlights() {
     return '<section class="spot" aria-labelledby="sp-' + i + '" data-from="' + iso(from) + '" data-date="' + iso(x.s) + '"' + (i === active ? '' : ' hidden') + '>' + img +
       '<div class="spot-b"><p class="spot-k">Sắp đến · <span class="cd">' + (x.diff === 0 ? 'Hôm nay' : x.diff === 1 ? 'Ngày mai' : 'Còn ' + x.diff + ' ngày') + '</span></p>' +
       '<h2 id="sp-' + i + '">' + esc(x.e.name) + '</h2><p class="spot-w"><time datetime="' + iso(x.s) + '">' + when + '</time></p>' +
+      (p.prep ? '<h3 class="spot-h">Cần chuẩn bị</h3><ul class="spot-prep">' + p.prep.map((t) => '<li>' + md(t, '/') + '</li>').join('') + '</ul>' : '') +
+      (p.time ? '<p class="spot-t"><b>Giờ cúng:</b> ' + esc(p.time) + '</p>' : '') +
       '<a class="spot-main" href="' + prayerUrl(p) + '">' + esc(p.title) + ic('right') + '</a>' +
       (subs.length + gs.length ? '<ul class="spot-l">' + subs.concat(gs).map((a) => '<li><a href="' + articleUrl(a) + '" title="' + esc(a.title) + '">' + esc(a.short || a.title) + '</a></li>').join('') + '</ul>' : '') +
       '</div></section>';
