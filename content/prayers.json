@@ -459,6 +459,7 @@
     ],
     "related": [
       "ruoc-ong-ba",
+      "tat-nien-cong-ty",
       "giao-thua",
       "mung-1-tet",
       "hoa-vang"
@@ -1261,6 +1262,7 @@
       "mung-1",
       "ram",
       "nhap-trach",
+      "tat-nien-cong-ty",
       "khai-truong"
     ],
     "published": "2026-12-19",
@@ -1347,6 +1349,7 @@
     ],
     "related": [
       "than-tai",
+      "tat-nien-cong-ty",
       "nhap-trach",
       "dong-tho",
       "mung-1"
@@ -1372,6 +1375,98 @@
       "ratio": 0.75
     },
     "regional": "Tùy ngành nghề và địa phương, có nơi cúng chung Thần linh – Gia tiên, có nơi khấn riêng Thần Tài – Thổ Địa và cúng thêm chúng sinh trước cửa."
+  },
+  {
+    "slug": "tat-nien-cong-ty",
+    "category": "than-tai",
+    "title": "Văn khấn Tất niên công ty, cửa hàng",
+    "seoTitle": "Văn khấn Tất niên công ty, cửa hàng cuối năm",
+    "description": "Bài văn khấn Tất niên tại công ty, cửa hàng, văn phòng: tạ ơn Thần linh, Thổ địa, Thần Tài cuối năm, kèm ngày cúng, mâm lễ và những lưu ý khi cúng.",
+    "intro": "Trước khi nghỉ Tết, nhiều công ty, cửa hàng, văn phòng làm lễ cúng Tất niên để tạ ơn Thần linh, Thổ địa, Thần Tài nơi làm ăn đã phù hộ suốt một năm, đồng thời cầu năm mới buôn bán hanh thông.",
+    "meaningTitle": "Ý nghĩa lễ Tất niên ở công ty, cửa hàng",
+    "meaning": [
+      "Theo quan niệm dân gian, nơi kinh doanh cũng có Thần linh, Thổ địa cai quản và Thần Tài phù hộ tài lộc. Cuối năm, chủ cơ sở thắp hương báo cáo một năm làm ăn, cảm tạ các Ngài đã che chở cho công việc thuận lợi, người làm bình an.",
+      "Lễ Tất niên ở nơi làm ăn còn là dịp khép lại năm cũ: dọn dẹp, lau ban thờ, tổng kết công việc rồi cùng nhân viên dùng bữa tất niên. Khác với Tất niên ở nhà, lễ này khấn Thần linh nơi kinh doanh, không khấn mời Gia tiên."
+    ],
+    "occasion": "Những ngày cuối tháng Chạp, thường từ 23 đến 30 Tết; nhiều nơi cúng sớm hơn, trước ngày nhân viên nghỉ Tết",
+    "time": "Ban ngày, thường buổi sáng hoặc trước bữa tất niên của công ty để mọi người cùng dự; chọn giờ hoàng đạo nếu có thể.",
+    "offerings": "Hương, đèn hoặc nến, hoa tươi, mâm ngũ quả, trầu cau, rượu, trà, nước; vàng mã tùy nơi. Có thể thêm mâm mặn (gà luộc, xôi, giò…) để sau đó cùng nhân viên thụ lộc. Lễ ở nơi làm ăn thường gọn hơn ở nhà.",
+    "dateRule": null,
+    "variants": [
+      {
+        "id": "bai-khan",
+        "title": "Văn khấn Tất niên công ty, cửa hàng",
+        "note": "Chủ cơ sở (hoặc người được giao) đứng khấn trước ban Thần Tài – Thổ Địa hoặc nơi đặt mâm lễ. Khi hương cháy khoảng hai phần ba thì vái tạ, hóa vàng (nếu có) rồi thụ lộc.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy ngài Kim Niên Đương cai Thái tuế chí đức Tôn thần.",
+          "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, ngài Thần Tài, chư vị Tôn thần cai quản nơi này.",
+          "Tín chủ con là: …\nĐại diện công ty (cửa hàng): …\nĐịa chỉ tại: …",
+          "Hôm nay là ngày … tháng Chạp năm …, năm cũ sắp qua, năm mới sắp đến, tín chủ con cùng toàn thể anh chị em trong công ty (cửa hàng) thành tâm sắm sửa hương hoa, lễ vật, trà quả, dâng lên trước án, làm lễ Tất niên.",
+          "Chúng con kính tạ chư vị Tôn thần một năm qua đã che chở, phù hộ cho công việc làm ăn được thuận lợi, mọi người trong công ty (cửa hàng) được bình an.",
+          "Kính mời chư vị Tôn thần giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.",
+          "Trong những ngày nghỉ Tết, cúi xin chư vị Tôn thần trông coi nơi làm ăn được yên ổn. Sang năm mới, cúi xin phù hộ cho công ty (cửa hàng) buôn bán hanh thông, khách hàng tin tưởng, tài lộc dồi dào; mọi người mạnh khỏe, công việc thuận lợi.",
+          "Tín chủ con cũng kính mời các vị Tiền chủ, Hậu chủ và chư vị Hương linh nơi đây cùng về hưởng lễ.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Cúng Tất niên công ty vào ngày nào?",
+        "a": "Thường trong những ngày từ 23 đến 30 tháng Chạp. Nơi cho nhân viên nghỉ Tết sớm thì nên cúng trước ngày nghỉ để mọi người cùng dự; cửa hàng bán đến sát Tết có thể cúng vào ngày cuối cùng mở cửa."
+      },
+      {
+        "q": "Tất niên công ty có khấn mời Gia tiên không?",
+        "a": "Không. Ở nơi làm ăn chỉ khấn Thần linh, Thổ địa, Thần Tài và các vị Tiền chủ, Hậu chủ. Lễ mời ông bà về ăn Tết làm ở nhà, theo bài văn khấn Tất niên tại nhà."
+      },
+      {
+        "q": "Ai đứng khấn lễ Tất niên ở công ty?",
+        "a": "Chủ cửa hàng, giám đốc hoặc người đứng đầu đơn vị. Nếu người đó vắng, có thể giao cho người phụ trách, khi khấn vẫn nêu tên công ty (cửa hàng) và người chủ."
+      },
+      {
+        "q": "Đã cúng Tất niên ở nhà thì có cần cúng ở cửa hàng nữa không?",
+        "a": "Nên cúng cả hai nếu cửa hàng ở chỗ khác nhà, vì mỗi nơi có Thần linh cai quản riêng. Nếu cửa hàng ở ngay trong nhà, nhiều gia đình chỉ cần thắp hương ban Thần Tài – Thổ Địa trong ngày cúng Tất niên ở nhà."
+      }
+    ],
+    "related": [
+      "tat-nien",
+      "than-tai",
+      "khai-truong",
+      "ong-cong-ong-tao"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Lâm Đồng – Hướng dẫn cúng tất niên công ty",
+        "url": "https://baolamdong.vn/huong-dan-cung-tat-nien-cong-ty-mam-le-va-van-khan-chi-tiet-411179.html"
+      },
+      {
+        "name": "Người Quan Sát – Ngày, giờ đẹp cúng Tất niên tại cơ quan, cửa hàng",
+        "url": "https://nguoiquansat.vn/ngay-gio-dep-de-cung-tat-nien-tai-co-quan-cua-hang-113114.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Ban thờ Thần Tài, Thổ Địa bày hoa quả trong một cửa hàng",
+      "caption": "Ban thờ Thần Tài – Thổ Địa trong một tiệm làm đẹp.",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:B%C3%A0n_th%E1%BB%9D_%C3%B4ng_T%C3%A0i_%C3%B4ng_%C4%90%E1%BB%8Ba_%E1%BB%9F_ti%E1%BB%87m,_ng11th9n2022_(188).jpg",
+      "ratio": 0.75
+    },
+    "regional": "Tùy ngành nghề và địa phương, có nơi cúng thêm lễ chúng sinh trước cửa, có nơi chỉ thắp hương ban Thần Tài – Thổ Địa với mâm ngũ quả; mâm mặn hay chay tùy chủ cơ sở.",
+    "buy": [
+      "ban-tho-than-tai",
+      "huong-sach"
+    ]
   },
   {
     "slug": "ram-thang-7",
