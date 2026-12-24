@@ -51,6 +51,9 @@ export function eventsOn(s, l) {
   EVENTS.solar.forEach((e) => {
     if (e.day === s.d && e.month === s.m) out.push(e);
   });
+  (EVENTS.tiet || []).forEach((e) => {
+    if (LC.tietStart && LC.tietStart(LC.jdFromDate(s.d, s.m, s.y), e.tiet)) out.push(e);
+  });
   return out;
 }
 
@@ -75,6 +78,7 @@ export function occursOn(rule, jd) {
   if (rule.type === 'monthly') return l.day === rule.day;
   if (rule.type === 'solar') return s.d === rule.day && s.m === rule.month;
   if (rule.type === 'yearly') return !l.leap && l.day === rule.day && l.month === rule.month;
+  if (rule.type === 'tiet') return !!LC.tietStart && LC.tietStart(jd, rule.tiet);
   if (rule.type === 'new-year-eve') {
     const n = LC.jdToDate(jd + 1);
     const ln = LC.solar2lunar(n.d, n.m, n.y);

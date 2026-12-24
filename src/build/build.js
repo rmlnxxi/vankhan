@@ -108,7 +108,7 @@ function check(cond, msg) { if (!cond) warnings.push(msg); }
     check(g.description.length <= 160, articleUrl(g) + ': description dài ' + g.description.length);
     check((g.seoTitle + ' | Văn Khấn').length <= 70, articleUrl(g) + ': title dài ' + (g.seoTitle + ' | Văn Khấn').length);
   });
-  EVENTS.lunar.concat([EVENTS.newYearEve], EVENTS.solar).forEach((e) => { if (e.prayer) check(prayer(e.prayer), 'Ngày lễ ' + e.name + ': bài khấn không tồn tại ' + e.prayer); });
+  EVENTS.lunar.concat([EVENTS.newYearEve], EVENTS.solar, EVENTS.tiet || []).forEach((e) => { if (e.prayer) check(prayer(e.prayer), 'Ngày lễ ' + e.name + ': bài khấn không tồn tại ' + e.prayer); });
 })();
 
 /* ---------------- Assets ---------------- */
@@ -250,6 +250,14 @@ function nextDates(rule) {
     }
     return { title: rule.title || rule.label + ' các năm tới', rows };
   }
+  if (rule.type === 'tiet') {
+    for (let y = TODAY.y; y < TODAY.y + 6 && rows.length < 3; y++) {
+      const s = LC.tietDate(rule.tiet, y); if (!s) continue;
+      const l = LC.solar2lunar(s.d, s.m, s.y);
+      if (LC.jdFromDate(s.d, s.m, s.y) >= TODAY_JD) rows.push(solarRow(s, rule.label + ' ' + y + ' (âm lịch ' + l.day + ' ' + LC.lunarMonthName(l.month, l.leap) + ')'));
+    }
+    return { title: rule.label + ' các năm tới là ngày nào?', rows };
+  }
   const ly0 = LC.solar2lunar(TODAY.d, TODAY.m, TODAY.y).year;
   for (let ly = ly0; ly < ly0 + 6 && rows.length < 3; ly++) {
     let s, label;
@@ -268,6 +276,7 @@ function occursOn(rule, jd) {
   if (rule.type === 'solar') return s.d === rule.day && s.m === rule.month;
   if (rule.type === 'yearly') return !l.leap && l.day === rule.day && l.month === rule.month;
   if (rule.type === 'new-year-eve') { const n = LC.jdToDate(jd + 1), ln = LC.solar2lunar(n.d, n.m, n.y); return ln.day === 1 && ln.month === 1 && !ln.leap; }
+  if (rule.type === 'tiet') return LC.tietStart(jd, rule.tiet);
   return false;
 }
 function seasonFor(p) {
@@ -364,6 +373,7 @@ function eventsOn(s, l) {
   EVENTS.lunar.forEach((e) => { if (!l.leap && e.day === l.day && e.month === l.month) out.push(Object.assign({ lunar: true }, e)); });
   if (l.month === 12 && !l.leap && l.day === LC.lunarMonthLength(l)) out.push(Object.assign({ lunar: true }, EVENTS.newYearEve));
   EVENTS.solar.forEach((e) => { if (e.day === s.d && e.month === s.m) out.push(e); });
+  (EVENTS.tiet || []).forEach((e) => { if (LC.tietStart(LC.jdFromDate(s.d, s.m, s.y), e.tiet)) out.push(e); });
   return out;
 }
 function upcomingEvents(days, max) {
@@ -594,6 +604,7 @@ add('/lich-am/', layout({ path: '/lich-am/', title: 'Lịch âm hôm nay – Xem
     const rows = EVENTS.lunar.map((e) => ({ e, s: LC.lunar2solar(e.day, e.month, ly, 0), lunar: e.day + '/' + e.month }));
     const tet = LC.lunar2solar(1, 1, ly + 1, 0), eve = LC.jdToDate(LC.jdFromDate(tet.d, tet.m, tet.y) - 1), el = LC.solar2lunar(eve.d, eve.m, eve.y);
     rows.push({ e: EVENTS.newYearEve, s: eve, lunar: el.day + '/12' });
+    (EVENTS.tiet || []).forEach((e) => { const s = LC.tietDate(e.tiet, ly), tl = s && LC.solar2lunar(s.d, s.m, s.y); if (s) rows.push({ e, s, lunar: tl.day + '/' + tl.month + (tl.leap ? ' nhuận' : '') }); });
     rows.sort((a, b) => LC.jdFromDate(a.s.d, a.s.m, a.s.y) - LC.jdFromDate(b.s.d, b.s.m, b.s.y));
     return '<section class="section" aria-labelledby="y' + ly + '"><h2 id="y' + ly + '">Ngày lễ âm lịch năm ' + LC.canChiYear(ly) + ' (' + ly + ')</h2><div class="tbl-wrap"><table class="dtable"><thead><tr><th scope="col">Ngày lễ</th><th scope="col">Âm lịch</th><th scope="col">Dương lịch</th><th scope="col">Bài khấn</th></tr></thead><tbody>' +
       rows.map((r) => { const jd = LC.jdFromDate(r.s.d, r.s.m, r.s.y); return '<tr><th scope="row">' + esc(r.e.name) + '</th><td>' + r.lunar + '</td><td><time datetime="' + iso(r.s) + '">' + LC.WEEKDAYS[LC.weekday(jd)] + ', ' + vnDate(r.s) + '</time></td><td>' + (r.e.prayer ? '<a href="' + prayerUrl(prayer(r.e.prayer)) + '">Xem</a>' : '–') + '</td></tr>'; }).join('') + '</tbody></table></div></section>';

@@ -1032,6 +1032,102 @@
     "seasonTitle": "Văn khấn Rằm tháng Giêng {y}"
   },
   {
+    "slug": "tet-han-thuc",
+    "category": "le-tet",
+    "title": "Văn khấn Tết Hàn thực (mùng 3 tháng 3)",
+    "seoTitle": "Văn khấn Tết Hàn thực mùng 3/3, cúng bánh trôi bánh chay",
+    "description": "Văn khấn Tết Hàn thực mùng 3 tháng 3 âm lịch: khấn Thần linh và Gia tiên khi dâng bánh trôi, bánh chay, kèm ý nghĩa, mâm cúng và giờ cúng.",
+    "intro": "Mùng 3 tháng 3 âm lịch là Tết Hàn thực, người Việt quen gọi là Tết bánh trôi bánh chay. Nhiều gia đình nặn bánh trôi, bánh chay dâng lên ban thờ Thần linh, Gia tiên rồi cả nhà cùng thưởng thức.",
+    "meaningTitle": "Ý nghĩa Tết Hàn thực",
+    "meaning": [
+      "Hàn thực nghĩa là “ăn đồ nguội”, có gốc từ tích Giới Tử Thôi bên Trung Quốc: người xưa kiêng đổi lửa, ăn đồ nguội để tưởng nhớ một bề tôi trung nghĩa. Khi vào Việt Nam, ngày này mang ý nghĩa riêng, gắn với chiếc bánh trôi, bánh chay làm từ gạo nếp và lòng nhớ ơn Tổ tiên.",
+      "Bánh trôi nhân đường tượng trưng cho sự ngọt ngào, đủ đầy; bánh chay không nhân, chan nước đường, tượng trưng cho sự thanh khiết. Dâng bánh lên ban thờ là cách con cháu báo với Tổ tiên những ngày cuối xuân, cầu gia đình êm ấm, mọi việc trôi chảy."
+    ],
+    "occasion": "Mùng 3 tháng 3 âm lịch",
+    "time": "Buổi sáng ngày mùng 3 tháng 3 âm lịch; không cần xem giờ, làm bánh xong thì dâng cúng.",
+    "offerings": "Bánh trôi, bánh chay (thường 3 hoặc 5 đĩa, bát, mỗi đĩa số viên lẻ), hương, hoa tươi, quả, trầu cau, nước. Không bắt buộc mâm mặn.",
+    "dateRule": {
+      "type": "yearly",
+      "day": 3,
+      "month": 3,
+      "label": "Tết Hàn thực"
+    },
+    "variants": [
+      {
+        "id": "bai-khan",
+        "title": "Văn khấn Tết Hàn thực: Thần linh và Gia tiên",
+        "note": "Đặt bánh trôi, bánh chay lên ban thờ, thắp hương rồi khấn. Nhà có ban Thần linh riêng thì khấn Thần linh trước.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, ngài Bản gia Táo quân cùng chư vị Tôn thần.",
+          "Con kính lạy các cụ Tổ khảo, Tổ tỷ, chư vị Hương linh Gia tiên nội ngoại họ …",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày mùng 3 tháng 3 năm …, nhân tiết Hàn thực, tín chủ con thành tâm làm bánh trôi, bánh chay, sắm sửa hương hoa, trà quả, dâng lên trước án.",
+          "Kính mời chư vị Tôn thần, các cụ Tổ khảo, Tổ tỷ, chư vị Hương linh Gia tiên nội ngoại giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.",
+          "Cúi xin chư vị phù hộ độ trì cho toàn gia chúng con mạnh khỏe, bình an, gia đạo êm ấm, mọi việc trôi chảy, hanh thông.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Tết Hàn thực có bắt buộc phải cúng không?",
+        "a": "Không bắt buộc. Đây là dịp nhỏ trong năm; nhiều nhà chỉ nặn bánh trôi, bánh chay dâng lên ban thờ và thắp nén hương, không cần mâm cỗ."
+      },
+      {
+        "q": "Không tự làm bánh thì mua bánh cúng được không?",
+        "a": "Được. Ngày này chợ, hàng bánh đều bán bánh trôi, bánh chay; mua về bày đĩa sạch, số viên lẻ là được. Quan trọng là lòng thành."
+      },
+      {
+        "q": "Tết Hàn thực có phải kiêng nấu nướng, ăn đồ nguội không?",
+        "a": "Ở Việt Nam hầu như không còn giữ tục kiêng đỏ lửa. Người ta vẫn nấu bánh bình thường; tên “Hàn thực” chỉ còn nhắc lại nguồn gốc của ngày này."
+      }
+    ],
+    "related": [
+      "doan-ngo",
+      "ram",
+      "mung-1",
+      "thanh-minh"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "VOV – Vì sao cúng bánh trôi, bánh chay trong Tết Hàn thực?",
+        "url": "https://vov.vn/doi-song/vi-sao-cung-banh-troi-banh-chay-trong-tet-han-thuc-post1188427.vov"
+      },
+      {
+        "name": "Tạp chí Công Thương – Ý nghĩa khác biệt ngày Tết Hàn thực Việt Nam",
+        "url": "https://tapchicongthuong.vn/y-nghia-khac-biet-ngay-tet-han-thuc-viet-nam-80280.htm"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Đĩa viên nếp trôi nước rắc vừng",
+      "caption": "Viên nếp trôi nước rắc vừng, giống bánh trôi dâng cúng ngày Tết Hàn thực.",
+      "author": "BYTE RIDER",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Glutinous_rice_balls_in_syrup.jpg",
+      "ratio": 0.75
+    },
+    "regional": "Tết bánh trôi bánh chay phổ biến nhất ở miền Bắc; miền Trung, miền Nam ít làm hơn, có nơi thay bằng chè trôi nước.",
+    "prep": [
+      "Bột nếp, đường phên (đường thẻ) làm nhân bánh trôi; đậu xanh làm nhân bánh chay; vừng rang rắc lên trên.",
+      "Bày 3 hoặc 5 đĩa bánh trôi, 3 hoặc 5 bát bánh chay, mỗi đĩa số viên lẻ.",
+      "Hương, hoa tươi, quả, nước. {mua:huong-sach}"
+    ],
+    "buy": [
+      "huong-sach"
+    ],
+    "seasonTitle": "Văn khấn Tết Hàn thực {y}"
+  },
+  {
     "slug": "cung-sao-giai-han",
     "category": "le-tet",
     "title": "Văn khấn cúng sao giải hạn đầu năm",
@@ -1200,6 +1296,7 @@
     ],
     "related": [
       "ram",
+      "tet-han-thuc",
       "mung-1",
       "trung-thu",
       "ram-thang-gieng"
@@ -1617,6 +1714,42 @@
           "Cúi xin Tổ tiên phù hộ độ trì cho con cháu được mạnh khỏe bình an, gia đạo hưng thịnh, mọi việc tốt lành.",
           "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
           "Nam mô A Di Đà Phật! (3 lần)"
+        ],
+        "label": "Gia tiên"
+      },
+      {
+        "id": "than-linh",
+        "label": "Thần linh",
+        "title": "Văn khấn Thần linh, Thổ địa Rằm tháng Bảy",
+        "note": "Khấn trước bài Gia tiên, tại ban Thần linh (Thổ công) hoặc ngay ban thờ chính nếu nhà không có ban riêng.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con lạy chín phương Trời, mười phương Chư Phật, Chư Phật mười phương.",
+          "Con kính lạy Hoàng thiên Hậu thổ chư vị Tôn thần.",
+          "Con kính lạy ngài Bản cảnh Thành hoàng, ngài Bản xứ Thổ địa, ngài Bản gia Táo quân cùng chư vị Tôn thần.",
+          "Tín chủ con là: …\nNgụ tại: …",
+          "Hôm nay là ngày Rằm tháng Bảy năm …, gặp tiết Trung nguyên, ngày Địa quan xá tội, tín chủ con thành tâm sắm sửa hương hoa, lễ vật, trà quả, dâng lên trước án.",
+          "Kính mời chư vị Tôn thần giáng lâm trước án, chứng giám lòng thành, thụ hưởng lễ vật.",
+          "Cúi xin chư vị Tôn thần phù hộ độ trì cho toàn gia chúng con mạnh khỏe, bình an, gia đạo hưng thịnh, công việc hanh thông.",
+          "Chúng con lễ bạc tâm thành, trước án kính lễ, cúi xin được phù hộ độ trì.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      },
+      {
+        "id": "le-phat",
+        "label": "Lễ Phật",
+        "title": "Văn khấn lễ Phật tại nhà Rằm tháng Bảy",
+        "note": "Dành cho nhà có ban thờ Phật: dâng lễ chay và khấn trước tiên, rồi mới khấn Thần linh, Gia tiên.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Nam mô mười phương thường trụ Tam Bảo: Phật bảo, Pháp bảo, Tăng bảo.",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Quán Thế Âm Bồ Tát, Đức Đại hiếu Mục Kiền Liên Tôn giả cùng chư Phật, chư Bồ Tát mười phương.",
+          "Đệ tử con là: …\nNgụ tại: …",
+          "Hôm nay là ngày Rằm tháng Bảy năm …, nhân mùa Vu Lan báo hiếu, đệ tử con thành tâm sắm hương hoa, quả tươi, lễ chay, dâng lên trước ban thờ Phật.",
+          "Đệ tử con nguyện noi gương Tôn giả Mục Kiền Liên, giữ lòng hiếu thảo với cha mẹ, ông bà; làm lành lánh dữ, hồi hướng công đức cho Tổ tiên nội ngoại và các vong linh được siêu thoát.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi gia hộ cho cha mẹ còn sống được mạnh khỏe, sống lâu; cha mẹ, ông bà đã khuất được an lạc nơi cõi Phật; gia đình đệ tử con được bình an.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
         ]
       }
     ],
@@ -1632,11 +1765,12 @@
     ],
     "related": [
       "cung-chung-sinh",
+      "vu-lan",
       "ram",
       "ngay-gio"
     ],
     "published": "2026-12-19",
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "sources": [
       {
         "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
@@ -1662,6 +1796,122 @@
       "huong-sach"
     ],
     "seasonTitle": "Văn khấn Rằm tháng Bảy {y}"
+  },
+  {
+    "slug": "vu-lan",
+    "category": "ram-thang-7",
+    "title": "Văn khấn lễ Vu Lan báo hiếu tại chùa",
+    "seoTitle": "Văn khấn lễ Vu Lan báo hiếu tại chùa, cầu siêu cha mẹ",
+    "description": "Văn khấn lễ Vu Lan tại chùa: cầu an cho cha mẹ còn sống và cầu siêu cho cha mẹ, ông bà đã khuất, kèm ý nghĩa Vu Lan, bông hồng cài áo và lễ vật.",
+    "intro": "Rằm tháng Bảy là mùa Vu Lan báo hiếu. Ngoài cúng Gia tiên ở nhà, nhiều người lên chùa dự lễ Vu Lan, cài bông hồng lên áo, dâng hương cầu cho cha mẹ còn sống được mạnh khỏe và cha mẹ, ông bà đã khuất được siêu thoát.",
+    "meaningTitle": "Ý nghĩa lễ Vu Lan",
+    "meaning": [
+      "Lễ Vu Lan bắt nguồn từ kinh Vu Lan Bồn của nhà Phật: Tôn giả Mục Kiền Liên thấy mẹ chịu khổ nơi cõi ngạ quỷ, được Đức Phật chỉ dạy nhân ngày chư tăng mãn hạ an cư (Rằm tháng Bảy) cúng dường mười phương tăng để nhờ công đức đó cứu mẹ. Từ đó Vu Lan trở thành ngày báo hiếu cha mẹ hiện tiền và cha mẹ nhiều đời.",
+      "Ở Việt Nam, lễ Vu Lan gắn với tục bông hồng cài áo: người còn mẹ cài bông hồng đỏ, người mẹ đã khuất cài bông hồng trắng, theo ý tưởng trong bài viết “Bông hồng cài áo” của Thiền sư Thích Nhất Hạnh. Lễ ở chùa là lễ chay, quan trọng nhất là lòng hiếu thảo và việc làm tốt cho cha mẹ ngay khi còn sống."
+    ],
+    "occasion": "Rằm tháng 7 âm lịch; nhiều chùa tổ chức lễ Vu Lan trong suốt tháng 7",
+    "time": "Ban ngày, theo giờ khóa lễ Vu Lan của chùa; nên hỏi trước lịch tụng kinh, cài hoa.",
+    "offerings": "Lễ chay: hương, hoa tươi (thường là hoa sen, hoa hồng), quả tươi, oản, bánh kẹo. Không mang lễ mặn, vàng mã lên chùa. Công đức tùy tâm.",
+    "dateRule": {
+      "type": "yearly",
+      "day": 15,
+      "month": 7,
+      "label": "Lễ Vu Lan (Rằm tháng Bảy)"
+    },
+    "variants": [
+      {
+        "id": "cau-an",
+        "label": "Cha mẹ còn sống",
+        "title": "Văn khấn Vu Lan cầu an cho cha mẹ",
+        "note": "Khấn trước ban Tam Bảo sau khi đặt lễ, thắp hương; đọc nhỏ, đủ mình nghe.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Nam mô mười phương thường trụ Tam Bảo: Phật bảo, Pháp bảo, Tăng bảo.",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Dược Sư Lưu Ly Quang Vương Phật, Đức Đại hiếu Mục Kiền Liên Tôn giả cùng chư Phật, chư Bồ Tát, chư Hiền Thánh Tăng.",
+          "Đệ tử con là: …\nNgụ tại: …\nCha con là: … sinh năm …\nMẹ con là: … sinh năm …",
+          "Hôm nay là ngày … tháng Bảy năm …, nhân mùa Vu Lan báo hiếu, đệ tử con thành tâm đến chùa …, kính dâng hương hoa, lễ chay lên trước Tam Bảo.",
+          "Đệ tử con nhớ ơn sinh thành dưỡng dục của cha mẹ, nguyện noi gương Tôn giả Mục Kiền Liên, sống hiếu thảo, chăm sóc cha mẹ, làm lành lánh dữ để cha mẹ vui lòng.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi gia hộ cho cha mẹ đệ tử con thân tâm an lạc, mạnh khỏe, sống lâu; gia đình đệ tử con hòa thuận, bình an.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      },
+      {
+        "id": "cau-sieu",
+        "label": "Cầu siêu",
+        "title": "Văn khấn Vu Lan cầu siêu cho cha mẹ, ông bà đã khuất",
+        "note": "Nhiều chùa nhận ghi tên người đã khuất vào sớ cầu siêu mùa Vu Lan; hỏi nhà chùa để ghi họ tên, năm mất.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Nam mô mười phương thường trụ Tam Bảo: Phật bảo, Pháp bảo, Tăng bảo.",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Tiếp dẫn Đạo sư A Di Đà Phật, Đức Địa Tạng Vương Bồ Tát, Đức Đại hiếu Mục Kiền Liên Tôn giả cùng chư Phật, chư Bồ Tát, chư Hiền Thánh Tăng.",
+          "Đệ tử con là: …\nNgụ tại: …",
+          "Hôm nay là ngày … tháng Bảy năm …, nhân mùa Vu Lan báo hiếu, đệ tử con thành tâm đến chùa …, kính dâng hương hoa, lễ chay lên trước Tam Bảo, cầu siêu cho hương linh … (họ tên, quan hệ: cha, mẹ, ông, bà…), mất ngày … năm …",
+          "Đệ tử con nguyện đem công đức tụng kinh, lễ Phật, làm việc thiện trong mùa Vu Lan hồi hướng cho hương linh, cùng Tổ tiên nội ngoại nhiều đời.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi tiếp độ cho hương linh được nhẹ nhàng siêu thoát, vãng sinh về cõi an lành; phù hộ cho con cháu bình an, sống hiếu thuận.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Bông hồng cài áo mùa Vu Lan có ý nghĩa gì?",
+        "a": "Người còn mẹ cài bông hồng đỏ để nhắc mình biết quý những ngày mẹ còn bên cạnh; người mẹ đã khuất cài bông hồng trắng để tưởng nhớ. Tục này phổ biến từ bài viết “Bông hồng cài áo” của Thiền sư Thích Nhất Hạnh (1962)."
+      },
+      {
+        "q": "Lễ Vu Lan ở chùa khác cúng Rằm tháng Bảy ở nhà thế nào?",
+        "a": "Lễ ở chùa là lễ Phật, lễ chay, cầu an và cầu siêu cho cha mẹ, ông bà. Ở nhà, gia đình cúng Thần linh, Gia tiên (có thể mặn) và cúng chúng sinh ngoài trời. Nhiều nhà làm cả hai: lên chùa dự lễ Vu Lan, về nhà cúng Rằm."
+      },
+      {
+        "q": "Có phải đúng Rằm mới đi lễ Vu Lan được không?",
+        "a": "Không. Nhiều chùa tổ chức lễ Vu Lan vào một ngày trong tháng 7, có nơi kéo dài cả tháng; đi ngày nào thuận tiện cũng được, nên hỏi lịch của chùa."
+      },
+      {
+        "q": "Báo hiếu mùa Vu Lan ngoài lễ chùa còn làm gì?",
+        "a": "Theo lời dạy của nhà Phật, báo hiếu quan trọng nhất là chăm sóc, làm cha mẹ vui lòng khi còn sống; với người đã khuất là làm việc thiện, ăn chay, phóng sinh, hồi hướng công đức."
+      }
+    ],
+    "related": [
+      "ram-thang-7",
+      "cung-chung-sinh",
+      "le-chua",
+      "cau-an-dau-nam"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "VnExpress – Nguồn gốc lễ Vu Lan",
+        "url": "https://vnexpress.net/nguon-goc-le-vu-lan-2307239.html"
+      },
+      {
+        "name": "VOV – Hoa hồng đỏ, hoa hồng trắng trong Vu Lan có ý nghĩa gì?",
+        "url": "https://vov.vn/doi-song/hoa-hong-do-hoa-hong-trang-trong-vu-lan-co-y-nghia-gi-post1326326.vov"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Sân chùa treo cờ Phật giáo và đèn lồng mùa Vu Lan",
+      "caption": "Chùa treo cờ, đèn lồng mùa Vu Lan.",
+      "author": "Vuong Tri Binh",
+      "page": "https://commons.wikimedia.org/wiki/File:Vu_Lan_Thang_Hoi_PL_2559_Buddhist_temple_in_2015_01.jpg",
+      "ratio": 0.75,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "regional": "Lễ Vu Lan ở mỗi chùa một khác: có chùa làm lễ cài hoa, có chùa tụng kinh Vu Lan, kinh Địa Tạng suốt tháng 7; nên làm theo hướng dẫn của chùa.",
+    "prep": [
+      "Hỏi chùa lịch lễ Vu Lan và cách ghi sớ cầu siêu (họ tên, năm mất người đã khuất).",
+      "Lễ chay: hương, hoa sen hoặc hoa hồng, quả tươi, oản. {mua:huong-sach}",
+      "Ăn mặc kín đáo; xem thêm [đi lễ chùa cần tránh gì](/hoi-dap/di-le-chua-dau-nam/)."
+    ],
+    "buy": [
+      "huong-sach"
+    ],
+    "seasonTitle": "Văn khấn lễ Vu Lan {y}"
   },
   {
     "slug": "cung-chung-sinh",
@@ -1703,6 +1953,7 @@
     "faq": [],
     "related": [
       "ram-thang-7",
+      "vu-lan",
       "ram",
       "ngay-gio"
     ],
@@ -1799,13 +2050,17 @@
     "intro": "Tết Thanh minh là dịp con cháu ra thăm, sửa sang mộ phần Tổ tiên (tảo mộ). Khi tảo mộ, thường khấn hai bài: khấn Thần linh, Thổ địa nơi nghĩa trang trước, rồi khấn Gia tiên tại mộ.",
     "meaningTitle": "Ý nghĩa Tết Thanh minh và tục tảo mộ",
     "meaning": [
-      "Thanh minh nghĩa là “trời trong sáng”, là một trong 24 tiết khí, thường rơi vào khoảng ngày 4–5/4 dương lịch (tháng Ba âm lịch). Từ xa xưa, người Việt có tục tảo mộ vào dịp này: cắt cỏ, đắp lại đất, dọn dẹp mộ phần ông bà, cha mẹ, như câu thơ “Thanh minh trong tiết tháng Ba, lễ là tảo mộ, hội là đạp thanh”.",
+      "Thanh minh nghĩa là “trời trong sáng”, là một trong 24 tiết khí, thường rơi vào khoảng ngày 4–5/4 dương lịch (khoảng tháng Hai, tháng Ba âm lịch). Từ xa xưa, người Việt có tục tảo mộ vào dịp này: cắt cỏ, đắp lại đất, dọn dẹp mộ phần ông bà, cha mẹ, như câu thơ “Thanh minh trong tiết tháng Ba, lễ là tảo mộ, hội là đạp thanh”.",
       "Thắp hương khi tảo mộ là cách con cháu báo với Thần linh nơi đất mộ và vong linh người đã khuất rằng gia đình đến thăm viếng, xin phép sửa sang phần mộ. Đây là dịp thể hiện lòng hiếu thảo, nhắc nhở các thế hệ nhớ về cội nguồn."
     ],
-    "occasion": "Tiết Thanh minh, khoảng 4–5/4 dương lịch (tháng Ba âm lịch)",
+    "occasion": "Tiết Thanh minh, bắt đầu ngày 4 hoặc 5/4 dương lịch (khoảng cuối tháng Hai, đầu tháng Ba âm lịch); tảo mộ trong khoảng 15 ngày của tiết",
     "time": "Trong khoảng tiết Thanh minh (kéo dài khoảng 15 ngày), nên đi vào ban ngày, tốt nhất buổi sáng; tránh đi tảo mộ lúc chiều tối.",
     "offerings": "Hương, hoa tươi, nến, trầu cau, rượu, nước, quả tươi, bánh kẹo; có thể thêm xôi, gà luộc, vàng mã tùy gia đình. Thêm một mâm lễ nhỏ cho Thần linh, Thổ địa nơi nghĩa trang.",
-    "dateRule": null,
+    "dateRule": {
+      "type": "tiet",
+      "tiet": "Thanh minh",
+      "label": "Tiết Thanh minh"
+    },
     "variants": [
       {
         "id": "tho-than",
@@ -1859,6 +2114,7 @@
     "related": [
       "tao-mo-cuoi-nam",
       "ngay-gio",
+      "tet-han-thuc",
       "cung-100-ngay",
       "ram-thang-7"
     ],
@@ -1872,7 +2128,7 @@
       }
     ],
     "published": "2026-12-19",
-    "updated": "2026-12-19",
+    "updated": "2026-12-24",
     "image": {
       "alt": "Thắp hương trước phần mộ tại nghĩa trang",
       "caption": "Thắp hương, sửa sang phần mộ ông bà tại nghĩa trang.",
@@ -1882,7 +2138,17 @@
       "page": "https://commons.wikimedia.org/wiki/File:T%E1%BA%A3o_m%E1%BB%99_%C3%94ng_%E1%BB%9F_ngh%C4%A9a_trang_C%E1%BB%A7_Chi,_ng2th7n2022_(1).jpg",
       "ratio": 0.75
     },
-    "regional": "Miền Bắc thường tảo mộ quanh tiết Thanh minh tháng Ba; miền Nam nhiều nơi tảo mộ vào tháng Chạp trước Tết."
+    "regional": "Miền Bắc thường tảo mộ quanh tiết Thanh minh tháng Ba; miền Nam nhiều nơi tảo mộ vào tháng Chạp trước Tết.",
+    "seasonTitle": "Văn khấn Thanh minh, tảo mộ {y}",
+    "prep": [
+      "Hẹn ngày cả nhà cùng đi; mang dao, cuốc nhỏ, chổi, khăn lau để dọn cỏ, lau bia.",
+      "Lễ tại mộ: hương, hoa tươi, nến, quả, trầu cau, rượu, nước; vàng mã tùy nơi. {mua:huong-sach}",
+      "Sắm thêm một lễ nhỏ để khấn Thần linh, Thổ địa nơi nghĩa trang trước.",
+      "Xem thêm [tảo mộ Thanh minh kiêng gì](/hoi-dap/tao-mo-thanh-minh/)."
+    ],
+    "buy": [
+      "huong-sach"
+    ]
   },
   {
     "slug": "tao-mo-cuoi-nam",
@@ -1944,7 +2210,7 @@
       },
       {
         "q": "Tạ mộ cuối năm và tảo mộ Thanh minh khác nhau thế nào?",
-        "a": "Cả hai đều là dịp thăm, sửa sang mộ phần. Tảo mộ Thanh minh làm vào tiết Thanh minh tháng Ba âm lịch (khoảng đầu tháng 4 dương lịch); tạ mộ cuối năm làm vào tháng Chạp và có thêm lời mời ông bà về ăn Tết."
+        "a": "Cả hai đều là dịp thăm, sửa sang mộ phần. Tảo mộ Thanh minh làm vào tiết Thanh minh (khoảng đầu tháng 4 dương lịch); tạ mộ cuối năm làm vào tháng Chạp và có thêm lời mời ông bà về ăn Tết."
       },
       {
         "q": "Ở xa, không về quê tạ mộ được thì làm thế nào?",

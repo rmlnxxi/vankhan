@@ -119,6 +119,10 @@
   /** Sao trực nhật: {name, good} */
   function dayStar(jd, lm) { var t = THAN[(dayChi(jd) - ((lm - 1) % 6) * 2 + 12) % 12]; return { name: t[0], good: t[1] === 1 }; }
   function tietKhi(jd) { return TIET_KHI[INT(sunLongitude(jd + 0.5 - TZ / 24) / PI * 12) % 24]; }
+  /** Ngày jd có phải ngày đầu tiên của tiết khí `name` (vd. 'Thanh minh') không */
+  function tietStart(jd, name) { return tietKhi(jd) === name && tietKhi(jd - 1) !== name; }
+  /** Ngày dương lịch bắt đầu tiết khí `name` trong năm dương lịch y: {d, m, y} hoặc null */
+  function tietDate(name, y) { for (var jd = jdFromDate(1, 1, y), e = jdFromDate(31, 12, y); jd <= e; jd++) if (tietStart(jd, name)) return jdToDate(jd); return null; }
   function hourRange(i) { return pad((i * 2 + 23) % 24) + 'h–' + pad((i * 2 + 1) % 24) + 'h'; }
   /** Giờ hoàng đạo/hắc đạo: {good:[chiIdx], bad:[chiIdx]} */
   function hours(jd) { return hoursByChi(dayChi(jd)); }
@@ -155,7 +159,7 @@
     lunarMonthLength: lunarMonthLength, weekday: weekday, canChiDay: canChiDay, canChiMonth: canChiMonth,
     canChiYear: canChiYear, dayStar: dayStar, tietKhi: tietKhi, hours: hours, hoursByChi: hoursByChi, hourRange: hourRange,
     hourIndex: hourIndex, lunarMonthName: lunarMonthName, directions: directions, clash: clash, dayChi: dayChi,
-    pad: pad, saoChieuMenh: saoChieuMenh, SAO: SAO, CAN: CAN, CHI: CHI, WEEKDAYS: WEEKDAYS, LUNAR_MONTHS: LUNAR_MONTHS
+    pad: pad, tietStart: tietStart, tietDate: tietDate, saoChieuMenh: saoChieuMenh, SAO: SAO, CAN: CAN, CHI: CHI, WEEKDAYS: WEEKDAYS, LUNAR_MONTHS: LUNAR_MONTHS
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.LunarCalendar = api;
 })(this);

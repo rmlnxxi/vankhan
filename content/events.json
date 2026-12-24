@@ -38,7 +38,9 @@
   {
    "day": 3,
    "month": 3,
-   "name": "Tết Hàn Thực"
+   "name": "Tết Hàn Thực",
+   "prayer": "tet-han-thuc",
+   "lead": 5
   },
   {
    "day": 10,
@@ -131,5 +133,13 @@
  "seoLead": {
   "monthly": 1,
   "other": 7
- }
+ },
+ "tiet": [
+  {
+   "tiet": "Thanh minh",
+   "name": "Tiết Thanh minh – tảo mộ",
+   "prayer": "thanh-minh",
+   "lead": 10
+  }
+ ]
 }

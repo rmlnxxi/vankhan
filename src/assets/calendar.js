@@ -20,6 +20,7 @@
     EV.lunar.forEach(function (e) { if (!l.leap && e.day === l.day && e.month === l.month) out.push(e); });
     if (EV.newYearEve && l.month === 12 && !l.leap && l.day === LC.lunarMonthLength(l)) out.push(EV.newYearEve);
     EV.solar.forEach(function (e) { if (e.day === s.d && e.month === s.m) out.push(e); });
+    (EV.tiet || []).forEach(function (e) { if (LC.tietStart && LC.tietStart(jdOf(s), e.tiet)) out.push(e); });
     return out;
   }
   function evLink(e) { return e.prayer ? '<a href="/van-khan/' + e.prayer + '/">' + e.name + '</a>' : e.name; }
