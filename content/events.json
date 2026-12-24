@@ -5,28 +5,28 @@
    "month": 1,
    "name": "Tết Nguyên Đán",
    "prayer": "mung-1-tet",
-   "lead": 10
+   "lead": 5
   },
   {
    "day": 3,
    "month": 1,
    "name": "Mùng 3 Tết – lễ hóa vàng",
    "prayer": "hoa-vang",
-   "lead": 3
+   "lead": 2
   },
   {
    "day": 10,
    "month": 1,
    "name": "Vía Thần Tài",
    "prayer": "than-tai",
-   "lead": 5
+   "lead": 3
   },
   {
    "day": 15,
    "month": 1,
    "name": "Rằm tháng Giêng (Tết Nguyên Tiêu)",
    "prayer": "ram-thang-gieng",
-   "lead": 7
+   "lead": 3
   },
   {
    "day": 3,
@@ -48,34 +48,34 @@
    "month": 5,
    "name": "Tết Đoan Ngọ",
    "prayer": "doan-ngo",
-   "lead": 7
+   "lead": 3
   },
   {
    "day": 15,
    "month": 7,
    "name": "Rằm tháng Bảy – Lễ Vu Lan",
    "prayer": "ram-thang-7",
-   "lead": 14
+   "lead": 5
   },
   {
    "day": 15,
    "month": 8,
    "name": "Tết Trung Thu",
    "prayer": "trung-thu",
-   "lead": 10
+   "lead": 3
   },
   {
    "day": 23,
    "month": 12,
    "name": "Ông Công ông Táo",
    "prayer": "ong-cong-ong-tao",
-   "lead": 14
+   "lead": 5
   }
  ],
  "newYearEve": {
   "name": "Giao thừa",
   "prayer": "giao-thua",
-  "lead": 10
+  "lead": 5
  },
  "solar": [
   {
@@ -83,7 +83,7 @@
    "month": 1,
    "name": "Tết Dương lịch",
    "prayer": "tet-duong-lich",
-   "lead": 7
+   "lead": 3
   },
   {
    "day": 8,
@@ -120,5 +120,6 @@
    "month": 12,
    "name": "Lễ Giáng sinh"
   }
- ]
+ ],
+ "monthlyLead": 1
 }

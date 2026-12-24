@@ -186,6 +186,7 @@ ${o.noindex ? '<meta name="robots" content="noindex, follow">' : '<meta name="ro
 <meta property="og:image:height" content="630">
 ${o.type === 'article' ? `<meta property="article:published_time" content="${o.published}">\n<meta property="article:modified_time" content="${o.updated}">\n` : ''}<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#7A3B1E">
+<script>document.documentElement.className+=' js'</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${asset('site.css')}">
 ${ld.map(ldJson).join('\n')}
@@ -286,6 +287,15 @@ function eventsList(max, showN) {
 // HTML lúc build hiện sẵn khối đúng với ngày build (Google đọc được).
 function spotlights() {
   const list = upcomingEvents(400, 60).filter((x) => x.e.prayer);
+  // Mùng 1, Rằm hằng tháng (62 ngày tới; site build lại mỗi đêm). Bỏ qua ngày đã có dịp lớn trùng.
+  for (let jd = TODAY_JD; jd < TODAY_JD + 62; jd++) {
+    const s = LC.jdToDate(jd), l = LC.solar2lunar(s.d, s.m, s.y);
+    if (l.day !== 1 && l.day !== 15) continue;
+    if (list.some((x) => LC.jdFromDate(x.s.d, x.s.m, x.s.y) === jd)) continue;
+    const mn = LC.lunarMonthName(l.month, l.leap);
+    list.push({ s, l, diff: jd - TODAY_JD, e: { lunar: true, prayer: l.day === 1 ? 'mung-1' : 'ram', lead: EVENTS.monthlyLead || 1, name: (l.day === 1 ? 'Mùng 1 ' : 'Rằm ') + mn } });
+  }
+  list.sort((a, b) => a.diff - b.diff);
   let active = -1;
   list.forEach((x, i) => { if (active < 0 && x.diff <= (x.e.lead || 7)) active = i; });
   return list.map((x, i) => {
