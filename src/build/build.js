@@ -264,6 +264,30 @@ function eventsList(max, showN) {
     '<li data-date="' + iso(x.s) + '"' + (i >= showN ? ' hidden' : '') + '><div class="ev-date" aria-hidden="true"><b>Th ' + x.s.m + '</b><span>' + x.s.d + '</span></div><div class="ev-info"><strong>' + esc(x.e.name) + '</strong><span class="muted"><time datetime="' + iso(x.s) + '">' + vnDate(x.s) + '</time>' + (x.e.lunar ? ' · âm ' + x.l.day + '/' + x.l.month : '') + ' · <span class="cd">' + (x.diff === 0 ? 'Hôm nay' : x.diff === 1 ? 'Ngày mai' : 'Còn ' + x.diff + ' ngày') + '</span></span>' +
     (x.e.prayer ? '<br><a class="chip" href="' + prayerUrl(prayer(x.e.prayer)) + '" title="' + esc(prayer(x.e.prayer).title) + '">Bài khấn ›</a>' : '') + '</div></li>').join('') + '</ul>';
 }
+// Khối "Sắp đến" ở trang chủ: dựng sẵn cho mọi dịp có bài khấn trong ~13 tháng tới.
+// Mỗi khối hiện từ (ngày lễ − lead) đến hết ngày lễ; JS chọn khối theo ngày trên máy người xem,
+// HTML lúc build hiện sẵn khối đúng với ngày build (Google đọc được).
+function spotlights() {
+  const list = upcomingEvents(400, 60).filter((x) => x.e.prayer);
+  let active = -1;
+  list.forEach((x, i) => { if (active < 0 && x.diff <= (x.e.lead || 7)) active = i; });
+  return list.map((x, i) => {
+    const p = prayer(x.e.prayer), lead = x.e.lead || 7, from = LC.jdToDate(LC.jdFromDate(x.s.d, x.s.m, x.s.y) - lead);
+    const subs = articlesFor(p.slug).filter((a) => a.parent === p.slug), gs = articlesFor(p.slug).filter((a) => a.kind === 'guide').slice(0, 2);
+    const when = (x.e.lunar ? 'Ngày ' + x.l.day + ' ' + LC.lunarMonthName(x.l.month, x.l.leap) + ' âm lịch · ' : '') + LC.WEEKDAYS[LC.weekday(LC.jdFromDate(x.s.d, x.s.m, x.s.y))] + ', ' + vnDate(x.s);
+    const img = p.image ? '<img class="spot-img" src="' + imgUrl(p, 480) + '" width="480" height="360" alt="" decoding="async"' + (i === active ? '' : ' loading="lazy"') + '>' : '';
+    return '<section class="spot" aria-labelledby="sp-' + i + '" data-from="' + iso(from) + '" data-date="' + iso(x.s) + '"' + (i === active ? '' : ' hidden') + '>' + img +
+      '<div class="spot-b"><p class="spot-k">Sắp đến · <span class="cd">' + (x.diff === 0 ? 'Hôm nay' : x.diff === 1 ? 'Ngày mai' : 'Còn ' + x.diff + ' ngày') + '</span></p>' +
+      '<h2 id="sp-' + i + '">' + esc(x.e.name) + '</h2><p class="spot-w"><time datetime="' + iso(x.s) + '">' + when + '</time></p>' +
+      '<a class="spot-main" href="' + prayerUrl(p) + '">' + esc(p.title) + ic('right') + '</a>' +
+      (subs.length + gs.length ? '<ul class="spot-l">' + subs.concat(gs).map((a) => '<li><a href="' + articleUrl(a) + '" title="' + esc(a.title) + '">' + esc(a.short || a.title) + '</a></li>').join('') + '</ul>' : '') +
+      '</div></section>';
+  }).join('');
+}
+// Chạy ngay sau khối (trước lần vẽ đầu) để không xô trang: hiện dịp gần nhất đang trong thời gian báo trước
+const SPOT_JS = "(function(){var t=new Date();t.setHours(0,0,0,0);var D=function(s){var p=s.split('-');return new Date(+p[0],+p[1]-1,+p[2])},k=0;" +
+  "document.querySelectorAll('.spot').forEach(function(e){var d=D(e.dataset.date),on=!k&&D(e.dataset.from)<=t&&d>=t;if(on){k=1;var n=Math.round((d-t)/864e5),c=e.querySelector('.cd');" +
+  "c.textContent=n===0?'Hôm nay':n===1?'Ngày mai':'Còn '+n+' ngày';var i=e.querySelector('img[loading]');if(i)i.removeAttribute('loading')}e.hidden=!on})})();";
 const eventsInline = () => 'window.VK_EVENTS=' + JSON.stringify(EVENTS) + ';';
 
 /* ---------------- Components ---------------- */
@@ -400,6 +424,7 @@ ${CATS.map((c) => { const ps = PRAYERS.filter((p) => p.category === c.id); retur
   const body = `<section class="home-head"><h1>Văn khấn truyền thống Việt Nam</h1><p>Bài văn khấn mùng 1, ngày Rằm, lễ Tết và các dịp trong năm – đầy đủ, dễ đọc, kèm lễ vật và những điều cần lưu ý.</p>${searchBox('hq', true)}</section>
 <div class="home-grid">
 <div class="home-main">
+<div class="spots">${spotlights()}</div><script>${SPOT_JS}</script>
 <section class="section" aria-labelledby="m-h" style="margin-top:8px"><h2 id="m-h">Văn khấn hàng tháng</h2><div class="monthly">
 ${monthly.map((p) => '<div class="feature"><h3><a href="' + prayerUrl(p) + '">' + esc(p.title) + '</a></h3><p class="when" data-next-lunar="' + p.dateRule.day + '">' + esc(p.occasion) + '</p><div class="vlinks">' + p.variants.map((v) => '<a href="' + prayerUrl(p) + '#' + v.id + '">Khấn ' + esc(v.label) + ic('right') + '</a>').join('') + '</div></div>').join('')}
 </div></section>

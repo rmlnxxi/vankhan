@@ -351,3 +351,23 @@ svg{flex:none}
   .menu-btn{display:none}
   .menu-nav{grid-template-columns:repeat(5,minmax(0,1fr))}
 }
+/* Khối "Sắp đến" (trang chủ) */
+.spot{display:grid;margin:8px 0 24px;border-radius:14px;overflow:hidden;background:#fff;border:1px solid #EAD6AE;box-shadow:0 6px 18px rgba(122,59,30,.14)}
+.spot[hidden]{display:none}
+.spot-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--gold-soft)}
+.spot-b{padding:14px 16px 16px;background:linear-gradient(180deg,var(--gold-tint),#fff 70%)}
+.spot-k{font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#A3341F}
+.spot h2{font-size:1.45rem;margin:4px 0 2px;color:var(--brand-dark)}
+.spot-w{font-size:.92rem;color:var(--muted);margin-bottom:12px}
+.spot-main{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;padding:10px 16px;border-radius:10px;background:var(--brand);color:#fff;text-decoration:none;font-weight:700}
+.spot-main:hover{background:var(--brand-dark);color:#fff}
+.spot-main svg{width:20px;height:20px;flex:none}
+.spot-l{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.spot-l a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border-radius:20px;background:var(--gold-soft);color:var(--gold-dark);font-weight:700;font-size:.85rem;text-decoration:none}
+.spot-l a:hover{background:#EFD9AE}
+@media (min-width:768px){
+  .spot{grid-template-columns:300px 1fr}
+  .spot-img{height:100%;aspect-ratio:auto;min-height:220px}
+  .spot-b{padding:18px 22px}
+  .spot h2{font-size:1.7rem}
+}
