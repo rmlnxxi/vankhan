@@ -50,7 +50,9 @@
   {
    "day": 15,
    "month": 4,
-   "name": "Lễ Phật Đản"
+   "name": "Lễ Phật Đản",
+   "prayer": "phat-dan",
+   "lead": 7
   },
   {
    "day": 5,

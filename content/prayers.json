@@ -1876,6 +1876,7 @@
       "ram-thang-7",
       "cung-chung-sinh",
       "le-chua",
+      "phat-dan",
       "cau-an-dau-nam"
     ],
     "sources": [
@@ -2787,6 +2788,7 @@
     "related": [
       "den-phu",
       "cau-an-dau-nam",
+      "phat-dan",
       "ram",
       "cung-sao-giai-han",
       "mung-1",
@@ -2918,6 +2920,122 @@
     "buy": [
       "huong-sach"
     ]
+  },
+  {
+    "slug": "phat-dan",
+    "category": "chua",
+    "title": "Văn khấn lễ Phật Đản (Rằm tháng Tư)",
+    "seoTitle": "Văn khấn lễ Phật Đản Rằm tháng Tư tại chùa và tại nhà",
+    "description": "Văn khấn lễ Phật Đản Rằm tháng Tư tại chùa và trước ban thờ Phật ở nhà, kèm ý nghĩa ngày Phật Đản, nghi thức tắm Phật, lễ vật chay và việc nên làm.",
+    "intro": "Rằm tháng Tư âm lịch là ngày Phật Đản, kỷ niệm ngày Đức Phật Thích Ca đản sinh. Phật tử và nhiều gia đình lên chùa dự Đại lễ, tắm Phật, dâng hương hoa; ở nhà thì dâng lễ chay lên ban thờ Phật và cúng Rằm như thường lệ.",
+    "meaningTitle": "Ý nghĩa ngày Phật Đản",
+    "meaning": [
+      "Theo kinh sách, Thái tử Tất Đạt Đa sinh ra tại vườn Lâm Tỳ Ni (nay thuộc Nepal), sau này xuất gia, giác ngộ thành Phật Thích Ca Mâu Ni. Ngày Phật Đản là dịp tưởng nhớ sự ra đời của Đức Phật và những lời dạy về từ bi, trí tuệ. Ở Việt Nam, Đại lễ Phật Đản được tổ chức vào Rằm tháng Tư âm lịch; năm 1999 Liên Hợp Quốc công nhận Vesak (Phật Đản) là ngày lễ văn hóa quốc tế.",
+      "Nghi thức đặc trưng của ngày này là tắm Phật: rưới nước thơm lên tượng Phật sơ sinh, nhắc tích chín rồng phun nước tắm cho Thái tử. Việc tắm Phật cũng là lời nhắc mỗi người gột rửa tâm mình khỏi tham, sân, si. Lễ Phật Đản là lễ chay; quan trọng là lòng thành kính, ăn chay, làm việc thiện và sống theo lời Phật dạy."
+    ],
+    "occasion": "Rằm tháng Tư (15 tháng 4 âm lịch); nhiều chùa tổ chức Đại lễ trong khoảng từ mùng 8 đến Rằm tháng Tư",
+    "time": "Ban ngày, theo giờ Đại lễ của chùa; lễ tại nhà làm buổi sáng hoặc tối ngày Rằm tháng Tư.",
+    "offerings": "Lễ chay: hương, hoa tươi (sen, huệ, cúc), quả tươi, oản, bánh kẹo, nước sạch hoặc nước thơm. Không dâng lễ mặn, vàng mã lên ban Phật. Công đức tùy tâm.",
+    "dateRule": {
+      "type": "yearly",
+      "day": 15,
+      "month": 4,
+      "label": "Lễ Phật Đản (Rằm tháng Tư)"
+    },
+    "variants": [
+      {
+        "id": "tai-chua",
+        "label": "Tại chùa",
+        "title": "Văn khấn lễ Phật Đản tại chùa",
+        "note": "Khấn trước ban Tam Bảo sau khi đặt lễ, thắp hương. Nếu chùa có nghi thức tắm Phật, xếp hàng theo hướng dẫn, mỗi người rưới ba gáo nước lên tượng Phật sơ sinh.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Nam mô mười phương thường trụ Tam Bảo: Phật bảo, Pháp bảo, Tăng bảo.",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Quán Thế Âm Bồ Tát, Đức Địa Tạng Vương Bồ Tát cùng chư Phật, chư Bồ Tát, chư Hiền Thánh Tăng.",
+          "Đệ tử con là: …\nNgụ tại: …",
+          "Hôm nay là ngày Rằm tháng Tư năm …, nhân mùa Phật Đản, kỷ niệm ngày Đức Bổn sư Thích Ca Mâu Ni đản sinh, đệ tử con thành tâm đến chùa …, kính dâng hương hoa, phẩm oản, lễ chay lên trước Tam Bảo.",
+          "Đệ tử con nguyện noi theo lời Phật dạy, giữ lòng từ bi, làm lành lánh dữ, gột rửa tham, sân, si trong tâm; sống hiếu thảo với cha mẹ, hòa thuận với mọi người.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi gia hộ cho đệ tử con cùng gia đình thân tâm an lạc, mạnh khỏe, bình an, phúc duyên tăng trưởng; nguyện cho khắp mọi người, mọi loài đều được an vui.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      },
+      {
+        "id": "tai-nha",
+        "label": "Tại nhà",
+        "title": "Văn khấn lễ Phật Đản tại nhà (ban thờ Phật)",
+        "note": "Dành cho nhà có thờ Phật hoặc Quán Thế Âm Bồ Tát. Lễ Phật xong, nhà nào cúng Rằm tháng Tư thì khấn Thần linh, Gia tiên theo bài văn khấn ngày Rằm.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Quán Thế Âm Bồ Tát cùng chư Phật, chư Bồ Tát mười phương.",
+          "Đệ tử con là: …\nNgụ tại: …",
+          "Hôm nay là ngày Rằm tháng Tư năm …, nhân mùa Phật Đản, đệ tử con cùng gia đình thành tâm sắm hương hoa, quả tươi, lễ chay, dâng lên trước ban thờ Phật, kính mừng ngày Đức Phật đản sinh.",
+          "Đệ tử con nguyện giữ lòng từ bi, ăn chay, làm việc thiện, sống theo lời Phật dạy; trong nhà trên kính dưới nhường, hòa thuận yêu thương.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi gia hộ cho gia đình đệ tử con bình an, mạnh khỏe, mọi việc thuận lợi, thân tâm an lạc.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Phật Đản là ngày nào?",
+        "a": "Ở Việt Nam, lễ Phật Đản là Rằm tháng Tư âm lịch. Một số nơi theo truyền thống cũ làm lễ vào mùng 8 tháng Tư; nhiều chùa tổ chức Đại lễ kéo dài từ mùng 8 đến Rằm tháng Tư. Ngày dương lịch các năm tới xem ở bảng bên dưới."
+      },
+      {
+        "q": "Tắm Phật thế nào cho đúng?",
+        "a": "Xếp hàng theo hướng dẫn của chùa, chắp tay vái tượng Phật sơ sinh, dùng gáo múc nước thơm rưới nhẹ lên tượng ba lần (thường từ vai xuống), vừa rưới vừa nguyện bỏ điều ác, làm điều lành, giữ tâm trong sạch; xong vái lạy rồi nhường chỗ cho người sau."
+      },
+      {
+        "q": "Rằm tháng Tư ở nhà có cúng Gia tiên không?",
+        "a": "Có. Rằm tháng Tư vẫn là ngày Rằm hằng tháng: nhà có ban thờ Phật thì lễ Phật trước, sau đó thắp hương Thần linh, Gia tiên như mọi ngày Rằm. Nhiều gia đình làm mâm chay trong ngày này."
+      },
+      {
+        "q": "Ngày Phật Đản nên làm gì?",
+        "a": "Đi chùa dự lễ, tắm Phật, nghe giảng; ăn chay, làm việc thiện, giúp người khó khăn. Phóng sinh nếu làm thì nên chọn loài và nơi thả phù hợp, tránh mua bán chim cá chỉ để thả, gây hại cho sinh vật và môi trường."
+      }
+    ],
+    "related": [
+      "le-chua",
+      "ram",
+      "cau-an-dau-nam",
+      "vu-lan"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Báo Nhân Dân – Sâu lắng nghi lễ tắm Phật mừng Đại lễ Phật đản",
+        "url": "https://nhandan.vn/ocop/sau-lang-nghi-le-tam-phat-mung-dai-le-phat-dan-post697323.html"
+      },
+      {
+        "name": "VietNamNet – Nghi thức tắm Phật mang ý nghĩa gì?",
+        "url": "https://vietnamnet.vn/nghi-thuc-tam-phat-mang-y-nghia-gi-2282424.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Cổng chào Kính mừng Đại lễ Phật Đản, treo cờ Phật giáo",
+      "caption": "Cổng chào Đại lễ Phật Đản tại đài tưởng niệm Bồ tát Thích Quảng Đức (TP.HCM).",
+      "author": "Ngô Trung",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "page": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_Ph%E1%BA%ADt_%C4%91%E1%BA%A3n.JPG",
+      "ratio": 0.75
+    },
+    "regional": "Nghi thức Phật Đản mỗi chùa một khác: có chùa tắm Phật, rước kiệu, thả hoa đăng, có chùa chỉ tụng kinh, thuyết giảng; nên làm theo hướng dẫn của chùa.",
+    "prep": [
+      "Hỏi lịch Đại lễ Phật Đản của chùa gần nhà (nhiều chùa làm từ mùng 8 đến Rằm tháng Tư).",
+      "Lễ chay: hương, hoa sen hoặc huệ, quả tươi, oản. {mua:huong-sach}",
+      "Ở nhà: lau ban thờ Phật, thay nước, thay hoa; nhiều gia đình ăn chay trong ngày.",
+      "Đi chùa ăn mặc kín đáo, xem [đi lễ chùa cần tránh gì](/hoi-dap/di-le-chua-dau-nam/)."
+    ],
+    "buy": [
+      "huong-sach"
+    ],
+    "seasonTitle": "Văn khấn lễ Phật Đản {y}"
   },
   {
     "slug": "den-phu",
