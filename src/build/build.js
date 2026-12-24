@@ -212,7 +212,7 @@ ${o.body}
 </main>
 <footer class="site-footer">
   <div class="wrap fgrid">
-    <div class="about"><h2>Văn Khấn</h2><p>Tuyển tập bài văn khấn truyền thống Việt Nam, trình bày rõ ràng, dễ đọc, kèm lễ vật và những điều cần lưu ý.</p><p><a href="/gioi-thieu/">Giới thiệu</a></p></div>
+    <div class="about"><h2>Văn Khấn</h2><p>Tuyển tập bài văn khấn truyền thống Việt Nam, trình bày rõ ràng, dễ đọc, kèm lễ vật và những điều cần lưu ý.</p><p><a href="/gioi-thieu/">Giới thiệu</a> · <a href="/lien-he/">Liên hệ</a> · <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a></p></div>
     <div><h2>Văn khấn hàng tháng</h2><ul>${footPrayers(['mung-1', 'ram', 'than-tai', 'le-chua'])}</ul></div>
     <div><h2>Lễ Tết trong năm</h2><ul>${footPrayers(['ong-cong-ong-tao', 'tat-nien', 'giao-thua', 'mung-1-tet', 'ram-thang-7'])}</ul></div>
     <div><h2>Tra cứu</h2><ul><li><a href="/van-khan/">Tất cả bài văn khấn</a></li><li><a href="/hoi-dap/">Hỏi đáp thờ cúng</a></li><li><a href="/lich-am/">Lịch âm hôm nay</a></li><li><a href="/gio-hoang-dao/">Giờ hoàng đạo</a></li><li><a href="/ngay-le/">Ngày lễ, Tết âm lịch</a></li></ul></div>
@@ -561,7 +561,53 @@ add('/gioi-thieu/', layout({ path: '/gioi-thieu/', title: 'Giới thiệu Văn K
 <h2>Mục đích</h2><p>Giúp mọi gia đình dễ dàng tìm đúng bài khấn cho từng dịp, hiểu ý nghĩa của lễ cúng, đọc rõ ràng trên điện thoại và chuẩn bị lễ vật chu đáo.</p>
 <h2>Link mua tham khảo</h2><p>Ở một số món đồ lễ, đồ thờ, chúng tôi đặt link “Tham khảo… trên Shopee” để bạn tiện xem mẫu và giá. Đây là link liên kết (affiliate): nếu bạn mua qua link, Văn Khấn có thể nhận một khoản hoa hồng nhỏ từ Shopee, giá bạn trả không thay đổi. Khoản này giúp duy trì trang miễn phí. Nội dung bài khấn và lời khuyên không phụ thuộc vào việc bạn có mua hay không; những món không bắt buộc, chúng tôi vẫn ghi rõ là không bắt buộc.</p>
 <h2>Cách biên soạn nội dung</h2><ul><li>Bài khấn được tổng hợp, đối chiếu từ sách <em>Văn khấn cổ truyền Việt Nam</em> (NXB Văn hóa Thông tin) và các bài viết phổ biến trên báo chí (Znews, VTC News, Báo Hà Tĩnh, Báo Quốc tế…). Nguồn tham khảo được ghi cuối mỗi bài khấn.</li><li>Mỗi bài chia rõ đối tượng khấn (Thần linh, Thổ địa, Gia tiên) và thời điểm cúng.</li><li>Lịch âm tính theo múi giờ Việt Nam (GMT+7).</li><li>Ảnh minh họa lấy từ Wikimedia Commons theo giấy phép tự do (CC0, CC BY, CC BY-SA); tác giả và giấy phép ghi ngay dưới từng ảnh. Ảnh đã được cắt khung, thu nhỏ để trang tải nhanh.</li>${PRAYERS.concat(ARTICLES, GUIDES).some((x) => x.image && x.image.ai) ? '<li>Một số ảnh minh họa được tạo bằng AI theo phong cách mộc mạc, gần với đời sống thường ngày; những ảnh này được ghi rõ “Ảnh minh họa tạo bằng AI” ngay dưới ảnh.</li>' : ''}</ul>
-<h2>Lưu ý</h2><p>Phong tục thờ cúng có khác biệt giữa các vùng miền và từng gia đình. Nội dung trên Văn Khấn mang tính tham khảo; điều quan trọng nhất vẫn là lòng thành kính.</p></article>` }));
+<h2>Lưu ý</h2><p>Phong tục thờ cúng có khác biệt giữa các vùng miền và từng gia đình. Nội dung trên Văn Khấn mang tính tham khảo; điều quan trọng nhất vẫn là lòng thành kính.</p><h2>Liên hệ</h2><p>Góp ý nội dung, báo lỗi hoặc hợp tác: xem trang <a href="/lien-he/">Liên hệ</a>. Cách chúng tôi xử lý dữ liệu khi bạn truy cập: xem <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>.</p></article>` }));
+
+// Liên hệ
+const CONTACT_EMAIL = 'lienhe@vankhan.org';
+add('/lien-he/', layout({ path: '/lien-he/', title: 'Liên hệ: góp ý, báo lỗi, hợp tác', description: 'Liên hệ Văn Khấn để góp ý bài văn khấn, báo lỗi nội dung, lịch âm hoặc đề xuất hợp tác. Email: ' + CONTACT_EMAIL + '.', section: '', crumbs: [C_HOME, { name: 'Liên hệ', path: '/lien-he/' }], narrow: true,
+  body: `<article class="article-body"><header class="page-head"><h1>Liên hệ</h1></header>
+<p>Văn Khấn (vankhan.org) luôn mong nhận được góp ý để nội dung ngày càng chính xác, dễ dùng hơn.</p>
+<div class="answer"><b>Email</b><p><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p></div>
+<h2>Bạn có thể liên hệ khi</h2><ul>
+<li>Phát hiện lỗi chính tả, lỗi trong bài văn khấn, hoặc ngày âm lịch, giờ hoàng đạo hiển thị chưa đúng (vui lòng gửi kèm đường dẫn trang).</li>
+<li>Muốn góp ý phong tục ở địa phương mình, hoặc đề xuất bài khấn, câu hỏi chưa có trên trang.</li>
+<li>Gặp lỗi hiển thị trên điện thoại, máy tính (cho biết tên máy, trình duyệt nếu được).</li>
+<li>Đề xuất hợp tác: cửa hàng đồ thờ, dịch vụ mâm cúng, nội dung văn hóa.</li>
+</ul>
+<h2>Lưu ý</h2><ul>
+<li>Chúng tôi cố gắng trả lời trong vòng vài ngày làm việc. Những dịp cao điểm (cận Tết, Rằm tháng Bảy) có thể chậm hơn.</li>
+<li>Văn Khấn chỉ cung cấp thông tin tham khảo về phong tục; chúng tôi không nhận xem bói, cúng giải hạn hay làm lễ thay.</li>
+<li>Thông tin bạn gửi qua email chỉ dùng để trả lời bạn. Xem thêm <a href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>.</li>
+</ul></article>` }));
+
+// Chính sách bảo mật
+add('/chinh-sach-bao-mat/', layout({ path: '/chinh-sach-bao-mat/', title: 'Chính sách bảo mật', description: 'Văn Khấn thu thập những dữ liệu gì khi bạn truy cập, dùng Google Analytics, cookie, link liên kết Shopee ra sao và quyền của bạn đối với dữ liệu cá nhân.', section: '', crumbs: [C_HOME, { name: 'Chính sách bảo mật', path: '/chinh-sach-bao-mat/' }], narrow: true,
+  body: `<article class="article-body"><header class="page-head"><h1>Chính sách bảo mật</h1><p class="updated">Có hiệu lực từ: <time datetime="2026-12-24">24/12/2026</time></p></header>
+<p>Trang này giải thích Văn Khấn (vankhan.org, sau đây gọi là “chúng tôi”) thu thập và sử dụng dữ liệu như thế nào khi bạn truy cập website. Chúng tôi chỉ thu thập ở mức cần thiết để vận hành và cải thiện trang.</p>
+<h2>1. Chúng tôi không yêu cầu thông tin cá nhân</h2>
+<p>Bạn đọc toàn bộ nội dung mà không cần đăng ký, đăng nhập hay điền biểu mẫu. Chúng tôi không thu thập họ tên, số điện thoại, địa chỉ của bạn, trừ khi bạn tự gửi email cho chúng tôi.</p>
+<h2>2. Dữ liệu thống kê truy cập (Google Analytics)</h2>
+<p>Chúng tôi dùng Google Analytics 4 để biết trang nào được đọc nhiều, người đọc đến từ đâu (ví dụ từ Google tìm kiếm), dùng điện thoại hay máy tính. Google Analytics dùng cookie và có thể ghi nhận:</p>
+<ul><li>Trang đã xem, thời gian xem, trang dẫn tới.</li><li>Loại thiết bị, trình duyệt, hệ điều hành, khu vực ước tính (tỉnh/thành, quốc gia).</li><li>Lượt bấm vào link mua tham khảo (tên món đồ, trang có link), để biết món nào hữu ích với người đọc.</li></ul>
+<p>Dữ liệu này ở dạng thống kê tổng hợp, chúng tôi không dùng để nhận diện từng cá nhân. Google xử lý dữ liệu theo <a href="https://policies.google.com/privacy?hl=vi" rel="nofollow noopener" target="_blank">Chính sách quyền riêng tư của Google</a>. Bạn có thể từ chối bằng cách chặn cookie trong trình duyệt hoặc cài <a href="https://tools.google.com/dlpage/gaoptout?hl=vi" rel="nofollow noopener" target="_blank">tiện ích chặn Google Analytics</a>; trang vẫn dùng bình thường.</p>
+<h2>3. Lưu trên thiết bị của bạn</h2>
+<p>Khi bạn chỉnh cỡ chữ bài khấn (nút A− / A+), lựa chọn được lưu ngay trên trình duyệt của bạn (localStorage) để lần sau mở lại vẫn giữ cỡ chữ đó. Dữ liệu này không được gửi về máy chủ.</p>
+<h2>4. Hạ tầng máy chủ (Cloudflare)</h2>
+<p>Website được phục vụ qua Cloudflare. Như mọi website, khi bạn truy cập, Cloudflare tiếp nhận địa chỉ IP và thông tin kỹ thuật của yêu cầu để chuyển trang đến bạn, chống tấn công và đảm bảo an toàn. Xem <a href="https://www.cloudflare.com/privacypolicy/" rel="nofollow noopener" target="_blank">chính sách của Cloudflare</a>.</p>
+<h2>5. Link liên kết (Shopee)</h2>
+<p>Một số món đồ lễ, đồ thờ có link “Tham khảo… trên Shopee”. Đây là link liên kết (affiliate): khi bạn bấm và mua, chúng tôi có thể nhận hoa hồng nhỏ, giá bạn trả không đổi. Sau khi bấm, bạn rời khỏi Văn Khấn; Shopee có thể đặt cookie để ghi nhận đơn hàng và xử lý dữ liệu theo chính sách riêng của Shopee. Chúng tôi không nhận được thông tin cá nhân hay chi tiết đơn hàng của bạn.</p>
+<h2>6. Liên kết sang trang khác</h2>
+<p>Bài viết có thể dẫn tới trang khác (nguồn tham khảo, Wikimedia Commons…). Chúng tôi không chịu trách nhiệm về cách các trang đó xử lý dữ liệu.</p>
+<h2>7. Email bạn gửi cho chúng tôi</h2>
+<p>Nếu bạn gửi email, chúng tôi chỉ dùng địa chỉ và nội dung đó để trả lời, không chia sẻ cho bên khác, không gửi quảng cáo.</p>
+<h2>8. Quyền của bạn</h2>
+<p>Theo quy định của pháp luật Việt Nam về bảo vệ dữ liệu cá nhân, bạn có quyền được biết, yêu cầu xem, chỉnh sửa hoặc xóa dữ liệu liên quan đến mình. Vì chúng tôi không lưu thông tin nhận diện cá nhân ngoài email bạn tự gửi, bạn có thể yêu cầu xóa thư đó bất cứ lúc nào qua <a href="/lien-he/">trang Liên hệ</a>.</p>
+<h2>9. Trẻ em</h2>
+<p>Nội dung dành cho người đọc nói chung; chúng tôi không chủ đích thu thập dữ liệu của trẻ em.</p>
+<h2>10. Thay đổi chính sách</h2>
+<p>Khi có thay đổi (ví dụ thêm dịch vụ mới), chúng tôi cập nhật trang này và ngày hiệu lực ở đầu trang.</p>
+<p>Câu hỏi về chính sách này: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.</p></article>` }));
 
 // 404
 add('/404.html', layout({ path: '/404.html', title: 'Không tìm thấy trang', description: 'Trang bạn tìm không tồn tại.', noindex: true, narrow: true, section: '',
