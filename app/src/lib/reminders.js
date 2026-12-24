@@ -85,7 +85,12 @@ export function planReminders(settings, gioList, fromJd = todayJd(), days = 200)
 export async function reschedule(state) {
   if (Platform.OS === 'web') return { scheduled: 0 };
   const ok = await ensurePermission(false);
-  await Notifications.cancelAllScheduledNotificationsAsync();
+  // Xóa các nhắc lịch đã hẹn (giữ lại thông báo gửi thử) rồi hẹn lại
+  const old = await Notifications.getAllScheduledNotificationsAsync();
+  for (const n of old) {
+    const d = n.content && n.content.data;
+    if (!d || d.kind !== 'test') await Notifications.cancelScheduledNotificationAsync(n.identifier);
+  }
   if (!ok) return { scheduled: 0, denied: true };
   const plan = planReminders(state.remind, state.gio).slice(0, MAX);
   for (const x of plan) {
@@ -97,3 +102,17 @@ export async function reschedule(state) {
   return { scheduled: plan.length };
 }
 
+// Gửi thử một thông báo sau vài giây (nút chỉ hiện khi chạy thử qua Expo Go / bản phát triển)
+export async function sendTestNotification(seconds = 10) {
+  const ok = await ensurePermission(true);
+  if (!ok) return false;
+  await Notifications.scheduleNotificationAsync({
+    content: {
+      title: 'Mai là Mùng 1 tháng Chạp (thông báo thử)',
+      body: 'Bấm vào đây để mở bài văn khấn mùng 1. Nhắc lịch thật sẽ trông như thế này.',
+      data: { url: '/van-khan/mung-1', kind: 'test' },
+    },
+    trigger: { type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL, seconds, channelId: CHANNEL },
+  });
+  return true;
+}

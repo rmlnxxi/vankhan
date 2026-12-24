@@ -3,7 +3,7 @@ import { Alert, AppState, Linking, Platform, Pressable, StyleSheet, Switch, Text
 import { Button, Card, Chip, H2, List, Muted, P, Screen } from '../../components/UI';
 import Icon from '../../components/Icon';
 import { useStore } from '../../lib/store';
-import { ensurePermission, planReminders } from '../../lib/reminders';
+import { ensurePermission, planReminders, reschedule, sendTestNotification } from '../../lib/reminders';
 import { countdown, nextLunarAnniversary, todayJd, vnDate } from '../../lib/dates';
 import { C, F, R } from '../../theme';
 
@@ -85,6 +85,18 @@ export default function Reminders() {
     else if (Platform.OS !== 'web') Alert.alert('Chưa bật thông báo', 'Vào Cài đặt của máy, cho phép app Văn Khấn gửi thông báo.', [{ text: 'Để sau' }, { text: 'Mở Cài đặt', onPress: () => Linking.openSettings() }]);
   };
 
+  const [testMsg, setTestMsg] = useState('');
+  const test = async () => {
+    const ok = await sendTestNotification(10);
+    setPerm(ok);
+    if (!ok) {
+      setTestMsg('Chưa được phép gửi thông báo. Vào Cài đặt của máy, cho phép thông báo rồi thử lại.');
+      return;
+    }
+    setTestMsg('Đã hẹn. Khoảng 10 giây nữa thông báo sẽ hiện. Có thể bấm nút Home để ra màn hình chính chờ, rồi bấm vào thông báo xem có mở đúng bài khấn không.');
+    reschedule(state).catch(() => {}); // vừa được cấp quyền thì hẹn luôn các nhắc lịch thật
+  };
+
   const jd = todayJd();
   const upcoming = useMemo(() => planReminders(r, state.gio).slice(0, 5), [r, state.gio]);
   const gios = state.gio
@@ -146,6 +158,15 @@ export default function Reminders() {
       )}
       <AddGio onAdd={(g) => update((s) => ({ ...s, gio: [...s.gio, g] }))} />
 
+      {__DEV__ && Platform.OS !== 'web' ? (
+        <Card style={{ marginTop: 18, borderStyle: 'dashed' }}>
+          <Text style={st.formH}>Thử thông báo</Text>
+          <Muted style={{ marginBottom: 10 }}>Chỉ hiện khi chạy thử (Expo Go), bản phát hành sẽ không có nút này.</Muted>
+          <Button label="Gửi thử thông báo sau 10 giây" icon="bell" kind="secondary" onPress={test} />
+          {testMsg ? <Text style={[st.regionT, { marginTop: 10 }]}>{testMsg}</Text> : null}
+        </Card>
+      ) : null}
+
       {upcoming.length ? (
         <>
           <H2>Sắp nhắc</H2>
@@ -180,5 +201,6 @@ const st = StyleSheet.create({
   step: { flexDirection: 'row', alignItems: 'center', borderWidth: 1, borderColor: C.line, borderRadius: 8, marginTop: 4, backgroundColor: C.bg },
   stepB: { width: 44, height: 46, alignItems: 'center', justifyContent: 'center' },
   stepBT: { fontSize: 22, color: C.brand, fontWeight: '700' },
+  regionT: { fontSize: 14.5, lineHeight: 21, color: C.text },
   stepV: { flex: 1, textAlign: 'center', fontSize: 18, fontWeight: '700', color: C.text },
 });
