@@ -422,7 +422,7 @@ const eventsInline = () => 'window.VK_EVENTS=' + JSON.stringify(EVENTS) + ';';
 
 function prayerRow(p, withArticles) {
   const arts = withArticles ? articlesFor(p.slug).filter((a) => a.parent === p.slug) : [];
-  return '<li><a class="row" href="' + prayerUrl(p) + '"><span class="pi">' + ic(byCat(p.category).icon) + '</span><span class="pt"><b>' + esc(p.title) + '</b><small>' + esc(p.occasion) + '</small></span><span class="chev">' + ic('right') + '</span></a>' +
+  return '<li><a class="row" href="' + prayerUrl(p) + '"><span class="pt"><b>' + esc(p.title) + '</b><small>' + esc(p.occasion) + '</small></span><span class="chev">' + ic('right') + '</span></a>' +
     (arts.length ? '<div class="sub">' + arts.map((a) => '<a class="chip" href="' + articleUrl(a) + '">' + esc(a.slug === 'kieng-ky' ? 'Kiêng kỵ' : 'Mâm cúng') + '</a>').join('') + '</div>' : '') + '</li>';
 }
 // Bài viết liên quan: danh sách gọn (tiêu đề ngắn), 4–6 bài
@@ -544,7 +544,7 @@ ${arts.length ? '<section class="section" aria-labelledby="art-h"><h2 id="art-h"
 (function () {
   const body = `<header class="page-head"><h1>Tổng hợp các bài văn khấn</h1><p class="lead">${PRAYERS.length} bài văn khấn truyền thống được sắp xếp theo dịp cúng: mùng 1 và ngày Rằm, lễ Tết, Thần Tài – khai trương, Rằm tháng Bảy, gia tiên – ngày giỗ – tảo mộ, nhà cửa, đầy tháng – thôi nôi và đi lễ chùa. Mỗi bài kèm ý nghĩa, thời điểm cúng, lễ vật và những lưu ý cần biết.</p>${searchBox('vq', true)}</header>
 <nav class="cat-nav" aria-label="Danh mục">${CATS.map((c) => '<a href="#' + c.id + '">' + esc(c.short) + '</a>').join('')}</nav>
-${CATS.map((c) => { const ps = PRAYERS.filter((p) => p.category === c.id); return ps.length ? '<section class="section cat-sec" id="' + c.id + '" aria-labelledby="' + c.id + '-h"><h2 id="' + c.id + '-h">' + esc(c.name) + '</h2><ul class="plist">' + ps.map((p) => prayerRow(p, true)).join('') + '</ul></section>' : ''; }).join('\n')}
+${CATS.map((c) => { const ps = PRAYERS.filter((p) => p.category === c.id); return ps.length ? '<section class="section cat-sec" id="' + c.id + '" aria-labelledby="' + c.id + '-h"><h2 id="' + c.id + '-h"><span class="gi">' + ic(c.icon) + '</span>' + esc(c.name) + '</h2><ul class="plist">' + ps.map((p) => prayerRow(p, true)).join('') + '</ul></section>' : ''; }).join('\n')}
 <section class="section" aria-labelledby="hd-h"><h2 id="hd-h">Hỏi đáp thường gặp</h2>${articleList(GUIDES.slice(0, 9))}<a class="more-link" href="/hoi-dap/">Xem tất cả câu hỏi ›</a></section>`;
   const list = { '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: PRAYERS.map((p, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE.url + prayerUrl(p), name: p.title })) };
   add('/van-khan/', layout({ path: '/van-khan/', title: 'Tổng hợp các bài văn khấn truyền thống Việt Nam', description: 'Tổng hợp văn khấn mùng 1, Rằm, Tết, Thần Tài, khai trương, Rằm tháng Bảy, ngày giỗ, 49 ngày, tảo mộ, nhập trạch, đầy tháng, lễ chùa – đầy đủ, dễ đọc.', section: 'van-khan', crumbs: [C_HOME, C_VK], narrow: true, body, jsonld: [list] }));
@@ -553,27 +553,24 @@ ${CATS.map((c) => { const ps = PRAYERS.filter((p) => p.category === c.id); retur
 // Trang chủ
 (function () {
   const monthly = ['mung-1', 'ram'].map(prayer);
-  const others = PRAYERS.filter((p) => p.category !== 'hang-thang');
-  // Bài phụ: ưu tiên dịp sắp tới
+  // Bài thường dùng: 4 dịp trong năm sắp tới gần nhất + các bài dùng quanh năm
+  const nextJd = (p) => { if (!p.dateRule || p.dateRule.type === 'monthly') return 1e9; for (let jd = TODAY_JD; jd < TODAY_JD + 400; jd++) if (occursOn(p.dateRule, jd)) return jd; return 1e9; };
+  const soonest = PRAYERS.filter((p) => nextJd(p) < 1e9).sort((a, b) => nextJd(a) - nextJd(b)).slice(0, 4);
+  const common = soonest.concat(['than-tai', 'ngay-gio', 'nhap-trach', 'khai-truong', 'le-chua', 'cung-chung-sinh'].map(prayer)).filter((p, k, arr) => arr.indexOf(p) === k).slice(0, 8);
   const arts = relatedArticles([], [], 6);
   const body = `<section class="home-head"><h1>Văn khấn truyền thống Việt Nam</h1><p>Bài văn khấn mùng 1, ngày Rằm, lễ Tết và các dịp trong năm – đầy đủ, dễ đọc, kèm lễ vật và những điều cần lưu ý.</p>${searchBox('hq', true)}</section>
-<div class="home-grid">
-<div class="home-main">
 <div class="spots">${spotlights()}</div><script>${SPOT_JS}</script>
-<section class="section" aria-labelledby="m-h" style="margin-top:8px"><h2 id="m-h">Văn khấn hàng tháng</h2><div class="monthly">
+<h2 class="home-h" id="m-h">Văn khấn hàng tháng</h2>
+<div class="home-top">
 ${monthly.map((p) => '<div class="feature"><h3><a href="' + prayerUrl(p) + '">' + esc(p.title) + '</a></h3><p class="when" data-next-lunar="' + p.dateRule.day + '">' + esc(nextLunarText(p.dateRule.day) || p.occasion) + '</p><div class="vlinks">' + p.variants.map((v) => '<a href="' + prayerUrl(p) + '#' + v.id + '">Khấn ' + esc(v.label) + ic('right') + '</a>').join('') + '</div></div>').join('')}
-</div></section>
-<section class="section" aria-labelledby="o-h"><h2 id="o-h">Văn khấn lễ Tết và các dịp trong năm</h2>
-${CATS.filter((c) => c.id !== 'hang-thang').map((c) => { const ps = others.filter((p) => p.category === c.id); return ps.length ? '<h3 class="grp-h">' + esc(c.short) + '</h3><ul class="plist">' + ps.map((p) => prayerRow(p)).join('') + '</ul>' : ''; }).join('\n')}
-</section>
+<section class="card home-today" aria-labelledby="t-h"><div class="card-head"><h2 id="t-h">Lịch âm hôm nay</h2></div><a class="today" id="today-widget" href="/lich-am/"><span>Xem lịch âm, ngày hoàng đạo hôm nay ›</span></a></section>
+</div>
+<div class="home-lists">
+<section class="section home-common" aria-labelledby="o-h"><h2 id="o-h">Bài văn khấn thường dùng</h2><ul class="plist cols">${common.map((p) => prayerRow(p)).join('')}</ul><a class="more-link" href="/van-khan/">Xem tất cả ${PRAYERS.length} bài văn khấn ›</a></section>
+<section class="card home-events" aria-labelledby="e-h"><div class="card-head"><h2 id="e-h">Ngày lễ sắp tới</h2></div>${eventsList(10, 5)}<a class="more" href="/ngay-le/">Xem tất cả ngày lễ ›</a></section>
+</div>
 <section class="section" aria-labelledby="a-h"><h2 id="a-h">Mâm cúng và điều kiêng kỵ</h2>${articleList(arts)}</section>
 <section class="section" aria-labelledby="q-h"><h2 id="q-h">Hỏi đáp thường gặp</h2>${articleList(GUIDES.slice(0, 6))}<a class="more-link" href="/hoi-dap/">Xem tất cả câu hỏi ›</a></section>
-</div>
-<aside class="home-side">
-<section class="card" aria-labelledby="t-h" style="margin-top:8px"><div class="card-head"><h2 id="t-h">Lịch âm hôm nay</h2></div><a class="today" id="today-widget" href="/lich-am/"><span>Xem lịch âm, ngày hoàng đạo hôm nay ›</span></a></section>
-<section class="card" aria-labelledby="e-h" style="margin-top:16px"><div class="card-head"><h2 id="e-h">Ngày lễ sắp tới</h2></div>${eventsList(10, 5)}<a class="more" href="/ngay-le/">Xem tất cả ngày lễ ›</a></section>
-</aside>
-</div>
 <section class="section" aria-labelledby="ab-h"><h2 id="ab-h">Về Văn Khấn</h2><p>Văn Khấn (vankhan.org) tổng hợp các bài văn khấn cổ truyền phổ biến trong đời sống người Việt, trình bày rõ ràng theo từng dịp cúng, giúp bạn dễ dàng chuẩn bị lễ và đọc khấn đúng. Nội dung mang tính tham khảo; mỗi vùng miền, mỗi gia đình có thể có cách thực hành riêng. <a href="/gioi-thieu/">Tìm hiểu thêm</a>.</p></section>`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: SITE.name, url: SITE.url + '/', inLanguage: 'vi' }, Object.assign({ '@context': 'https://schema.org' }, ORG)];
   add('/', layout({ path: '/', title: 'Văn Khấn – Bài văn khấn truyền thống Việt Nam đầy đủ, dễ đọc', description: 'Văn khấn mùng 1, ngày Rằm (Thần linh, Thổ địa, Gia tiên), Thần Tài, ông Công ông Táo, Giao thừa, Rằm tháng Bảy, ngày giỗ… kèm lễ vật và kiêng kỵ.', section: '', body, jsonld: ld, scripts: ['lunar-calendar.js', 'calendar.js'], inlineScript: eventsInline() }));

@@ -64,7 +64,7 @@ svg{flex:none}
 .section>h2{margin-bottom:12px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
 .card-head{background:var(--brand);color:#fff;padding:10px 14px}
-.card-head h2{color:#fff;font-size:1rem;text-transform:uppercase;letter-spacing:.5px}
+.card-head h2{color:#fff;font-size:1.05rem}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 18px;border-radius:8px;border:1px solid var(--brand);background:var(--brand);color:#fff;font-weight:600;font-size:.95rem;text-decoration:none;text-align:center;line-height:1.3}
 .btn:hover{background:var(--brand-dark);color:#fff}
 .btn.ghost{background:var(--surface);color:var(--brand)}
@@ -124,13 +124,13 @@ svg{flex:none}
 .plist li+li{border-top:1px solid var(--line-soft)}
 .plist a.row{display:flex;align-items:center;gap:12px;padding:13px 14px;text-decoration:none;color:var(--text);min-height:64px}
 .plist a.row:hover{background:var(--gold-tint)}
-.plist .pi{flex:none;width:40px;height:40px;border-radius:10px;background:var(--gold-soft);display:flex;align-items:center;justify-content:center;color:var(--brand)}
-.plist .pi svg{width:22px;height:22px}
 .plist .pt{flex:1;min-width:0}
 .plist .pt b{display:block;font-family:var(--serif);font-size:1.02rem;color:var(--brand-dark);line-height:1.35}
 .plist .pt small{display:block;color:var(--muted);font-size:.84rem;line-height:1.45;margin-top:2px}
 .plist .chev{color:var(--gold-dark)}
-.plist .sub{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px 66px;margin-top:-6px}
+.plist .sub{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px;margin-top:-6px}
+.plist a.row{min-height:58px}
+.cat-sec h2{display:flex;align-items:center;gap:8px}.cat-sec h2 .gi{display:inline-flex;color:var(--gold-dark)}.cat-sec h2 .gi svg{width:22px;height:22px}
 
 /* Data table */
 .dtable{width:100%;border-collapse:collapse;font-size:.92rem;background:var(--surface)}
@@ -160,9 +160,16 @@ svg{flex:none}
 .home-head{padding:20px 0 6px}
 .home-head h1{font-size:1.7rem}
 .home-head p{margin-top:6px;color:var(--muted)}
-.home-grid{display:grid;gap:20px;margin-top:12px}
-.monthly{display:grid;gap:14px}
-.feature{border-radius:14px;padding:18px;background:linear-gradient(135deg,#7A3B1E 0%,#9A5230 65%,#B5793E 100%);color:#fff;box-shadow:0 6px 18px rgba(122,59,30,.22)}
+.home-h{margin:20px 0 10px;padding-bottom:6px;border-bottom:2px solid var(--gold)}
+.home-top{display:grid;gap:14px}
+.home-top .card{margin:0}
+.home-lists{display:grid;gap:20px;margin-top:8px}
+.home-events{align-self:start}
+.plist.cols{display:grid}
+@media (max-width:767px){.home-events{order:-1;margin-top:20px}}
+@media (min-width:768px){.home-top{grid-template-columns:1fr 1fr}.home-today{grid-column:1/-1}.home-lists{grid-template-columns:2fr 1fr;align-items:start}.home-events{margin-top:28px}}
+@media (min-width:1024px){.home-top{grid-template-columns:1fr 1fr 1fr}.home-today{grid-column:auto}.plist.cols{grid-template-columns:1fr 1fr}.plist.cols li+li{border-top:0}.plist.cols li{border-bottom:1px solid var(--line-soft)}.plist.cols li:nth-child(odd){border-right:1px solid var(--line-soft)}}
+.feature{border-radius:var(--r);padding:18px;background:var(--brand);color:#fff;border:1px solid var(--brand-dark);box-shadow:inset 0 0 0 4px var(--brand),inset 0 0 0 5px rgba(200,150,62,.55)}
 .feature h3{color:#fff;font-size:1.3rem}
 .feature h3 a{color:#fff;text-decoration:none}
 .feature .when{font-size:.9rem;color:#F6DDA8;margin:4px 0 12px;min-height:1.4em}
@@ -228,7 +235,6 @@ svg{flex:none}
 .cal-cell.out{background:#FCFAF6}
 .cal-cell.out .s,.cal-cell.out .l,.cal-cell.out.sun .s{color:#6E645D;font-weight:400}
 .cal-cell.good{background:#EAF3E2}
-.cal-cell.good::after{content:"";position:absolute;bottom:6px;left:6px;width:7px;height:7px;border-radius:50%;background:#3E7A2A}
 .cal-cell.event .s{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:3px}
 .cal-cell:hover{background:var(--gold-soft)}
 /* Hôm nay: số trong vòng tròn đỏ đặc + nhãn; Đang xem: viền nâu đậm; hoàng đạo: xanh lá. Không dùng chung màu */
@@ -264,7 +270,6 @@ svg{flex:none}
 .fbottom{border-top:1px solid rgba(255,255,255,.15);margin-top:22px;padding:14px 0;text-align:center;font-size:.82rem;color:#CDB89C}
 
 @media (min-width:600px){
-  .monthly{grid-template-columns:1fr 1fr}
   .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
   .alist{grid-template-columns:repeat(3,minmax(0,1fr))}
   .cal-cell{min-height:64px}
@@ -286,7 +291,6 @@ svg{flex:none}
   body{padding-bottom:0}
   .tabbar{display:none}
   .topnav{display:flex}
-  .home-grid{grid-template-columns:minmax(0,1fr) 320px;align-items:start;gap:28px}
 }
 @media (max-width:359px){
   .wrap{padding:0 10px}
