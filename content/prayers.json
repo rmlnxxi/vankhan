@@ -998,6 +998,7 @@
     "related": [
       "ram",
       "cung-sao-giai-han",
+      "cau-an-dau-nam",
       "le-chua",
       "hoa-vang",
       "than-tai"
@@ -1094,6 +1095,7 @@
     ],
     "related": [
       "ram-thang-gieng",
+      "cau-an-dau-nam",
       "le-chua",
       "mung-1-tet",
       "xuat-hanh"
@@ -2518,6 +2520,7 @@
     ],
     "related": [
       "den-phu",
+      "cau-an-dau-nam",
       "ram",
       "cung-sao-giai-han",
       "mung-1",
@@ -2544,6 +2547,111 @@
       "ratio": 0.75
     },
     "regional": "Mỗi chùa bài trí ban thờ khác nhau (Tam Bảo, Đức Ông, Thánh Mẫu, nhà Tổ…); nên hỏi nhà chùa thứ tự dâng lễ."
+  },
+  {
+    "slug": "cau-an-dau-nam",
+    "category": "chua",
+    "title": "Văn khấn cầu an đầu năm",
+    "seoTitle": "Văn khấn cầu an đầu năm tại chùa và tại nhà",
+    "description": "Văn khấn cầu an đầu năm tại chùa (ban Tam Bảo) và tại nhà trước ban thờ Phật, kèm cách ghi phiếu cầu an, lễ vật chay và ngày đi lễ đầu năm.",
+    "intro": "Đầu năm, nhiều gia đình lên chùa dự lễ cầu an, ghi tên cả nhà vào phiếu cầu an và thắp hương lễ Phật, cầu một năm mới mạnh khỏe, bình an. Bài này có lời khấn tại chùa và tại nhà, cùng cách chuẩn bị.",
+    "meaningTitle": "Ý nghĩa lễ cầu an đầu năm",
+    "meaning": [
+      "Cầu an là nghi lễ của nhà Phật: tăng ni và Phật tử cùng tụng kinh (thường là kinh Dược Sư hoặc kinh Phổ Môn), sám hối và hồi hướng công đức, cầu cho bản thân, gia đình và mọi người được bình an. Đầu năm là dịp nhiều chùa tổ chức khóa lễ cầu an lớn nhất trong năm.",
+      "Theo lời dạy của nhà Phật, bình an đến từ việc tu tâm, làm lành lánh dữ chứ không phải nhờ lễ vật nhiều hay ít. Vì vậy lễ cầu an chỉ cần lễ chay giản dị, lòng thành và cùng tụng kinh, nghe giảng; Giáo hội Phật giáo Việt Nam cũng đề nghị các chùa tổ chức cầu an đúng nghi thức, tránh biến thành dịch vụ tâm linh."
+    ],
+    "occasion": "Đầu năm âm lịch, từ mùng 1 Tết đến Rằm tháng Giêng; nhiều chùa tổ chức khóa lễ cầu an vào mùng 8 hoặc Rằm tháng Giêng",
+    "time": "Ban ngày, theo giờ khóa lễ của chùa (nên hỏi trước lịch tụng kinh cầu an). Lễ tại nhà làm buổi sáng hoặc tối, sau khi đã dọn ban thờ sạch sẽ.",
+    "offerings": "Lễ chay: hương, hoa tươi (sen, huệ, cúc), quả tươi, oản, bánh kẹo, nước sạch. Không dâng lễ mặn, vàng mã lên ban Phật. Công đức tùy tâm.",
+    "dateRule": null,
+    "variants": [
+      {
+        "id": "tai-chua",
+        "label": "Tại chùa",
+        "title": "Văn khấn cầu an đầu năm tại chùa",
+        "note": "Khấn trước ban Tam Bảo (chính điện), sau khi đã đặt lễ và thắp hương. Nếu chùa có khóa lễ cầu an, ghi phiếu cầu an rồi cùng tụng kinh theo các thầy; lời khấn riêng đọc nhỏ, đủ mình nghe.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Nam mô mười phương thường trụ Tam Bảo: Phật bảo, Pháp bảo, Tăng bảo.",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Dược Sư Lưu Ly Quang Vương Phật, Đức Đại từ Đại bi Quán Thế Âm Bồ Tát cùng chư vị Bồ Tát, chư Hiền Thánh Tăng.",
+          "Đệ tử con là: …\nNgụ tại: …\nCùng gia đình gồm: … (đọc họ tên, năm sinh từng người)",
+          "Hôm nay là ngày … tháng Giêng năm …, nhân dịp đầu xuân năm mới, đệ tử con thành tâm đến chùa …, kính dâng hương hoa, phẩm oản, lễ chay lên trước Tam Bảo, dự lễ cầu an đầu năm.",
+          "Đệ tử con xin thành tâm sám hối những lỗi lầm đã gây ra trong năm qua từ thân, khẩu, ý; nguyện năm mới giữ lòng từ bi, làm lành lánh dữ, sống hiếu thảo, hòa thuận.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi gia hộ cho đệ tử con cùng gia đình năm mới thân tâm an lạc, mạnh khỏe, tai qua nạn khỏi, công việc hanh thông, gia đạo yên vui, phúc duyên tăng trưởng.",
+          "Nguyện đem công đức này hồi hướng cho khắp mọi người, mọi loài đều được an vui.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      },
+      {
+        "id": "tai-nha",
+        "label": "Tại nhà",
+        "title": "Văn khấn cầu an đầu năm tại nhà (ban thờ Phật)",
+        "note": "Dùng cho nhà có thờ Phật hoặc Quán Thế Âm Bồ Tát. Nhà không thờ Phật thì cầu bình an đầu năm với Thần linh, Gia tiên theo bài văn khấn mùng 1 Tết.",
+        "text": [
+          "Nam mô A Di Đà Phật! (3 lần)",
+          "Con kính lạy Đức Bổn sư Thích Ca Mâu Ni Phật, Đức Dược Sư Lưu Ly Quang Vương Phật, Đức Đại từ Đại bi Quán Thế Âm Bồ Tát cùng chư Phật, chư Bồ Tát mười phương.",
+          "Đệ tử con là: …\nNgụ tại: …\nCùng gia đình gồm: … (đọc họ tên, năm sinh từng người)",
+          "Hôm nay là ngày … tháng Giêng năm …, nhân dịp đầu xuân năm mới, đệ tử con thành tâm sắm hương hoa, quả tươi, lễ chay, dâng lên trước ban thờ Phật, cầu an cho cả gia đình.",
+          "Đệ tử con xin sám hối những lỗi lầm đã qua, nguyện năm mới tu tâm, làm lành lánh dữ, trong nhà trên kính dưới nhường.",
+          "Cúi xin chư Phật, chư Bồ Tát từ bi gia hộ cho gia đình đệ tử con năm mới bình an, mạnh khỏe, mọi việc thuận lợi, thân tâm an lạc.",
+          "Đệ tử con lễ bạc tâm thành, cúi xin chư Phật, chư Bồ Tát chứng giám.",
+          "Nam mô A Di Đà Phật! (3 lần)"
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Cầu an khác cúng sao giải hạn thế nào?",
+        "a": "Cầu an là nghi lễ của nhà Phật: tụng kinh, sám hối, cầu bình an cho mọi người, ai cũng dự được, không cần xem sao. Cúng sao giải hạn là tín ngưỡng dân gian gốc Đạo giáo, cúng theo sao chiếu mệnh từng người. Giáo hội Phật giáo Việt Nam khuyến khích các chùa chỉ tổ chức lễ cầu an."
+      },
+      {
+        "q": "Ghi phiếu cầu an thế nào?",
+        "a": "Mỗi chùa có mẫu phiếu (sớ) riêng, thường ghi họ tên, năm sinh của từng người trong gia đình và địa chỉ. Chùa lớn hay nhận đăng ký từ trước Tết, nên hỏi chùa trước. Tên trong phiếu sẽ được các thầy đọc trong khóa lễ cầu an."
+      },
+      {
+        "q": "Đi lễ cầu an có phải đóng tiền không?",
+        "a": "Không bắt buộc. Công đức tùy tâm, bỏ vào hòm công đức của chùa. Nên tránh những nơi ra giá cầu an, giải hạn; Giáo hội Phật giáo Việt Nam đã đề nghị các chùa không làm lễ cầu an theo kiểu dịch vụ."
+      },
+      {
+        "q": "Không đến được chùa thì cầu an ở nhà được không?",
+        "a": "Được. Nhà có ban thờ Phật thì dâng lễ chay và khấn theo bài tại nhà, có thể tụng kinh Dược Sư hoặc kinh Phổ Môn nếu biết. Nhà không thờ Phật thì thắp hương ban Thần linh, Gia tiên đầu năm, cầu cho cả nhà bình an."
+      }
+    ],
+    "related": [
+      "le-chua",
+      "cung-sao-giai-han",
+      "ram-thang-gieng",
+      "mung-1-tet"
+    ],
+    "sources": [
+      {
+        "name": "Văn khấn cổ truyền Việt Nam – NXB Văn hóa Thông tin"
+      },
+      {
+        "name": "Tuổi Trẻ – Giáo hội đề nghị lễ cầu an tránh hình thức dịch vụ tâm linh",
+        "url": "https://tuoitre.vn/giao-hoi-de-nghi-le-cau-an-phai-tranh-cac-yeu-to-mang-hinh-thuc-dich-vu-tam-linh-2023012922461008.htm"
+      },
+      {
+        "name": "Tuổi Trẻ – Chùa Phúc Khánh chỉ làm lễ cầu an",
+        "url": "https://tuoitre.vn/le-cau-an.html"
+      }
+    ],
+    "published": "2026-12-24",
+    "updated": "2026-12-24",
+    "image": {
+      "alt": "Bưởi cúng, hoa và đèn dầu trước tượng Phật trong chánh điện ngày Tết",
+      "caption": "Lễ chay dâng Phật dịp đầu năm tại chùa Giác Sanh (TP.HCM).",
+      "author": "Phương Huy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "page": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_Gi%C3%A1c_Sanh_n%C4%83m_2022_(%C4%90%E1%BB%93_c%C3%BAng_trong_Ch%C3%A1nh_%C4%91i%E1%BB%87n)_(1).jpg",
+      "ratio": 0.75
+    },
+    "regional": "Mỗi chùa có nghi thức và lịch cầu an riêng: có chùa tụng kinh Dược Sư suốt tháng Giêng, có chùa làm một khóa lễ lớn vào Rằm tháng Giêng; nên làm theo hướng dẫn của chùa mình đến.",
+    "buy": [
+      "huong-sach"
+    ]
   },
   {
     "slug": "den-phu",
