@@ -89,7 +89,7 @@ Khi thêm bài mới: điền `related` (2–4 bài) và đặt `parent` / `also
 ## 6. Nên bổ sung tiếp (theo thứ tự ưu tiên)
 
 1. **Ảnh thật** do mình tự chụp: mâm cúng, cách bày lễ (WebP, có `alt` mô tả). Có ảnh giúp lên Google Hình ảnh và Discover; ảnh lấy từ trang khác thì không có tác dụng.
-2. **Ảnh OG riêng cho từng bài** (hiện đang dùng chung `og-default.png`), giúp tăng tỷ lệ bấm khi chia sẻ Facebook / Zalo.
+2. ~~Ảnh OG riêng cho từng bài~~: đã có, mỗi bài có ảnh đều dùng `/images/<tên>-og.jpg` (1200×630); trang không có ảnh mới dùng `og-default.png`.
 3. Thêm bài khấn có lượng tìm kiếm lớn: Rằm tháng Giêng (riêng), Tết Trung Thu, Thanh Minh tảo mộ, khai trương, động thổ, cúng đầy tháng, cúng 49 ngày / 100 ngày, đi chùa, đền phủ.
 4. Trang **người biên soạn** (tên, kinh nghiệm, nguồn sách tham khảo cụ thể) để tăng độ tin cậy (E-E-A-T).
 5. Cân nhắc trang tĩnh theo ngày cho lịch âm (`/lich-am/2027/01/08/`). Đây là mảng cạnh tranh cao, chỉ nên làm khi phần văn khấn đã có thứ hạng.
