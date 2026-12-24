@@ -177,7 +177,7 @@ ${ld.map(ldJson).join('\n')}
 <a class="skip" href="#main">Bỏ qua, tới nội dung chính</a>
 <header class="site-header">
   <div class="wrap hdr">
-    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#5A2913"/><path d="M16 4.5c3.2 4 3.2 7.4 0 10.5-3.2-3.1-3.2-6.5 0-10.5z" fill="#E9B95B"/><rect x="14" y="15" width="4" height="12" rx="1" fill="#FAF6EF"/><rect x="9" y="26" width="14" height="2.5" rx="1" fill="#C8963E"/></svg>Văn Khấn</a>
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#5A2913"/><path d="M16 4.5c3.2 4 3.2 7.4 0 10.5-3.2-3.1-3.2-6.5 0-10.5z" fill="#E9B95B"/><rect x="14" y="15" width="4" height="12" rx="1" fill="#FAF6EF"/><rect x="9" y="26" width="14" height="2.5" rx="1" fill="#C8963E"/></svg><span class="logo-t">Văn Khấn<small>vankhan.org</small></span></a>
     <nav class="topnav" aria-label="Menu chính">${navLinks('top')}</nav>
     <div class="hbtns"><button type="button" class="hbtn" data-act="search" aria-label="Tìm bài văn khấn" aria-controls="menu" aria-expanded="false">${ic('search')}</button><button type="button" class="hbtn menu-btn" data-act="menu" aria-label="Mở menu" aria-controls="menu" aria-expanded="false">${ic('menu')}</button></div>
   </div>

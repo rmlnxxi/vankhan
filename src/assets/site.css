@@ -32,7 +32,9 @@ svg{flex:none}
 .hdr{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--serif);font-weight:700;font-size:1.3rem}
 .logo:hover{color:#fff}
-.logo svg{width:32px;height:32px}
+.logo svg{width:34px;height:34px;flex:none}
+.logo-t{display:flex;flex-direction:column;line-height:1.1}
+.logo-t small{font-family:var(--sans);font-weight:600;font-size:.74rem;letter-spacing:.03em;color:#F0CD85;margin-top:2px}
 .topnav{display:none}
 .topnav a{color:#fff;text-decoration:none;padding:0 14px;min-height:56px;display:flex;align-items:center;font-weight:500;border-bottom:3px solid transparent}
 .topnav a:hover{background:var(--brand-dark);color:#fff}
