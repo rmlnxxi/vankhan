@@ -1,15 +1,16 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
-import { useRouter } from 'expo-router';
-import { Card, H2, List, Muted, Row, Screen } from '../../components/UI';
+import { useLocalSearchParams, useRouter } from 'expo-router';
+import { Bullets, Button, Card, H2, List, Muted, Row, Screen } from '../../components/UI';
 import Icon from '../../components/Icon';
 import { hrefOf, prayer } from '../../lib/content';
-import { LC, countdown, dayInfo, monthGrid, todayJd, upcomingEvents, vnDate } from '../../lib/dates';
+import { LC, countdown, dayInfo, giosOn, monthGrid, nextLunarAnniversary, occasionsOn, todayJd, upcomingEvents, vnDate } from '../../lib/dates';
+import { useStore } from '../../lib/store';
 import { C, F } from '../../theme';
 
 const WD = ['T2', 'T3', 'T4', 'T5', 'T6', 'T7', 'CN'];
 
-function Grid({ y, m, sel, today, onSel }) {
+function Grid({ y, m, sel, today, onSel, gioDays }) {
   const cells = useMemo(() => monthGrid(y, m), [y, m]);
   return (
     <View>
@@ -36,7 +37,7 @@ function Grid({ y, m, sel, today, onSel }) {
                   <Text style={[st.solar, c.good && { color: C.good }, isToday && { color: '#fff' }]}>{c.s.d}</Text>
                 </View>
                 <Text style={[st.lunar, (c.l.day === 1 || c.l.day === 15) && { color: C.red, fontWeight: '700' }]}>{lunar}</Text>
-                {c.hasEvent ? <View style={st.dot} /> : null}
+                {c.hasEvent || gioDays.has(c.jd) ? <View style={[st.dot, !c.hasEvent && { backgroundColor: C.goldDark }]} /> : null}
               </View>
             </Pressable>
           );
@@ -49,14 +50,18 @@ function Grid({ y, m, sel, today, onSel }) {
         <Muted style={{ fontSize: 12.5 }}>Hôm nay</Muted>
         <View style={st.dot2} />
         <Muted style={{ fontSize: 12.5 }}>Ngày lễ</Muted>
+        <View style={[st.dot2, { backgroundColor: C.goldDark }]} />
+        <Muted style={{ fontSize: 12.5 }}>Ngày giỗ</Muted>
       </View>
     </View>
   );
 }
 
-function DayDetail({ jd }) {
+function DayDetail({ jd, gioList }) {
   const router = useRouter();
   const d = dayInfo(jd);
+  const occ = occasionsOn(jd);
+  const gios = giosOn(jd, gioList);
   return (
     <Card>
       <Text style={st.dTitle}>
@@ -73,14 +78,40 @@ function DayDetail({ jd }) {
           {d.good ? 'Ngày hoàng đạo' : 'Ngày hắc đạo'} · sao {d.star.name}
         </Text>
       </View>
-      {d.events.map((e) => {
-        const p = e.prayer && prayer(e.prayer);
-        return (
-          <Pressable key={e.name} disabled={!p} onPress={() => p && router.push(hrefOf(p))} style={st.ev}>
-            <Icon name="star" size={18} color={C.red} />
-            <Text style={st.evT}>{e.name}</Text>
-            {p ? <Text style={st.evL}>Bài khấn ›</Text> : null}
+      {gios.map((g) => (
+        <View key={g.id} style={st.occ}>
+          <View style={st.occHead}>
+            <Icon name="incense" size={20} color={C.goldDark} />
+            <Text style={[st.evT, { color: C.goldDark }]}>Giỗ {g.name}</Text>
+          </View>
+          <Muted>Ngày mất {g.day}/{g.month} âm lịch</Muted>
+          <Pressable onPress={() => router.push('/van-khan/ngay-gio')} hitSlop={6} style={{ marginTop: 6 }}>
+            <Text style={st.evL}>Văn khấn ngày giỗ ›</Text>
           </Pressable>
+        </View>
+      ))}
+      {occ.map((o) => {
+        const p = o.prayer && prayer(o.prayer);
+        return (
+          <View key={o.name} style={p ? st.occ : st.occPlain}>
+            <View style={st.occHead}>
+              <Icon name="star" size={18} color={C.red} />
+              <Text style={st.evT}>{o.name}</Text>
+            </View>
+            {p && p.prep ? (
+              <>
+                <Text style={st.occSub}>Cần chuẩn bị</Text>
+                <Bullets items={p.prep} check />
+              </>
+            ) : null}
+            {p && p.time ? (
+              <Text style={st.occTime}>
+                <Text style={{ fontWeight: '700' }}>Giờ cúng: </Text>
+                {p.time}
+              </Text>
+            ) : null}
+            {p ? <Button label="Xem bài khấn" kind="secondary" onPress={() => router.push(hrefOf(p))} style={{ marginTop: 10, alignSelf: 'flex-start' }} /> : null}
+          </View>
         );
       })}
       <Text style={st.sub}>Giờ hoàng đạo (giờ tốt)</Text>
@@ -109,6 +140,48 @@ export default function Calendar() {
   const t = LC.jdToDate(today);
   const [ym, setYm] = useState({ y: t.y, m: t.m });
   const [sel, setSel] = useState(today);
+  const { state } = useStore();
+  const params = useLocalSearchParams();
+  const scroll = useRef(null);
+  // Mở từ thông báo: /lich?d=YYYY-MM-DD&t=… → chọn đúng ngày đó (đặt state ngay khi tham số đổi)
+  const linkKey = params.d ? params.d + '|' + (params.t || '') : '';
+  const [seenKey, setSeenKey] = useState('');
+  if (linkKey !== seenKey) {
+    setSeenKey(linkKey);
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(params.d || ''));
+    if (m) {
+      setYm({ y: +m[1], m: +m[2] });
+      setSel(LC.jdFromDate(+m[3], +m[2], +m[1]));
+    }
+  }
+  // Mở từ thông báo: cuộn thẳng tới phần chi tiết ngày (dịp gì, cần chuẩn bị gì, giỗ ai)
+  const pendingScroll = useRef(false);
+  const detailY = useRef(0);
+  useEffect(() => {
+    if (!linkKey) return;
+    pendingScroll.current = true;
+    if (detailY.current && scroll.current) {
+      scroll.current.scrollTo({ y: Math.max(0, detailY.current - 8), animated: true });
+      pendingScroll.current = false;
+    }
+  }, [linkKey]);
+  const onDetailLayout = (e) => {
+    detailY.current = e.nativeEvent.layout.y;
+    if (pendingScroll.current && scroll.current) {
+      scroll.current.scrollTo({ y: Math.max(0, detailY.current - 8), animated: true });
+      pendingScroll.current = false;
+    }
+  };
+  // Ngày giỗ trong tháng đang xem (đánh dấu trên lưới)
+  const gioDays = useMemo(() => {
+    const set = new Set();
+    const from = LC.jdFromDate(1, ym.m, ym.y) - 7;
+    state.gio.forEach((g) => {
+      const n = nextLunarAnniversary(g.day, g.month, from);
+      if (n) set.add(n.jd);
+    });
+    return set;
+  }, [state.gio, ym]);
   const move = (d) => {
     setYm(({ y, m }) => {
       const n = m + d;
@@ -129,7 +202,7 @@ export default function Calendar() {
     ' năm ' + LC.canChiYear(last.year);
 
   return (
-    <Screen>
+    <Screen scrollRef={scroll}>
       <View style={st.head}>
         <Pressable onPress={() => move(-1)} style={st.nav} accessibilityLabel="Tháng trước" hitSlop={6}>
           <Icon name="left" size={22} />
@@ -152,9 +225,11 @@ export default function Calendar() {
         </Pressable>
       ) : null}
       <Card style={{ padding: 8 }}>
-        <Grid y={ym.y} m={ym.m} sel={sel} today={today} onSel={setSel} />
+        <Grid y={ym.y} m={ym.m} sel={sel} today={today} onSel={setSel} gioDays={gioDays} />
       </Card>
-      <DayDetail jd={sel} />
+      <View onLayout={onDetailLayout}>
+        <DayDetail jd={sel} gioList={state.gio} />
+      </View>
       <H2>Ngày lễ sắp tới</H2>
       <List>
         {ev.map((x, i) => {
@@ -200,9 +275,13 @@ const st = StyleSheet.create({
   dTitle: { fontFamily: F.serifBold, fontSize: 18, color: C.brandDark },
   dLunar: { fontSize: 15.5, fontWeight: '700', color: C.text, marginTop: 2, marginBottom: 2 },
   badge: { alignSelf: 'flex-start', paddingHorizontal: 10, paddingVertical: 5, borderRadius: 999, marginTop: 8 },
-  ev: { flexDirection: 'row', alignItems: 'center', gap: 8, marginTop: 10, minHeight: 32 },
   evT: { flex: 1, fontSize: 15.5, fontWeight: '700', color: C.red },
   evL: { color: C.brand, fontWeight: '700' },
+  occ: { backgroundColor: C.goldTint, borderWidth: 1, borderColor: C.gold, borderRadius: 10, padding: 12, marginTop: 12 },
+  occPlain: { marginTop: 10 },
+  occHead: { flexDirection: 'row', alignItems: 'center', gap: 8, minHeight: 28 },
+  occSub: { fontFamily: F.serifBold, fontSize: 15, color: C.brandDark, marginTop: 8, marginBottom: 2 },
+  occTime: { fontSize: 14.5, lineHeight: 21, color: C.text, marginTop: 4 },
   sub: { fontFamily: F.serifBold, fontSize: 15, color: C.brandDark, marginTop: 14, marginBottom: 4 },
   hours: { flexDirection: 'row', flexWrap: 'wrap', gap: 6 },
   hour: { backgroundColor: C.goodBg, borderRadius: 8, paddingHorizontal: 8, paddingVertical: 6, width: '23.5%' },

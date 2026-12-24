@@ -5,6 +5,7 @@ import Icon from '../../components/Icon';
 import { useStore } from '../../lib/store';
 import { ensurePermission, planReminders, reschedule, sendTestNotification } from '../../lib/reminders';
 import { countdown, nextLunarAnniversary, todayJd, vnDate } from '../../lib/dates';
+import { useRouter } from 'expo-router';
 import { C, F, R } from '../../theme';
 
 const HOURS = [18, 19, 20, 21];
@@ -65,6 +66,7 @@ function AddGio({ onAdd }) {
 
 export default function Reminders() {
   const { state, update } = useStore();
+  const router = useRouter();
   const [perm, setPerm] = useState(null);
   const r = state.remind;
   const set = (k, v) => update((s) => ({ ...s, remind: { ...s.remind, [k]: v } }));
@@ -93,7 +95,7 @@ export default function Reminders() {
       setTestMsg('Chưa được phép gửi thông báo. Vào Cài đặt của máy, cho phép thông báo rồi thử lại.');
       return;
     }
-    setTestMsg('Đã hẹn. Khoảng 10 giây nữa thông báo sẽ hiện. Có thể bấm nút Home để ra màn hình chính chờ, rồi bấm vào thông báo xem có mở đúng bài khấn không.');
+    setTestMsg('Đã hẹn. Khoảng 10 giây nữa thông báo sẽ hiện. Có thể bấm nút Home để ra màn hình chính chờ, rồi bấm vào thông báo: app sẽ mở tab Lịch âm đúng ngày mùng 1 đó.');
     reschedule(state).catch(() => {}); // vừa được cấp quyền thì hẹn luôn các nhắc lịch thật
   };
 
@@ -172,14 +174,16 @@ export default function Reminders() {
           <H2>Sắp nhắc</H2>
           <List>
             {upcoming.map((x, i) => (
-              <View key={i} style={[st.gio, i < upcoming.length - 1 && st.line]}>
+              <Pressable key={i} onPress={() => router.push(x.url)} style={({ pressed }) => [st.gio, i < upcoming.length - 1 && st.line, pressed && { backgroundColor: C.goldTint }]}>
                 <View style={{ flex: 1 }}>
                   <Text style={st.tgT}>{x.title}</Text>
-                  <Muted style={{ fontSize: 13 }}>
-                    {String(x.date.getHours()).padStart(2, '0')}:00 ngày {vnDate(x.s)}
+                  <Text style={st.regionT}>{x.body}</Text>
+                  <Muted style={{ fontSize: 12.5 }}>
+                    Báo lúc {String(x.date.getHours()).padStart(2, '0')}:00 ngày {vnDate({ d: x.date.getDate(), m: x.date.getMonth() + 1, y: x.date.getFullYear() })}
                   </Muted>
                 </View>
-              </View>
+                <Icon name="right" size={18} color={C.muted} />
+              </Pressable>
             ))}
           </List>
         </>

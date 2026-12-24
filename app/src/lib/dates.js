@@ -131,3 +131,25 @@ export function monthGrid(y, m) {
   }
   return cells;
 }
+
+// Các dịp trong một ngày (để hiện ở tab Lịch âm): ngày lễ + mùng 1/Rằm hằng tháng (nếu ngày đó chưa có lễ lớn)
+export function occasionsOn(jd) {
+  const s = LC.jdToDate(jd);
+  const l = LC.solar2lunar(s.d, s.m, s.y);
+  const list = eventsOn(s, l).map((e) => ({ name: e.name, prayer: e.prayer && prayer(e.prayer) ? e.prayer : null }));
+  if ((l.day === 1 || l.day === 15) && !list.some((x) => x.prayer)) {
+    const name = (l.day === 1 ? 'Mùng 1 ' : 'Rằm ') + LC.lunarMonthName(l.month, l.leap);
+    list.unshift({ name, prayer: l.day === 1 ? 'mung-1' : 'ram' });
+  }
+  return list;
+}
+
+// Ngày giỗ (người dùng tự thêm) rơi vào ngày jd
+export const giosOn = (jd, gioList) =>
+  gioList.filter((g) => {
+    const n = nextLunarAnniversary(g.day, g.month, jd);
+    return n && n.jd === jd;
+  });
+
+// "Thứ Bảy, 30/01/2027"
+export const wdDate = (jd) => LC.WEEKDAYS[LC.weekday(jd)] + ', ' + vnDate(LC.jdToDate(jd));

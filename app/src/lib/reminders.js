@@ -3,7 +3,7 @@
 // các thông báo gần nhất (tối đa MAX), như vậy luôn còn đủ cho vài tháng tới.
 import { Platform } from 'react-native';
 import * as Notifications from 'expo-notifications';
-import { LC, countdown, nextLunarAnniversary, todayJd, upcomingEvents, vnDate } from './dates';
+import { LC, iso, nextLunarAnniversary, todayJd, upcomingEvents, wdDate } from './dates';
 import { prayer } from './content';
 
 const MAX = 60;
@@ -37,12 +37,16 @@ export async function ensurePermission(ask) {
 // Ngày dương (theo giờ VN) + giờ → Date. Người dùng ở nước ngoài vẫn nhận theo giờ máy họ.
 const at = (s, hour) => new Date(s.y, s.m - 1, s.d, hour, 0, 0);
 
-// Danh sách thông báo dự kiến, sắp xếp theo thời gian (dùng cả để hiện "Sắp nhắc" trong app)
+// Bấm vào thông báo → tab Lịch âm, chọn sẵn ngày đó (hiện dịp, đồ cần chuẩn bị / ngày giỗ)
+export const dayUrl = (s) => '/lich?d=' + iso(s);
+
+// Danh sách thông báo dự kiến, sắp xếp theo thời gian (dùng cả để hiện "Sắp nhắc" trong app).
+// Nội dung ngắn để không bị cắt: tiêu đề = khi nào + dịp gì / giỗ ai, dòng dưới = thứ, ngày.
 export function planReminders(settings, gioList, fromJd = todayJd(), days = 200) {
   const out = [];
-  const add = (jd, hour, title, body, url) => {
-    const s = LC.jdToDate(jd);
-    out.push({ date: at(s, hour), s, title, body, url });
+  const add = (atJd, hour, title, dayJd, extra) => {
+    const s = LC.jdToDate(dayJd);
+    out.push({ date: at(LC.jdToDate(atJd), hour), s, title, body: wdDate(dayJd) + (extra ? ' · ' + extra : ''), url: dayUrl(s) });
   };
   const H = settings.hour;
 
@@ -54,28 +58,25 @@ export function planReminders(settings, gioList, fromJd = todayJd(), days = 200)
       const s = LC.jdToDate(jd);
       const l = LC.solar2lunar(s.d, s.m, s.y);
       if ((l.day === 1 || l.day === 15) && !bigDays.has(jd)) {
-        const name = (l.day === 1 ? 'Mùng 1 ' : 'Rằm ') + LC.lunarMonthName(l.month, l.leap);
-        add(jd - 1, H, 'Mai là ' + name, 'Ngày ' + vnDate(s) + '. Xem bài khấn, lễ vật cần chuẩn bị.', '/van-khan/' + (l.day === 1 ? 'mung-1' : 'ram'));
+        add(jd - 1, H, 'Mai là ' + (l.day === 1 ? 'Mùng 1 ' : 'Rằm ') + LC.lunarMonthName(l.month, l.leap), jd);
       }
     }
   }
   if (settings.events) {
     big.forEach((x) => {
-      const p = prayer(x.e.prayer);
-      const url = '/van-khan/' + p.slug;
-      // Dịp lớn cần sắm sửa sớm: báo trước 3 ngày (hoặc 7 ngày với dịp lead ≥ 10) và tối hôm trước
+      // Dịp lớn cần sắm sửa sớm: báo trước 3 ngày (7 ngày với dịp lead ≥ 10) và tối hôm trước
       const early = (x.e.lead || 7) >= 10 ? 7 : 3;
-      if (x.jd - early > fromJd) add(x.jd - early, 8, x.e.name + ': ' + countdown(early).toLowerCase(), vnDate(x.s) + '. Xem những thứ cần chuẩn bị.', url);
-      add(x.jd - 1, H, 'Mai là ' + x.e.name, vnDate(x.s) + '. ' + (p.time ? 'Giờ cúng: ' + p.time : 'Xem bài khấn.'), url);
+      if (x.jd - early > fromJd) add(x.jd - early, 8, 'Còn ' + early + ' ngày: ' + x.e.name, x.jd, 'xem đồ cần chuẩn bị');
+      add(x.jd - 1, H, 'Mai là ' + x.e.name, x.jd);
     });
   }
   if (settings.gio) {
     gioList.forEach((g) => {
       const n = nextLunarAnniversary(g.day, g.month, fromJd + 1);
       if (!n || n.jd >= fromJd + days) return;
-      const when = vnDate(n.s) + ' (' + g.day + '/' + g.month + ' âm lịch)';
-      if (n.jd - 3 > fromJd) add(n.jd - 3, 8, 'Còn 3 ngày đến giỗ ' + g.name, when + '. Chuẩn bị mâm cỗ, báo con cháu.', '/van-khan/ngay-gio');
-      add(n.jd - 1, H, 'Mai là giỗ ' + g.name, when + '. Xem văn khấn ngày giỗ.', '/van-khan/ngay-gio');
+      const lunar = 'âm lịch ' + g.day + '/' + g.month;
+      if (n.jd - 3 > fromJd) add(n.jd - 3, 8, 'Còn 3 ngày: giỗ ' + g.name, n.jd, lunar);
+      add(n.jd - 1, H, 'Mai là giỗ ' + g.name, n.jd, lunar);
     });
   }
   const now = Date.now();
@@ -102,15 +103,24 @@ export async function reschedule(state) {
   return { scheduled: plan.length };
 }
 
-// Gửi thử một thông báo sau vài giây (nút chỉ hiện khi chạy thử qua Expo Go / bản phát triển)
+// Gửi thử một thông báo sau vài giây (nút chỉ hiện khi chạy thử qua Expo Go / bản phát triển):
+// nội dung giống hệt nhắc mùng 1 kế tiếp, bấm vào mở Lịch âm đúng ngày đó
 export async function sendTestNotification(seconds = 10) {
   const ok = await ensurePermission(true);
   if (!ok) return false;
+  let jd = todayJd() + 1;
+  let s = LC.jdToDate(jd);
+  let l = LC.solar2lunar(s.d, s.m, s.y);
+  while (l.day !== 1) {
+    jd++;
+    s = LC.jdToDate(jd);
+    l = LC.solar2lunar(s.d, s.m, s.y);
+  }
   await Notifications.scheduleNotificationAsync({
     content: {
-      title: 'Mai là Mùng 1 tháng Chạp (thông báo thử)',
-      body: 'Bấm vào đây để mở bài văn khấn mùng 1. Nhắc lịch thật sẽ trông như thế này.',
-      data: { url: '/van-khan/mung-1', kind: 'test' },
+      title: 'Mai là Mùng 1 ' + LC.lunarMonthName(l.month, l.leap),
+      body: wdDate(jd) + ' · thông báo thử',
+      data: { url: dayUrl(s), kind: 'test' },
     },
     trigger: { type: Notifications.SchedulableTriggerInputTypes.TIME_INTERVAL, seconds, channelId: CHANNEL },
   });

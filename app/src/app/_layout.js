@@ -21,7 +21,7 @@ function useNotificationRoute() {
     const go = (n) => {
       const url = n.request.content.data && n.request.content.data.url;
       if (typeof url === 'string') {
-        router.push(url);
+        router.push(url + (url.includes('?') ? '&' : '?') + 't=' + Date.now());
         Notifications.clearLastNotificationResponse();
       }
     };
