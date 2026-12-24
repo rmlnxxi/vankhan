@@ -129,6 +129,10 @@ function copyAssets() {
   if (fs.existsSync(st)) fs.cpSync(st, DIST, { recursive: true });
 }
 const asset = (name) => '/assets/' + name + '?v=' + ASSET_VER[name];
+// CSS nhúng thẳng vào từng trang (~7KB nén): bỏ một lượt tải chặn hiển thị, chữ hiện sớm hơn trên mạng chậm
+const SITE_CSS = fs.readFileSync(path.join(ROOT, 'src/assets/site.css'), 'utf8')
+  .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').replace(/\s*([{};])\s*/g, '$1').replace(/;}/g, '}').trim();
+if (/<\/style/i.test(SITE_CSS)) throw new Error('site.css chứa </style');
 fs.rmSync(DIST, { recursive: true, force: true, maxRetries: 10, retryDelay: 100 });
 copyAssets();
 
@@ -188,7 +192,7 @@ ${o.type === 'article' ? `<meta property="article:published_time" content="${o.p
 <meta name="theme-color" content="#7A3B1E">
 <script>document.documentElement.className+=' js';(function(){try{var n=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0],r=n?n.type==='reload':performance.navigation&&performance.navigation.type===1;if(r&&!location.hash&&'scrollRestoration'in history){history.scrollRestoration='manual';addEventListener('load',function(){scrollTo(0,0);setTimeout(function(){history.scrollRestoration='auto'},0)})}}catch(e){}})()</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${asset('site.css')}">
+<style>${SITE_CSS}</style>
 ${ld.map(ldJson).join('\n')}
 </head>
 <body>
@@ -399,7 +403,7 @@ const imgBase = (p) => p.image.base || p.slug;
 const imgUrl = (p, w) => '/images/' + imgBase(p) + '-' + w + '.webp';
 function figureHtml(p) {
   const im = p.image; if (!im) return '';
-  return '<figure class="fig"><img src="' + imgUrl(p, 800) + '" srcset="' + imgUrl(p, 480) + ' 480w, ' + imgUrl(p, 800) + ' 800w" sizes="(min-width: 768px) 300px, 100vw" width="800" height="' + Math.round(800 * im.ratio) + '" alt="' + esc(im.alt) + '" decoding="async">' +
+  return '<figure class="fig"><img src="' + imgUrl(p, 800) + '" srcset="' + imgUrl(p, 480) + ' 480w, ' + imgUrl(p, 800) + ' 800w" sizes="(min-width: 768px) 300px, calc(100vw - 32px)" width="800" height="' + Math.round(800 * im.ratio) + '" alt="' + esc(im.alt) + '" fetchpriority="high">' +
     '<figcaption>' + esc(im.caption) + '<span class="credit">' + (im.ai ? 'Ảnh minh họa tạo bằng AI' : 'Ảnh: ' + esc(im.author) + ' / <a href="' + esc(im.page) + '" rel="nofollow noopener" target="_blank">Wikimedia Commons</a> (' + (im.licenseUrl ? '<a href="' + esc(im.licenseUrl) + '" rel="nofollow noopener" target="_blank">' + esc(im.license) + '</a>' : esc(im.license)) + ')') + '</span></figcaption></figure>';
 }
 const ogImage = (p) => (p && p.image ? '/images/' + imgBase(p) + '-og.jpg' : '/og-default.png');
